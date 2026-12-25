@@ -1,0 +1,366 @@
+// Travelling database schema (PostgreSQL + Prisma).
+// Status: designed and versioned in repo. Persistence activates when DATABASE_URL
+// and auth are provisioned. Until then the app serves typed local data in src/data
+// and labels every unconnected system honestly. No fabricated metrics anywhere.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum ContentStatus {
+  IDEA
+  RESEARCH
+  DRAFT
+  FACT_CHECK
+  EDITORIAL_REVIEW
+  SEO_REVIEW
+  APPROVED
+  PUBLISHED
+  MONITORING
+  ARCHIVED
+}
+
+enum RoleName {
+  SUPER_ADMIN
+  EDITOR_IN_CHIEF
+  DESTINATION_EDITOR
+  TRAVEL_WRITER
+  FACT_CHECKER
+  SEO_SPECIALIST
+  MEDIA_MANAGER
+  MODERATOR
+  ANALYST
+}
+
+model User {
+  id           String            @id @default(cuid())
+  email        String            @unique
+  name         String?
+  roleId       String?
+  role         Role?             @relation(fields: [roleId], references: [id])
+  saved        SavedDestination[]
+  savedPosts   SavedArticle[]
+  itineraries  UserItinerary[]
+  createdAt    DateTime          @default(now())
+  updatedAt    DateTime          @updatedAt
+  deletedAt    DateTime?
+}
+
+model Role {
+  id          String   @id @default(cuid())
+  name        RoleName @unique
+  permissions Json     @default("[]")
+  users       User[]
+}
+
+model Country {
+  id          String    @id @default(cuid())
+  slug        String    @unique
+  name        String
+  capital     String
+  region      String
+  status      ContentStatus @default(DRAFT)
+  latitude    Float?
+  longitude   Float?
+  cities      City[]
+  regions     Region[]
+  attractions Attraction[]
+  visaRules   VisaRequirement[]
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+  deletedAt   DateTime?
+  @@index([region, status])
+}
+
+model City {
+  id          String    @id @default(cuid())
+  slug        String    @unique
+  name        String
+  countryId   String
+  country     Country   @relation(fields: [countryId], references: [id])
+  regionId    String?
+  region      Region?   @relation(fields: [regionId], references: [id])
+  status      ContentStatus @default(DRAFT)
+  latitude    Float?
+  longitude   Float?
+  attractions Attraction[]
+  stays       Accommodation[]
+  @@index([countryId, status])
+}
+
+model Region {
+  id        String   @id @default(cuid())
+  slug      String   @unique
+  name      String
+  kind      String   @default("region") // region | island
+  countryId String?
+  country   Country? @relation(fields: [countryId], references: [id])
+  cities    City[]
+  status    ContentStatus @default(DRAFT)
+}
+
+model Destination {
+  id        String   @id @default(cuid())
+  slug      String   @unique
+  kind      String   // country | city | region | island
+  refId     String
+  featured  Boolean  @default(false)
+  status    ContentStatus @default(DRAFT)
+  @@index([kind, featured])
+}
+
+model Attraction {
+  id          String   @id @default(cuid())
+  slug        String   @unique
+  name        String
+  cityId      String?
+  city        City?    @relation(fields: [cityId], references: [id])
+  countryId   String?
+  country     Country? @relation(fields: [countryId], references: [id])
+  category    String
+  officialUrl String?
+  latitude    Float?
+  longitude   Float?
+  status      ContentStatus @default(DRAFT)
+  verifiedAt  DateTime?
+  @@index([cityId, category])
+}
+
+model Experience {
+  id       String @id @default(cuid())
+  slug     String @unique
+  title    String
+  category String
+  status   ContentStatus @default(DRAFT)
+}
+
+model Accommodation {
+  id        String  @id @default(cuid())
+  slug      String  @unique
+  name      String
+  type      String
+  cityId    String?
+  city      City?   @relation(fields: [cityId], references: [id])
+  verifiedAt DateTime?
+  status    ContentStatus @default(DRAFT)
+}
+
+model Transportation {
+  id     String @id @default(cuid())
+  slug   String @unique
+  title  String
+  mode   String
+  status ContentStatus @default(DRAFT)
+}
+
+model TravelStyle {
+  id     String @id @default(cuid())
+  slug   String @unique
+  title  String
+  status ContentStatus @default(DRAFT)
+}
+
+model Itinerary {
+  id           String         @id @default(cuid())
+  slug         String         @unique
+  title        String
+  durationDays Int
+  travellerType String
+  days         ItineraryDay[]
+  status       ContentStatus  @default(DRAFT)
+}
+
+model ItineraryDay {
+  id          String          @id @default(cuid())
+  itineraryId String
+  itinerary   Itinerary       @relation(fields: [itineraryId], references: [id], onDelete: Cascade)
+  dayNumber   Int
+  title       String
+  stops       ItineraryStop[]
+  @@unique([itineraryId, dayNumber])
+}
+
+model ItineraryStop {
+  id      String       @id @default(cuid())
+  dayId   String
+  day     ItineraryDay @relation(fields: [dayId], references: [id], onDelete: Cascade)
+  title   String
+  sort    Int          @default(0)
+  note    String?
+}
+
+model TravelGuide {
+  id       String  @id @default(cuid())
+  slug     String  @unique
+  title    String
+  category String
+  authorId String?
+  author   Author? @relation(fields: [authorId], references: [id])
+  status   ContentStatus @default(DRAFT)
+  publishedAt DateTime?
+}
+
+model VisaRequirement {
+  id            String   @id @default(cuid())
+  countryId     String
+  country       Country  @relation(fields: [countryId], references: [id])
+  nationality   String
+  passportType  String
+  requirement   String
+  officialUrl   String
+  lastVerifiedAt DateTime
+  nextReviewAt  DateTime
+  @@unique([countryId, nationality, passportType])
+  @@index([nextReviewAt])
+}
+
+model Article {
+  id          String   @id @default(cuid())
+  slug        String   @unique
+  title       String
+  category    String
+  authorId    String?
+  author      Author?  @relation(fields: [authorId], references: [id])
+  status      ContentStatus @default(DRAFT)
+  publishedAt DateTime?
+  updatedAt   DateTime @updatedAt
+  savedBy     SavedArticle[]
+}
+
+model Author {
+  id       String        @id @default(cuid())
+  slug     String        @unique
+  name     String
+  bio      String?
+  articles Article[]
+  guides   TravelGuide[]
+}
+
+model Category {
+  id     String @id @default(cuid())
+  slug   String @unique
+  title  String
+  parent String?
+}
+
+model Tag {
+  id    String @id @default(cuid())
+  slug  String @unique
+  label String
+}
+
+model Media {
+  id        String  @id @default(cuid())
+  url       String
+  altText   String
+  licence   String
+  credit    String?
+  width     Int?
+  height    Int?
+}
+
+model SourceReference {
+  id          String   @id @default(cuid())
+  entityType  String
+  entitySlug  String
+  sourceUrl   String
+  verifiedAt  DateTime
+  reviewer    String?
+  nextReviewAt DateTime?
+  @@index([entityType, entitySlug])
+}
+
+model ContentRevision {
+  id         String   @id @default(cuid())
+  entityType String
+  entitySlug String
+  version    Int
+  snapshot   Json
+  editorId   String?
+  createdAt  DateTime @default(now())
+  @@unique([entityType, entitySlug, version])
+}
+
+model SEOSettings {
+  id            String  @id @default(cuid())
+  path          String  @unique
+  title         String?
+  description   String?
+  canonical     String?
+  indexable     Boolean @default(true)
+}
+
+model Redirect {
+  id        String  @id @default(cuid())
+  source    String  @unique
+  target    String
+  permanent Boolean @default(true)
+}
+
+model NewsletterSubscriber {
+  id        String    @id @default(cuid())
+  email     String    @unique
+  confirmed Boolean   @default(false)
+  createdAt DateTime  @default(now())
+  deletedAt DateTime?
+}
+
+model SavedDestination {
+  id       String @id @default(cuid())
+  userId   String
+  user     User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  destSlug String
+  @@unique([userId, destSlug])
+}
+
+model SavedArticle {
+  id        String  @id @default(cuid())
+  userId    String
+  user      User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+  articleId String
+  article   Article @relation(fields: [articleId], references: [id], onDelete: Cascade)
+  @@unique([userId, articleId])
+}
+
+model UserItinerary {
+  id        String   @id @default(cuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  title     String
+  payload   Json
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model AffiliateLink {
+  id       String  @id @default(cuid())
+  label    String
+  url      String
+  partner  String
+  labelled Boolean @default(true)
+  active   Boolean @default(false)
+}
+
+model APIIntegration {
+  id        String   @id @default(cuid())
+  provider  String   @unique
+  status    String   @default("not_connected")
+  lastCheck DateTime?
+  notes     String?
+}
+
+model VerificationRecord {
+  id           String   @id @default(cuid())
+  entityType   String
+  entitySlug   String
+  field        String
+  verifiedAt   DateTime
+  reviewer     String?
+  nextReviewAt DateTime?
+  @@index([nextReviewAt])
+}

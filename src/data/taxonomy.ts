@@ -1,0 +1,10 @@
+export { travelStyles } from "./taxonomy-1";
+export { thingsToDo } from "./taxonomy-1";
+export { accommodationTypes } from "./taxonomy-2";
+export { transportation } from "./taxonomy-2";
+export { guideCategories } from "./taxonomy-2";
+export { visaTopics } from "./taxonomy-3";
+export { foodCulture } from "./taxonomy-3";
+export { whenToVisit } from "./taxonomy-3";
+export { inspiration } from "./taxonomy-3";
+export { blogCategories } from "./taxonomy-3";

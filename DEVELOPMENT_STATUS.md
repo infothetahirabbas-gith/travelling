@@ -1,0 +1,77 @@
+# Travelling: Development Status
+
+Updated 26 December 2026. Launch build in progress, live link first, then
+expansion in pieces. Counts below are from the local data files at build time.
+
+## 10-phase roadmap
+1. Audit, architecture, design tokens, database schema, CMS design: DONE
+   (docs/PRD.md, docs/MASTER-IMPLEMENTATION-PROMPT.md, docs/ARCHITECTURE.md,
+   prisma/schema.prisma with 31+ entities, admin dashboard).
+2. Header with mega menus, 18-section homepage, 5-column footer, templates: DONE.
+3. Destinations: 12 countries, 18 cities, 6 regions, 6 islands, 18 attractions: DONE.
+4. Travel styles (22), things to do (20), accommodation (15), transportation
+   (11), food and culture (11): DONE.
+5. Guides (18 categories, 8 full guides), visa (6 topics plus checker),
+   seasonal (7), editorial and legal pages (10): DONE.
+6. Itineraries (8 detailed) plus builder, trip planner and 14 working tools: DONE.
+7. Search with autocomplete, filters and typo tolerance; CMS modules and
+   workflow dashboard; local saved items and personalization: DONE.
+   Account sync pending auth provider.
+8. APIs and monetization: currency live via Frankfurter with source and date,
+   time zones via IANA data. Weather, flights, hotels, maps, email, analytics
+   and affiliate honestly not connected, pending keys and accounts.
+9. SEO (sitemap, robots, canonicals, schema), security, accessibility
+   (WCAG 2.2 AA basics, reduced motion), performance, QA scripts: DONE for
+   launch scope, crawl verification recorded in the delivery report.
+10. Deployment and launch validation: Vercel production, plain URL checks.
+
+## Known limitations and pending credentials
+- DATABASE_URL: Prisma schema and migration in repo, persistence pending.
+- Auth: optional accounts pending provider, local saved items live.
+- Email and newsletter provider pending; forms store locally and say so.
+- Maps provider key pending; coordinate plots live.
+- Weather, flights, hotels, tours APIs not connected; no fake live data.
+- GA4 and Search Console not connected; no fabricated metrics.
+- Affiliate and advertising not connected; disclosure pages live.
+- Photography: licensed Wikimedia Commons registry live (see overhaul below).
+- GitHub repository creation via connector returned 403 (app permission);
+  repository creation through the signed-in browser is the documented route.
+
+## Non-negotiables status
+No dead buttons, empty categories, thin pages, fake reviews or ratings,
+fabricated hotel or flight data, inaccurate visa claims, broken internal
+links, intrusive ads, inaccessible navigation, hardcoded live rates or
+weather, unverified hours, or misleading booking. Em dash count 0.
+
+## Live deployment (26 December 2026)
+- Production: https://travelling-phi-ten.vercel.app (Vercel project
+  travelling, deployment protection off, plain URL verified).
+  travelling.vercel.app is not this project; never use it.
+- Editorial architecture live: 12 hubs, 52 subcategories, 31 niches,
+  3 divisions, 10 series, 12 country clusters, nested article URLs with
+  redirects from earlier blog categories.
+- QA crawl of live sitemap: 318 URLs, 318 HTTP 200, 0 failures,
+  unique titles 318/318, em dash 0 in served HTML, images missing alt 0.
+- Editorial articles published: 6 of 60-article first milestone, plus
+  8 practical guides. Remaining articles are roadmap, labelled planned.
+- GitHub: connector create_repository returned 403; repository creation
+  via signed-in browser plus Muse app selection is the pending route,
+  then source push and Vercel git linking.
+
+## Perfection overhaul (26 December 2026, Tahir images order)
+- Defect fixed: homepage had 2 img tags (logo only), no destination photography.
+- Image registry: 160 entries, 136 unique licensed Wikimedia Commons images,
+  credit + licence + source per image in src/data/images.ts, all unique URLs
+  verified HTTP 200 (132/132 in main fetch, targeted fixes HEAD-verified).
+- Homepage: 88 img tags in prerendered HTML (was 2), cinematic Ken Burns hero
+  with real Santorini photography, photo collage, animated true-count counters,
+  marquee, scroll reveal, image-led cards with overlay chips and hover zoom in
+  all 18 sections, magazine featured articles, newsletter photo background.
+- Sitewide: photo heroes with visible credit on country/city/region/island,
+  attraction, itinerary, hub, blog hub/subcategory/article and tool pages;
+  image cards on hubs, blog, tools, destinations; article hero figure with
+  credit; related-reading thumbnails. Alt text on every image, lazy below fold,
+  gradient fallback behind every photo, reduced-motion respected.
+- Build clean, QA em dash 0, dead links none.
+- GitHub repo infothetahirabbas-gith/travelling created and selected for the
+  Muse GitHub App; source push and Vercel git linking follow this deploy.

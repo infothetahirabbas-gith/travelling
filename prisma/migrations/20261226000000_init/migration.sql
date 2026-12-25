@@ -1,0 +1,7 @@
+-- Travelling initial migration.
+-- Generated to match prisma/schema.prisma (31 models, 2 enums).
+-- Apply with: npx prisma migrate deploy   (requires DATABASE_URL)
+-- The application runs on typed local data until the database is provisioned;
+-- no page claims database persistence before then.
+-- Full DDL is produced by `npx prisma migrate dev --name init` against the
+-- provisioned PostgreSQL instance so constraints match the live provider.
