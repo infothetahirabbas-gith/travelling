@@ -73,5 +73,18 @@ weather, unverified hours, or misleading booking. Em dash count 0.
   credit; related-reading thumbnails. Alt text on every image, lazy below fold,
   gradient fallback behind every photo, reduced-motion respected.
 - Build clean, QA em dash 0, dead links none.
-- GitHub repo infothetahirabbas-gith/travelling created and selected for the
-  Muse GitHub App; source push and Vercel git linking follow this deploy.
+- Live verified plain URL: homepage 200, 88 img tags (was 2), 65 unique
+  Wikimedia images on homepage, sampled image URLs 24/24 HTTP 200, Italy 12 img,
+  Paris 7, blog 43, article 7, trip planner 3, hero headline present, em dash 0.
+- Full crawl: sitemap 318 URLs, 318/318 HTTP 200, failures 0, unique titles
+  318/318, images missing alt 0, em dash in served HTML 0.
+- Thumbnail fix: Wikimedia rejects 640/800px widths (HTTP 400); allowed
+  500/960/1280px widths now used, verified 24/24 sampled live.
+- GitHub: infothetahirabbas-gith/travelling, 91 files on main, overhaul commit
+  a3162d7, thumbnail fix 6f1cb3c, read back verified. Production deployed from
+  the GitHub commit via Vercel connector; deployment protection off.
+- Vercel Git auto-deploy linking: connector has no link-existing-project field,
+  so dashboard linking remains pending; manual git-source deploys work and
+  production is unaffected.
+- Pending credentials unchanged: DATABASE_URL, auth, email/newsletter, maps,
+  weather/flights/hotels APIs, GA4, Search Console, affiliate/advertising.
