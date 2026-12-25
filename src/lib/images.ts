@@ -58,7 +58,10 @@ export function imageFor(key?: string): TravelImage {
   return IMAGES.hero || ALL[0];
 }
 
-/** Smaller thumb variant for cards (Wikimedia thumb width swap). */
+/** Smaller thumb variant for cards. Wikimedia only serves listed thumbnail
+ * sizes (500/960/1280 verified 200; 640/800 return HTTP 400), so map the
+ * requested card width to the nearest allowed size. */
 export function thumb(img: TravelImage, width: 640 | 800 | 1280 = 800): string {
-  return img.src.replace(/\/\d+px-/, `/${width}px-`);
+  const allowed = width <= 640 ? 500 : width <= 800 ? 960 : 1280;
+  return img.src.replace(/\/\d+px-/, `/${allowed}px-`);
 }
