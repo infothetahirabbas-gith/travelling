@@ -5,7 +5,7 @@
   --muted:#5b6b73; --line:#e3d9c8; --radius:18px;
   --shadow:0 18px 45px rgba(11,29,42,.14);
 }
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
 body{background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-system,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 .font-display{font-family:Georgia,"Times New Roman",serif;letter-spacing:-.01em}
 ::selection{background:var(--amber-soft)}
@@ -75,3 +75,11 @@ details.faq summary{font-weight:700;cursor:pointer}
 @media (prefers-reduced-motion: reduce){.io{opacity:1;transform:none}.kenburns{animation:none}}
 .hero-glass{background:rgba(7,24,38,.45);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.25)}
 .gold-rule{height:3px;border-radius:99px;background:linear-gradient(90deg,var(--amber),#f3d9b8,var(--teal));background-size:200% 100%;animation:shimmerline 6s linear infinite}
+
+/* Human-First section 13: collapsible dropdown Table of Contents */
+section[id],div[id]{scroll-margin-top:96px}
+.toc-dropdown summary{display:flex;align-items:center;justify-content:space-between;gap:1rem;cursor:pointer;list-style:none}
+.toc-dropdown summary::-webkit-details-marker{display:none}
+.toc-dropdown .toc-arrow{display:inline-block;transition:transform .2s ease;font-size:1.1rem;line-height:1}
+.toc-dropdown[open] .toc-arrow{transform:rotate(180deg)}
+.toc-dropdown a:focus-visible,.toc-dropdown summary:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:6px}

@@ -144,10 +144,10 @@ export function PageHero({ eyebrow, title, copy, gradient = ["#0b1d2a", "#0e7c7b
   const img = imageFor(imageKey || title.toLowerCase().replace(/[^a-z0-9]+/g, "-"));
   return (
     <section className="relative overflow-hidden text-white" style={{ background: `linear-gradient(120deg, ${gradient[0]}, ${gradient[1]})` }}>
-      <div className="absolute inset-0" aria-hidden="true">
+      <div className="absolute inset-0">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={thumb(img, 1280)} alt="" className="kenburns h-full w-full object-cover" loading="eager" decoding="async" />
-        <div className="absolute inset-0 bg-gradient-to-r from-[rgba(7,24,38,.88)] via-[rgba(7,24,38,.62)] to-[rgba(7,24,38,.25)]" />
+        <img src={thumb(img, 1280)} alt={img.alt} className="kenburns h-full w-full object-cover" loading="eager" decoding="async" />
+        <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-r from-[rgba(7,24,38,.88)] via-[rgba(7,24,38,.62)] to-[rgba(7,24,38,.25)]" />
       </div>
       <div className="wrap relative py-16 md:py-24">
         <p className="eyebrow reveal !text-amber-200">{eyebrow}</p>

@@ -103,6 +103,10 @@ export function HubDetail({ hub, base, parentLabel, parentHref, children }: {
   );
 }
 
+function headingId(text: string) {
+  return text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "") || "section";
+}
+
 export function ArticlePage({ article, base, parentLabel, parentHref, related, categoryLabel, categoryHref }: {
   article: Article; base: string; parentLabel: string; parentHref: string; related: Article[]; categoryLabel?: string; categoryHref?: string;
 }) {
@@ -137,18 +141,41 @@ export function ArticlePage({ article, base, parentLabel, parentHref, related, c
               </ul>
             </div>
           )}
+          <nav aria-label="Table of Contents" className="mt-6">
+            <details className="toc-dropdown card p-6">
+              <summary>
+                <span className="font-display text-xl font-bold">Table of Contents</span>
+                <span className="toc-arrow" aria-hidden="true">&#9662;</span>
+              </summary>
+              <ol className="mt-3 list-decimal space-y-2 pl-5">
+                {article.sections.map((sec) => (
+                  <li key={sec.heading}><a className="hover:text-[var(--teal-dark)]" href={`#${headingId(sec.heading)}`}>{sec.heading}</a></li>
+                ))}
+                {article.faqs && article.faqs.length > 0 && (
+                  <li>
+                    <a className="hover:text-[var(--teal-dark)]" href="#frequently-asked-questions">Frequently asked questions</a>
+                    <ul className="mt-2 list-disc space-y-1 pl-5 text-sm">
+                      {article.faqs.map((f) => (
+                        <li key={f.q}><a className="hover:text-[var(--teal-dark)]" href={`#${headingId(f.q)}`}>{f.q}</a></li>
+                      ))}
+                    </ul>
+                  </li>
+                )}
+              </ol>
+            </details>
+          </nav>
           {article.sections.map((s) => (
-            <section key={s.heading} id={s.heading.toLowerCase().replace(/[^a-z0-9]+/g, "-")} className="mt-10">
+            <section key={s.heading} id={headingId(s.heading)} className="mt-10">
               <h2 className="font-display text-3xl font-bold">{s.heading}</h2>
               <div className="prose-t mt-4">{s.body.map((p) => p.startsWith("- ") ? <ul key={p.slice(0, 40)} className="list-disc space-y-1 pl-6">{p.split("\n").map((li) => <li key={li.slice(0, 40)}>{li.replace(/^- /, "")}</li>)}</ul> : <p key={p.slice(0, 40)}>{p}</p>)}</div>
             </section>
           ))}
           {article.faqs && article.faqs.length > 0 && (
-            <section className="mt-12">
+            <section id="frequently-asked-questions" className="mt-12">
               <h2 className="font-display text-3xl font-bold">Frequently asked questions</h2>
               <div className="mt-4 space-y-4">
                 {article.faqs.map((f) => (
-                  <div key={f.q} className="rounded-3xl bg-white p-6">
+                  <div key={f.q} id={headingId(f.q)} className="rounded-3xl bg-white p-6">
                     <h3 className="font-display text-lg font-bold">{f.q}</h3>
                     <p className="mt-2 leading-relaxed text-[var(--muted)]">{f.a}</p>
                   </div>
@@ -179,14 +206,6 @@ export function ArticlePage({ article, base, parentLabel, parentHref, related, c
           </div>
         </div>
         <aside className="space-y-6">
-          <nav aria-label="Table of contents" className="card p-6">
-            <h2 className="font-display text-xl font-bold">In this guide</h2>
-            <ol className="mt-3 list-decimal space-y-2 pl-5">
-              {article.sections.map((s) => (
-                <li key={s.heading}><a className="hover:text-[var(--teal-dark)]" href={`#${s.heading.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`}>{s.heading}</a></li>
-              ))}
-            </ol>
-          </nav>
           <div className="card p-6">
             <h2 className="font-display text-xl font-bold">Related reading</h2>
             <ul className="mt-3 space-y-3">

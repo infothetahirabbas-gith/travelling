@@ -23,11 +23,11 @@ export default function Home() {
     <>
       {/* 1 Hero */}
       <section className="relative overflow-hidden bg-[var(--ink)] text-white">
-        <div className="absolute inset-0" aria-hidden="true">
+        <div className="absolute inset-0">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={thumb(imageFor("hero"), 1280)} alt="" className="kenburns h-full w-full object-cover" loading="eager" decoding="async" fetchPriority="high" />
-          <div className="absolute inset-0 bg-gradient-to-r from-[rgba(7,24,38,.90)] via-[rgba(7,24,38,.66)] to-[rgba(7,24,38,.28)]" />
-          <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-[rgba(7,24,38,.85)] to-transparent" />
+          <img src={thumb(imageFor("hero"), 1280)} alt={imageFor("hero").alt} className="kenburns h-full w-full object-cover" loading="eager" decoding="async" fetchPriority="high" />
+          <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-r from-[rgba(7,24,38,.90)] via-[rgba(7,24,38,.66)] to-[rgba(7,24,38,.28)]" />
+          <div aria-hidden="true" className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-[rgba(7,24,38,.85)] to-transparent" />
         </div>
         <div className="wrap relative py-20 md:py-28">
           <p className="eyebrow reveal !text-amber-200">Discover the world. Plan smarter. Travel better.</p>
@@ -359,7 +359,7 @@ export default function Home() {
         <div className="relative overflow-hidden rounded-[2rem] bg-gradient-to-br from-[var(--teal)] to-[var(--ink)] p-8 text-white md:p-14">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={thumb(imageFor("bucket-list"), 1280)} alt="Hot air balloons over Cappadocia at sunrise" className="absolute inset-0 h-full w-full object-cover opacity-35" loading="lazy" decoding="async" />
-          <div className="absolute inset-0 bg-gradient-to-r from-[rgba(7,24,38,.75)] to-transparent" aria-hidden="true" />
+          <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-r from-[rgba(7,24,38,.75)] to-transparent" />
           <div className="relative grid items-center gap-10 lg:grid-cols-2">
             <div>
               <p className="eyebrow !text-amber-200">Newsletter</p>
