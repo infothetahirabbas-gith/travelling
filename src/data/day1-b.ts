@@ -1,0 +1,664 @@
+import type { Article } from "./types";
+
+export const day1B: Article[] = [
+  {
+    "slug": "bangkok-street-food-guide",
+    "title": "Bangkok Street Food Guide: What to Eat and How to Order",
+    "category": "street-food",
+    "excerpt": "Bangkok street food guide: what to eat in Yaowarat and local markets, how to order, judge hygiene, handle spice and pay with real confidence.",
+    "intro": "Bangkok street food is best approached one small plate at a time: choose a busy stall that specialises in a single dish, order what most people around you are eating, and keep cash handy. Start in Yaowarat in the evening or a morning market, taste widely rather than filling up at the first stop, and let queues, turnover and cleanliness guide you more than any fixed list.",
+    "sections": [
+      {
+        "heading": "How Bangkok street food actually works",
+        "body": [
+          "Most good stalls are specialists. One cart may do only boat noodles, another only grilled pork skewers, another only mango sticky rice, and that focus is usually a sign of practice and fast turnover. Menus can be short, handwritten, or entirely in Thai, so pointing at a dish you can see, holding up fingers for quantity, and smiling will carry you a long way.",
+          "Eating is often standing, perched on a plastic stool, or at a shared metal table. You order, eat fairly quickly, pay, and free the seat for the next person. That rhythm is part of the pleasure: a street food evening works best as a slow walk with several small stops rather than one large sit-down meal."
+        ]
+      },
+      {
+        "heading": "What to eat first: the essential dishes",
+        "body": [
+          "Begin with dishes that show the range of Thai cooking. Pad thai and pad see ew give you wok noodles with very different sauces and textures, while tom yum soup brings hot, sour and herbal flavours in one bowl. Som tam, the green papaya salad pounded to order, is fresh and fiery, and moo ping, grilled pork skewers with sticky rice, is one of the easiest first orders anywhere in the city.",
+          "For breakfast or a morning market, look for jok, a savoury rice porridge often topped with egg and ginger, or khao mun gai, poached chicken with seasoned rice and a punchy dipping sauce. Finish with mango sticky rice when mangoes are in season, or bua loy, small rice flour balls in warm coconut milk. If a stall sells one thing and a queue has formed, that one thing is usually worth trying."
+        ]
+      },
+      {
+        "heading": "Where to go: Yaowarat, Or Tor Kor and neighbourhood markets",
+        "body": [
+          "Yaowarat, Bangkok Chinatown, comes alive after dark, when neon signs, seafood stalls, noodle shops and dessert carts crowd the main road and its side sois. It is busy, noisy and atmospheric, so go hungry, walk the full stretch before committing, and expect some famous stalls to involve a wait. Side streets often reward you with shorter queues and equally good cooking.",
+          "Or Tor Kor Market, near Chatuchak, is a calmer, more curated introduction, known for high quality produce, prepared curries, grilled seafood and fruit. Neighbourhood fresh markets in the early morning show another side of the city, with curry stalls, fried snacks and coffee stands serving people on their way to work. Each setting teaches something different, so try at least one night market and one morning market."
+        ]
+      },
+      {
+        "heading": "Judging hygiene without being fearful",
+        "body": [
+          "No guide can guarantee any individual stall is safe, and official travel advice for Thailand is worth reading before you go. In practice, favour stalls with high turnover, food cooked to order at high heat, raw ingredients kept covered and separated, and a cook who handles money and food with some separation, whether through gloves, tongs or a second person taking payment.",
+          "Be more cautious with food that has sat lukewarm for a long time, pre-cut fruit exposed to flies, or ice and water where you cannot judge the source. Busy places are not automatically perfect, but food that moves quickly spends less time sitting around. Wash or sanitise your hands before eating, and if something smells or tastes off, stop. Common sense beats both fear and bravado."
+        ]
+      },
+      {
+        "heading": "Spice, ordering phrases and dietary needs",
+        "body": [
+          "Thai food can be genuinely hot, and asking for less spicy is normal and respected. The phrase mai pet means not spicy, and pet nit noi means a little spicy, while aroi means delicious and will usually earn a smile. Chilli heat also hides in salads and dipping sauces, so taste a small amount first before mixing everything together, and keep a sweet drink or plain rice nearby to reset your palate.",
+          "Vegetarian eating is possible but needs care, because fish sauce, shrimp paste and meat stocks appear in many dishes that look vegetable based. The word jay signals strict vegetarian food in the Thai-Chinese tradition, and yellow jay flags help you spot suitable stalls, especially during the vegetarian festival. If you have an allergy, carry a clear written card in Thai, because a busy stall is a hard place for a complex conversation."
+        ]
+      },
+      {
+        "heading": "Payment, prices and etiquette",
+        "body": [
+          "Carry small denomination Thai baht notes and coins, because many stalls are cash based and may not be able to break large notes early in the day. Prices are usually displayed or stated when you order, and this guide deliberately does not list amounts, since they change and vary by neighbourhood. Confirm the price before eating if nothing is shown, pay promptly, and do not haggle over a plate of food: the margins are small and the price is the price.",
+          "Tipping is not expected at street stalls, though leaving small change is a kind gesture where service has been warm. Share tables gracefully, keep bags off seats when others are waiting, and avoid blocking the cooking area while you decide. If you take photos, a quick gesture asking permission is polite, especially for close portraits of vendors at work."
+        ]
+      },
+      {
+        "heading": "A simple first evening checklist",
+        "body": [
+          "Use this sequence for a first street food walk, then adapt it to your appetite and the neighbourhood you are in. The goal is variety and pacing, not completing every item.",
+          "- Eat a light late lunch so you arrive hungry but not desperate\n- Start with a grilled or fried snack while you walk and look around\n- Choose one noodle or rice dish from a specialist stall with a queue\n- Add one soup or salad for contrast, asking for your spice level clearly\n- Drink water regularly and take a seated break between stops\n- Finish with one dessert, then stop while it is still fun\n- Note the stalls you loved, because returning is half the pleasure"
+        ]
+      }
+    ],
+    "published": "2026-12-30",
+    "updated": "2026-12-30",
+    "readingMinutes": 8,
+    "tags": [
+      "Bangkok",
+      "street food",
+      "Thailand",
+      "food guide",
+      "Yaowarat",
+      "markets"
+    ],
+    "relatedDestinations": [
+      "bangkok",
+      "thailand"
+    ],
+    "imageKey": "day1-bangkok-food",
+    "faqs": [
+      {
+        "q": "What is the best area for a first Bangkok street food evening?",
+        "a": "Yaowarat in Chinatown is the classic first evening because stalls cluster closely together and you can sample many dishes on foot. Arrive hungry, walk the stretch first, and choose busy specialist stalls."
+      },
+      {
+        "q": "How do I order if I do not speak Thai?",
+        "a": "Point at the dish you want, show the quantity with your fingers, and use mai pet for not spicy or pet nit noi for a little spicy. A translation app and a smile handle the rest."
+      },
+      {
+        "q": "Is Bangkok street food safe to eat?",
+        "a": "No stall can be guaranteed, so judge by turnover, food cooked to order, covered ingredients and clean handling. Read official travel advice for Thailand and wash your hands before eating."
+      },
+      {
+        "q": "Do street food stalls take cards?",
+        "a": "Many are cash based, so carry small denomination baht notes and coins. Confirm the price before eating if it is not displayed, and pay promptly when you finish."
+      },
+      {
+        "q": "Can vegetarians eat well at Bangkok stalls?",
+        "a": "Yes, especially at stalls marked with yellow jay flags, which signal strict vegetarian food. Elsewhere, ask carefully, because fish sauce and shrimp paste appear in many dishes."
+      }
+    ],
+    "keyTakeaways": [
+      "Choose busy specialist stalls and order what locals are ordering.",
+      "Try Yaowarat at night and a morning market for two different experiences.",
+      "Judge hygiene by turnover, heat and handling, not by appearance alone.",
+      "Carry small cash, state your spice level, and eat in small stops."
+    ],
+    "sources": [
+      {
+        "label": "UK government foreign travel advice for Thailand",
+        "url": "https://www.gov.uk/foreign-travel-advice/thailand"
+      },
+      {
+        "label": "World Health Organization food safety fact sheet",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
+      }
+    ],
+    "internalLinks": [
+      {
+        "label": "Thailand country guide",
+        "href": "/destinations/countries/thailand"
+      },
+      {
+        "label": "Bangkok city guide",
+        "href": "/destinations/cities/bangkok"
+      },
+      {
+        "label": "Food and culture guides",
+        "href": "/food-and-culture"
+      },
+      {
+        "label": "Visa and travel requirements",
+        "href": "/visa-travel-requirements"
+      }
+    ]
+  },
+  {
+    "slug": "northern-lights-in-january-guide",
+    "title": "Northern Lights in January: Where to Go and How to Plan",
+    "category": "stargazing",
+    "excerpt": "Northern lights in January: compare Tromso, Abisko, Finnish Lapland, Fairbanks, Yellowknife and Iceland, and plan nights, clothing and photos.",
+    "intro": "January is one of the strongest months to look for the northern lights because high latitude nights are long and dark, but sightings are never guaranteed. Give yourself at least three or four nights in one base such as Tromso, Abisko, Finnish Lapland, Fairbanks, Yellowknife or Iceland, and treat clear skies as just as important as solar activity.",
+    "sections": [
+      {
+        "heading": "Why January works, and what it cannot promise",
+        "body": [
+          "In January, places inside or near the Arctic Circle have very long nights, which widens the window in which aurora can be seen if it appears. Darkness is necessary but not sufficient: you also need solar activity sending charged particles toward Earth, a reasonably clear sky, and low light pollution. Miss any one of those and the night stays dark, however good the month looks on a calendar.",
+          "This is why honest planning matters more than chasing a single forecast. Aurora forecasts, including the space weather products published by NOAA, describe probability and activity, not a promise for a specific hill at a specific hour. Plan a trip you will enjoy even on cloudy nights, with winter landscapes, food and rest built in, and let the lights be the bonus that can turn a good trip into an unforgettable one."
+        ]
+      },
+      {
+        "heading": "Choosing a base: six proven options",
+        "body": [
+          "Tromso in Norway combines an Arctic city with tours heading inland toward clearer skies, which suits travellers who want restaurants and museums alongside aurora hunting. Abisko in Swedish Lapland is a small village known among aurora watchers for a local pattern of clearer skies near its lake and mountains, though clear is always relative in winter. Finnish Lapland, around Rovaniemi, Levi or Inari, offers glass roof cabins, husky and reindeer experiences, and many dark forest settings.",
+          "Fairbanks in Alaska sits under a band where aurora activity is frequently overhead, and it pairs well with hot springs and a proper Interior Alaska winter. Yellowknife in Canada Northwest Territories is famous for flat frozen lakes, dark skies and a strong aurora tourism scene. Iceland is the easiest add-on for many travellers, with the advantage of waterfalls and black beaches by day, but its coastal weather can be cloudy and changeable, so flexibility matters most there."
+        ]
+      },
+      {
+        "heading": "How many nights, and how to structure them",
+        "body": [
+          "Three nights is a sensible minimum and four or more is better, because weather is the variable you cannot control. Staying in one base and checking conditions each evening beats moving every night, which burns energy and often just moves you under a different cloud. If you take a guided aurora tour, consider booking it early in the stay so a cloudy first attempt can sometimes be rescheduled, subject to the operator terms.",
+          "Structure your days gently. Arctic January daylight is short, so plan one main daytime activity, eat early, nap if you can, and be ready to go out when skies clear, which may be early evening or after midnight. Keep one night completely unplanned as a spare. Travellers who treat every night as a possible aurora night, rather than betting on one, are the ones most likely to come home having seen something."
+        ]
+      },
+      {
+        "heading": "Darkness, cloud and forecasts: reading the sky",
+        "body": [
+          "Learn to read two forecasts separately: cloud cover for your exact location, and aurora activity for the region. A strong aurora forecast under solid cloud shows you nothing, while modest activity under a clear, dark sky can still produce a memorable display. Local webcams, satellite cloud images and a guide who knows nearby microclimates are often more useful than a single app score.",
+          "Get away from town lights when you can, even by a short drive, and let your eyes adapt to darkness for several minutes. Check the northern sky first, but also overhead, because strong displays can arc across the whole sky. A faint grey-green band that slowly brightens and moves is often how it starts, so patience matters: many people give up during the quiet phase before the sky wakes up."
+        ]
+      },
+      {
+        "heading": "Clothing for standing still in Arctic cold",
+        "body": [
+          "Aurora watching means standing or sitting still in deep cold, which feels far colder than walking around a city. Dress in layers: a thermal base layer, an insulating mid layer, and a windproof outer layer, with insulated trousers rather than jeans. Warm boots with room for thick socks, a hat that covers your ears, a neck warmer, and mittens over liner gloves make a real difference over several hours outside.",
+          "Hand warmers, a thermos of something hot, and a head torch with a red light mode help you stay out longer without ruining your night vision. Keep spare camera batteries warm in an inside pocket, because cold drains them quickly. If you rent winter clothing locally, arrange it in advance in peak season, and always tell someone where you are going if you drive out alone at night."
+        ]
+      },
+      {
+        "heading": "Photographing the aurora with a phone or camera",
+        "body": [
+          "A tripod, or a stable surface, matters more than an expensive camera. Use night mode on a phone and keep it still for the full exposure, or on a camera use a wide lens, a wide aperture, manual focus set to infinity, and exposures of several seconds, adjusting as the display brightens. Turn off flash, dim your screen, and be considerate of other watchers whose eyes have adapted to the dark.",
+          "Take a few test shots early, then put the camera down for a while and simply watch. Photographs often show stronger colour than the naked eye sees, because sensors gather light over time, and that is normal rather than a trick. The memory of curtains moving overhead, with snow crunching under your boots, is the part no photo fully captures."
+        ]
+      },
+      {
+        "heading": "A realistic January aurora checklist",
+        "body": [
+          "Use this checklist when comparing bases and booking, and keep expectations honest: you are buying chances, not a guaranteed performance.",
+          "- Choose one base and stay at least three or four nights\n- Check both cloud cover and aurora activity each evening\n- Book any guided tour early in the stay for rescheduling flexibility\n- Pack full Arctic layers, insulated boots and mittens\n- Carry a tripod, spare batteries kept warm, and a red light torch\n- Plan enjoyable daytime activities for cloudy nights\n- Keep one spare night unplanned and rest during the day"
+        ]
+      }
+    ],
+    "published": "2026-12-30",
+    "updated": "2026-12-30",
+    "readingMinutes": 8,
+    "tags": [
+      "northern lights",
+      "aurora",
+      "January travel",
+      "Arctic",
+      "stargazing",
+      "winter"
+    ],
+    "relatedDestinations": [
+      "canada",
+      "united-states",
+      "switzerland"
+    ],
+    "imageKey": "day1-northern-lights",
+    "faqs": [
+      {
+        "q": "Is January a good month for the northern lights?",
+        "a": "Yes, because high latitude nights are long and dark. Sightings still depend on solar activity and clear skies, so no January trip can guarantee a display."
+      },
+      {
+        "q": "How many nights should I stay to see the aurora?",
+        "a": "Three nights is a sensible minimum and four or more is better. More nights in one base improve your chances when cloud cover varies from night to night."
+      },
+      {
+        "q": "Where is best: Tromso, Abisko, Lapland, Fairbanks, Yellowknife or Iceland?",
+        "a": "Each works: Tromso suits city comforts, Abisko and Yellowknife are known for dark skies, Finnish Lapland for winter activities, Fairbanks for frequent overhead activity, and Iceland for combining aurora with sightseeing."
+      },
+      {
+        "q": "Can I photograph the northern lights with a phone?",
+        "a": "Yes. Use night mode, keep the phone completely still on a tripod or stable surface, and turn off flash. Photos often show stronger colour than the eye sees."
+      },
+      {
+        "q": "What should I wear for aurora watching?",
+        "a": "Full layers with thermal base, insulation and windproof outer clothing, plus insulated boots, hat, neck warmer and mittens. Standing still in Arctic cold feels colder than walking."
+      }
+    ],
+    "keyTakeaways": [
+      "January gives long dark nights, but aurora is never guaranteed.",
+      "Stay three or four nights minimum in one base.",
+      "Cloud cover matters as much as solar activity forecasts.",
+      "Dress for standing still, and keep batteries warm."
+    ],
+    "sources": [
+      {
+        "label": "NOAA Space Weather Prediction Center aurora products",
+        "url": "https://www.swpc.noaa.gov/"
+      },
+      {
+        "label": "Space Weather Prediction Center home",
+        "url": "https://www.spaceweather.gov/"
+      }
+    ],
+    "internalLinks": [
+      {
+        "label": "When to visit guide",
+        "href": "/when-to-visit"
+      },
+      {
+        "label": "Destinations hub",
+        "href": "/destinations"
+      },
+      {
+        "label": "Packing checklist tool",
+        "href": "/travel-tools/packing-checklist"
+      },
+      {
+        "label": "Trip planner tool",
+        "href": "/travel-tools/trip-planner"
+      }
+    ]
+  },
+  {
+    "slug": "best-places-to-travel-in-january",
+    "title": "Best Places to Travel in January: Winter Sun and Snow Picks",
+    "category": "seasonal-travel",
+    "excerpt": "Best places to travel in January, split by winter sun, snow and quiet cities, with typical patterns, trade-offs and how to choose your trip.",
+    "intro": "The best January trip depends on which winter you want: warm seas in Thailand, the Canary Islands, Dubai, Sri Lanka or Costa Rica; proper snow in the Swiss Alps, Hokkaido or Tyrol; or quieter sightseeing in Rome or Lisbon. January rewards travellers who match the destination to the season instead of fighting it, so start by choosing sun, snow or city.",
+    "sections": [
+      {
+        "heading": "How to think about January travel",
+        "body": [
+          "January sits in the middle of northern winter and the height of summer in parts of the southern hemisphere, so it offers extremes in both directions. Long haul sun destinations are often in their dry, comfortable season, ski resorts usually have their most reliable snow conditions of the season, and famous European cities are typically quieter than in spring or autumn. None of that is a forecast: patterns describe what is typical, and any given week can surprise you.",
+          "Prices and crowds follow school holidays, so early January can still feel festive and busy in some places, while later in the month often calms down. That makes January a good month for travellers with flexible dates. Decide first what kind of days you want, beach mornings, ski days, or museum days without queues, then let the destination follow from that answer."
+        ]
+      },
+      {
+        "heading": "Winter sun: Thailand, Canary Islands and Dubai",
+        "body": [
+          "Thailand in January is typically in its dry season, with Bangkok sightseeing, northern hills around Chiang Mai, and southern beaches all workable in one trip. It suits travellers who want food, temples and island time together, and it pairs naturally with a first trip itinerary. Book popular island accommodation ahead, because January is a well known high season month for visitors escaping northern winter.",
+          "The Canary Islands offer mild Atlantic winter weather within a shorter flight for many European travellers, with hiking, volcanic landscapes and sea swimming for the hardy rather than tropical heat. Dubai in January is typically warm and dry, built for outdoor sightseeing, desert trips and beach clubs without the intense heat of summer. Both suit travellers who want sun without committing to a very long flight."
+        ]
+      },
+      {
+        "heading": "Winter sun further afield: Sri Lanka and Costa Rica",
+        "body": [
+          "Sri Lanka in January is typically in a favourable season for the south and west coasts, with beaches, tea country, ancient cities and wildlife watching combinable in a compact island. It rewards travellers who like variety in one trip, though moving between regions takes longer than the map suggests, so a driver or carefully planned train journeys help. Respect local guidance at religious and heritage sites, and plan around heat in the middle of the day.",
+          "Costa Rica in January is typically in its dry season on the Pacific side, which suits beach time, volcano views, rainforest walks and wildlife spotting. It is a strong pick for active travellers who want nature rather than resort time, and distances are manageable if you choose two bases instead of trying to see the whole country. In both places, January popularity means booking key stays and guides in advance is wise."
+        ]
+      },
+      {
+        "heading": "Snow picks: Swiss Alps, Hokkaido and Tyrol",
+        "body": [
+          "The Swiss Alps in January offer classic winter: reliable snow in high resorts, efficient trains, and villages built for skiers and non-skiers alike. It is rarely the cheapest option, and this guide does not pretend otherwise, but the combination of scenery, transport and winter infrastructure is hard to beat. Non-skiers can ride mountain railways, walk winter trails and enjoy long lunches with a view.",
+          "Hokkaido, Japan northern island, is known for cold, dry powder snow and a proper winter atmosphere, with Sapporo as a lively base and ski areas within reach. Tyrol in Austria gives a similar Alpine promise with strong village culture and many resorts of different sizes. In all three, January cold is real: pack serious layers, check road and weather conditions daily, and never ski off piste without proper equipment, training and local advice."
+        ]
+      },
+      {
+        "heading": "Quiet cities: Rome and Lisbon in January",
+        "body": [
+          "Rome in January is typically cool, sometimes wet, and far less crowded than in peak months, which changes the experience of the Colosseum, the Vatican Museums and the historic centre. You trade warm evenings for space, shorter queues and a city that feels lived in rather than performed. Book major sights in advance anyway, dress for changeable weather, and lean into long lunches and neighbourhood wandering.",
+          "Lisbon in January is typically mild by northern European standards, with bright days mixed with rain, and its hills, viewpoints and tram streets are easier to enjoy without summer crowds. It suits a short break built around food, tiles, viewpoints and a day trip to Sintra if weather allows. In both cities, January is for travellers who value atmosphere and access over guaranteed sunshine."
+        ]
+      },
+      {
+        "heading": "Choosing between sun, snow and city",
+        "body": [
+          "Use the comparison below as a starting point, then check current entry rules, flight times and your own tolerance for cold, heat and long journeys. The right answer is the trip that fits your energy in January, not the one that looks best in someone else photos.",
+          "- Winter sun in Thailand or Sri Lanka: longest flights, warmest seas, book islands and key stays early\n- Winter sun in the Canary Islands or Dubai: shorter journeys for many travellers, mild to warm days, easy logistics\n- Snow in the Swiss Alps or Tyrol: classic Alpine winter, strong trains, higher costs, pack for real cold\n- Snow in Hokkaido: powder snow and Japanese winter culture, long haul for most visitors\n- Quiet cities in Rome or Lisbon: fewer crowds, cool weather, best for culture and food focused breaks"
+        ]
+      },
+      {
+        "heading": "Practical January planning notes",
+        "body": [
+          "Check passport validity, entry requirements and travel insurance for your exact nationality and destination using official sources, because rules change and general guides cannot cover every case. January weather disruptions, from snow at departure airports to storms at sea, make flexible bookings and buffer time before important commitments worthwhile. Keep the first day light if you cross many time zones.",
+          "Finally, be honest about daylight. Northern destinations in January have short days, which suits cosy city breaks and aurora hunting but frustrates travellers who want long sightseeing days. Southern and tropical destinations give you light and warmth when home is darkest, which is precisely their appeal. Choose the version of January you will actually enjoy, then plan the details around it."
+        ]
+      }
+    ],
+    "published": "2026-12-30",
+    "updated": "2026-12-30",
+    "readingMinutes": 8,
+    "tags": [
+      "January travel",
+      "winter sun",
+      "ski trips",
+      "seasonal travel",
+      "where to go"
+    ],
+    "relatedDestinations": [
+      "thailand",
+      "spain",
+      "dubai",
+      "rome",
+      "lisbon",
+      "zurich",
+      "switzerland"
+    ],
+    "imageKey": "day1-january-places",
+    "faqs": [
+      {
+        "q": "Where is warm in January?",
+        "a": "Thailand, Sri Lanka, Costa Rica and Dubai are typically warm and in a dry season in January, while the Canary Islands are usually mild rather than tropical. These are typical patterns, not forecasts."
+      },
+      {
+        "q": "Where is best for snow in January?",
+        "a": "The Swiss Alps, Tyrol in Austria and Hokkaido in Japan are classic January snow picks, with high resorts usually offering the most reliable conditions of the season."
+      },
+      {
+        "q": "Are Rome and Lisbon good in January?",
+        "a": "Yes for quieter sightseeing: Rome is cool and less crowded, Lisbon is typically mild with some rain. Expect atmosphere and shorter queues rather than guaranteed sunshine."
+      },
+      {
+        "q": "Is January cheaper for travel?",
+        "a": "It varies by destination. Later January is often calmer after school holidays, but peak sun and ski destinations can still be busy and priced accordingly."
+      },
+      {
+        "q": "How do I choose between sun, snow and a city break?",
+        "a": "Start with the days you want, beach, ski or museums, then check flight time, daylight, entry rules and your tolerance for cold or heat."
+      }
+    ],
+    "keyTakeaways": [
+      "Choose sun, snow or quiet city first, then pick the destination.",
+      "Thailand, Sri Lanka, Costa Rica and Dubai suit warm January trips.",
+      "Swiss Alps, Tyrol and Hokkaido suit proper winter snow.",
+      "Rome and Lisbon reward January visitors with space and atmosphere."
+    ],
+    "sources": [
+      {
+        "label": "UK government foreign travel advice for Thailand",
+        "url": "https://www.gov.uk/foreign-travel-advice/thailand"
+      },
+      {
+        "label": "European Union official portal",
+        "url": "https://european-union.europa.eu/index_en"
+      },
+      {
+        "label": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/"
+      }
+    ],
+    "internalLinks": [
+      {
+        "label": "When to visit guide",
+        "href": "/when-to-visit"
+      },
+      {
+        "label": "Destinations hub",
+        "href": "/destinations"
+      },
+      {
+        "label": "Spain country guide",
+        "href": "/destinations/countries/spain"
+      },
+      {
+        "label": "Inspiration hub",
+        "href": "/inspiration"
+      }
+    ]
+  },
+  {
+    "slug": "seven-days-in-thailand-itinerary",
+    "title": "7 Days in Thailand: A First Trip Itinerary That Works",
+    "category": "itineraries",
+    "excerpt": "7 days in Thailand itinerary: three nights in Bangkok, Ayutthaya day trip, then Krabi and Railay or Chiang Mai, with transport and buffer tips.",
+    "intro": "Seven days in Thailand works best as Bangkok plus one other base, not a tour of the whole country. Spend three nights in Bangkok with a day trip to Ayutthaya, then fly south to Krabi for Railay and island time, or swap the beach for Chiang Mai if temples and hills appeal more than the sea.",
+    "sections": [
+      {
+        "heading": "The shape of the week, and why it works",
+        "body": [
+          "A first Thailand trip fails when it tries to include Bangkok, the north and the islands in one week, because every move costs half a day and leaves you tired in places you came to enjoy. This itinerary uses two bases: Bangkok for the capital energy, food and history, and one contrasting second base. You get depth in both, a spare half day for surprises, and a final night positioned for your flight home.",
+          "Choose the southern version, Krabi and Railay, if you want limestone cliffs, boat trips and beach time. Choose the northern version, Chiang Mai, if you prefer temples, night markets, cooking classes and cooler evenings. Both follow the same Bangkok opening, so decide by the kind of days you want in the second half, not by trying to squeeze in both."
+        ]
+      },
+      {
+        "heading": "Days 1 to 3: Bangkok without rushing",
+        "body": [
+          "Day 1 is for arrival, a neighbourhood walk, an early street food dinner and sleep, especially after a long flight. Stay somewhere with easy access to the BTS Skytrain or MRT, because Bangkok traffic can swallow plans. Day 2 covers the historic core: the Grand Palace and Wat Pho in the cooler morning, a river crossing to Wat Arun, then a slower afternoon and an evening in Yaowarat for street food.",
+          "Day 3 is your flexible Bangkok day. Options include the Jim Thompson House, a canal boat trip, Chatuchak Weekend Market if your dates align, or simply malls and cafes if heat or rain wins. Keep this day loose on purpose: first trips always generate a list of things you meant to do, and a buffer day is where they land. Dress modestly for temples, carry water, and start early to beat both heat and crowds."
+        ]
+      },
+      {
+        "heading": "Day 4: Ayutthaya as a day trip",
+        "body": [
+          "Ayutthaya, the former capital, makes an ideal day trip from Bangkok by train, private car or organised tour, with brick prangs, Buddha statues and riverside ruins spread across an island city. Go early, hire a bicycle or tuk tuk locally if you are confident, and prioritise a few major sites rather than trying to see every ruin in the heat. A guide adds real value here, because the history is layered and not always explained on site.",
+          "Return to Bangkok for the night rather than moving hotels, which keeps packing simple before your flight south or north. If you prefer, swap Ayutthaya for a slower Bangkok day and visit a floating market instead, but be honest about travel time: some famous markets involve long drives. The point of day 4 is history and contrast, not another exhausting checklist."
+        ]
+      },
+      {
+        "heading": "Days 5 to 7, option A: fly south to Krabi and Railay",
+        "body": [
+          "On day 5, fly from Bangkok to Krabi, transfer to Ao Nang or directly by boat toward Railay, and keep the afternoon for a first swim and sunset. Railay is reached by boat and has no roads, which gives it a cut-off, relaxed feel between dramatic limestone cliffs. Book accommodation with your transfer in mind, and keep luggage light enough for boat landings.",
+          "Day 6 is your boat day: a longtail trip to nearby islands or a kayaking tour through mangroves and lagoons, chosen according to sea conditions and local advice. Day 7 stays slow, with a beach morning, a viewpoint walk if energy allows, and travel back toward Krabi airport or onward. Build in weather flexibility, because sea trips can be rescheduled, and never plan a tight same-day connection after a boat journey."
+        ]
+      },
+      {
+        "heading": "Days 5 to 7, option B: Chiang Mai instead of the beach",
+        "body": [
+          "If you choose the north, fly from Bangkok to Chiang Mai on day 5 and spend the afternoon in the old city, visiting a temple or two and settling into a slower rhythm. Day 6 suits a cooking class, a market tour, or a responsible day trip into the hills, researched carefully so animal and community experiences are ethical and well run. Evenings belong to night markets and northern Thai food, which tastes distinctly different from Bangkok cooking.",
+          "Day 7 can include Doi Suthep temple above the city in the morning, then a relaxed final afternoon before flying back to Bangkok or onward. Chiang Mai evenings are typically cooler than Bangkok in the cool season, so pack a light layer. This version trades swimming for culture and food, and many first-time visitors find it the more memorable half of the trip."
+        ]
+      },
+      {
+        "heading": "Transport, buffers and booking order",
+        "body": [
+          "Book in this order: international flights, Bangkok hotel, domestic flight, second base hotel, then tours and transfers. Domestic flights in Thailand are frequent on main routes, but check baggage allowances carefully, because low cost fares may exclude checked bags. For airport transfers, agree prices in advance where possible, use official taxi queues or reputable apps, and allow generous time for Bangkok traffic.",
+          "Buffers are the difference between a trip and an ordeal. Avoid landing in Bangkok and immediately connecting to a boat, avoid a dawn flight after a late night market, and keep your last night within easy reach of your departure airport if your flight home is early. Travel insurance, passport validity and entry requirements should be checked against official guidance for your nationality well before departure."
+        ]
+      },
+      {
+        "heading": "Day by day summary and common mistakes",
+        "body": [
+          "Here is the week at a glance, with the southern option shown. Swap days 5 to 7 for Chiang Mai if you prefer the north, keeping the same pacing.",
+          "- Day 1: Arrive Bangkok, settle in, street food dinner, early night\n- Day 2: Grand Palace, Wat Pho, Wat Arun, Yaowarat evening\n- Day 3: Flexible Bangkok day, markets, canals or museums\n- Day 4: Ayutthaya day trip, sleep Bangkok\n- Day 5: Fly to Krabi, boat to Railay or Ao Nang, sunset swim\n- Day 6: Island boat trip or kayaking, weather permitting\n- Day 7: Slow beach morning, travel onward or home\n- Mistakes to avoid: three bases in a week, tight boat to flight connections, no buffer day, temple visits without modest clothing"
+        ]
+      }
+    ],
+    "published": "2026-12-30",
+    "updated": "2026-12-30",
+    "readingMinutes": 8,
+    "tags": [
+      "Thailand itinerary",
+      "7 days",
+      "Bangkok",
+      "Krabi",
+      "Chiang Mai",
+      "Ayutthaya"
+    ],
+    "relatedDestinations": [
+      "thailand",
+      "bangkok"
+    ],
+    "imageKey": "day1-thailand-itinerary",
+    "faqs": [
+      {
+        "q": "Is 7 days enough for Thailand?",
+        "a": "Seven days is enough for Bangkok plus one other base, such as Krabi and Railay or Chiang Mai. Trying to add a third base usually means more transit than experience."
+      },
+      {
+        "q": "Should I choose Krabi or Chiang Mai for the second half?",
+        "a": "Choose Krabi and Railay for beaches, cliffs and boat trips. Choose Chiang Mai for temples, night markets, cooking classes and cooler evenings."
+      },
+      {
+        "q": "Is Ayutthaya worth a day trip from Bangkok?",
+        "a": "Yes. The former capital offers major historic ruins within a manageable day trip, and returning to sleep in Bangkok keeps the week simple."
+      },
+      {
+        "q": "How should I travel between Bangkok and the south or north?",
+        "a": "Domestic flights are the practical choice in a one week trip. Check baggage allowances and allow generous airport transfer time in Bangkok traffic."
+      },
+      {
+        "q": "What is the biggest first trip mistake in Thailand?",
+        "a": "Overpacking the route. Two bases, one buffer day and realistic transfer times produce a far better week than chasing every famous name."
+      }
+    ],
+    "keyTakeaways": [
+      "Two bases in seven days: Bangkok plus Krabi or Chiang Mai.",
+      "Ayutthaya works as a day trip, sleeping back in Bangkok.",
+      "Keep day 3 flexible and protect transfer buffers.",
+      "Book domestic flights and check baggage before tours."
+    ],
+    "sources": [
+      {
+        "label": "UK government foreign travel advice for Thailand",
+        "url": "https://www.gov.uk/foreign-travel-advice/thailand"
+      },
+      {
+        "label": "UNESCO listing for the Historic City of Ayutthaya",
+        "url": "https://whc.unesco.org/en/list/576/"
+      }
+    ],
+    "internalLinks": [
+      {
+        "label": "Thailand country guide",
+        "href": "/destinations/countries/thailand"
+      },
+      {
+        "label": "Bangkok city guide",
+        "href": "/destinations/cities/bangkok"
+      },
+      {
+        "label": "Itineraries hub",
+        "href": "/itineraries"
+      },
+      {
+        "label": "Itinerary builder tool",
+        "href": "/travel-tools/itinerary-builder"
+      }
+    ]
+  },
+  {
+    "slug": "how-to-find-cheap-flights-in-january",
+    "title": "How to Find Cheap Flights in January Without the Myths",
+    "category": "travel-technology",
+    "excerpt": "How to find cheap flights in January without myths: post-holiday demand, date grids, price tracking and total cost including bags and transfers.",
+    "intro": "Cheap January flights come from flexibility, not tricks: demand typically falls after the Christmas and New Year peak, so travellers who can shift dates, compare nearby airports and track prices do best. Use a date grid, check the total cost including bags and transfers, and book when a fare fits your budget rather than chasing a mythical perfect day.",
+    "sections": [
+      {
+        "heading": "Why January can be cheaper, and when it is not",
+        "body": [
+          "After the festive peak, many routes see softer demand in January as people return to work and school, and airlines price seats to fill planes. That pattern is strongest on routes driven by holiday travel and weakest where January is itself peak season, such as ski weekends, winter sun escapes, or major events. A cheap month in general does not mean your exact route and dates are cheap.",
+          "This distinction matters because disappointment usually comes from expecting a universal sale. Think of January as a month with more soft spots to find, especially midweek and outside school holidays, rather than a month where every fare drops. If your dates are fixed around a popular event or resort, flexibility on airport, time of day and airline may matter more than the calendar."
+        ]
+      },
+      {
+        "heading": "The midweek pattern, stated honestly",
+        "body": [
+          "Analysis of flight prices published by Google Flights has generally reported that flying midweek, particularly on Tuesdays, Wednesdays and Saturdays, tends to be cheaper than flying on Fridays and Sundays on many routes. Treat that as a tendency to test on your route, not a guarantee or a fixed saving, because pricing varies by market, season and how full a specific flight already is.",
+          "The practical move is simple: when your plans allow, price a midweek departure and return against your original weekend dates and compare like for like, including baggage and times. Sometimes the difference is meaningful, sometimes it vanishes once airport transfers or an extra hotel night are added. Evidence from your own search beats any general rule, including this one."
+        ]
+      },
+      {
+        "heading": "Use date grids and flexible search properly",
+        "body": [
+          "Start with a flexible date view, such as a calendar or date grid, rather than searching one date at a time. Look at a whole month, note the cheapest clusters, then check whether those dates still work with leave, accommodation and events at your destination. A fare that saves money but costs two extra hotel nights may not save anything at all.",
+          "Search nearby airports on both ends where geography allows, and consider open jaw routings, flying into one city and out of another, if your trip moves in one direction. Keep a short note of the best few options with total prices and times, because fares change and memory is unreliable. Screenshot or save the details you are comparing so you judge real options, not impressions."
+        ]
+      },
+      {
+        "heading": "Price tracking without obsession",
+        "body": [
+          "Set price alerts for your route and dates, then check them at sensible intervals rather than refreshing hourly. Tracking works best when you start early enough to see movement, have a target budget in mind, and are ready to book when a fare reaches it. Waiting for a further drop after a good fare appears is a gamble, and January soft spots can fill once other travellers spot them.",
+          "Booking windows are guidance, not promises. For many leisure routes, booking some weeks to a few months ahead gives a good balance of choice and price, while very late booking on popular routes usually means fewer options. Your route, season and flexibility matter more than any single rule, so use alerts and date grids to learn your specific market instead of obeying a generic countdown."
+        ]
+      },
+      {
+        "heading": "Compare total cost, not headline fare",
+        "body": [
+          "The cheapest headline fare can become the most expensive trip once checked bags, seat selection, airport transfers, parking, food during long layovers and an extra hotel night are added. Compare total trip cost for each serious option, including the cost of arriving at an awkward hour or a distant airport. A slightly higher fare into a central airport at a civilised time is often the better buy.",
+          "Read fare conditions before paying: change fees, refund rules, baggage dimensions, and whether separate tickets leave you unprotected if a first flight is delayed. Self transfer itineraries can be fine with generous buffers and hand luggage only, but risky with tight connections and checked bags. Cheap is only cheap if the trip still works when something runs late."
+        ]
+      },
+      {
+        "heading": "Myths to drop, habits to keep",
+        "body": [
+          "You do not need incognito mode rituals, Tuesday midnight booking ceremonies, or fear that searching twice raises your price. Prices move because inventory and demand move, and the same fare can differ across sellers and fare classes. What actually helps is boring: flexibility, early tracking, total cost comparison, and booking a good fare when you see it.",
+          "Keep habits that compound: travel light when you can, hold flexible dates where possible, collect loyalty points only if they do not distort your choices, and keep documents and payment methods ready so a good fare does not vanish while you search for a passport. January rewards prepared, flexible travellers far more than secret tricks."
+        ]
+      },
+      {
+        "heading": "A January flight search checklist",
+        "body": [
+          "Run through this sequence for each January trip, and stop when you find a fare that fits your budget and schedule. Perfection is not required.",
+          "- Price your exact dates, then a flexible date grid for the whole month\n- Test midweek departures against weekend dates, like for like\n- Compare nearby airports and open jaw routings where sensible\n- Set price alerts early and define a book-it budget\n- Add bags, seats, transfers and extra nights to every fare\n- Check change, refund and connection protection terms\n- Book when a good total fare appears, then stop searching"
+        ]
+      }
+    ],
+    "published": "2026-12-30",
+    "updated": "2026-12-30",
+    "readingMinutes": 7,
+    "tags": [
+      "cheap flights",
+      "January travel",
+      "flight booking",
+      "travel technology",
+      "price tracking"
+    ],
+    "relatedDestinations": [
+      "london",
+      "new-york",
+      "dubai",
+      "bangkok"
+    ],
+    "imageKey": "day1-cheap-flights",
+    "faqs": [
+      {
+        "q": "Are flights really cheaper in January?",
+        "a": "Often, because demand typically falls after the Christmas and New Year peak on many routes. January peak routes such as ski and winter sun trips can still be expensive."
+      },
+      {
+        "q": "Is it cheaper to fly midweek?",
+        "a": "Google Flights analysis has generally reported midweek departures tend to be cheaper than Friday or Sunday on many routes. Test it on your route rather than assuming a fixed saving."
+      },
+      {
+        "q": "When should I book January flights?",
+        "a": "Start tracking early, use flexible dates, and book when a total fare fits your budget. Booking windows are guidance, not a promise for any specific route."
+      },
+      {
+        "q": "What hidden costs should I add to a cheap fare?",
+        "a": "Checked bags, seat selection, airport transfers, parking, long layover food and any extra hotel night. Compare total trip cost, not headline fare."
+      },
+      {
+        "q": "Does searching in incognito mode lower flight prices?",
+        "a": "There is no reliable evidence that it does. Flexibility, date grids, price alerts and total cost comparison are the habits that actually help."
+      }
+    ],
+    "keyTakeaways": [
+      "January demand often softens after the festive peak.",
+      "Midweek flying tends to help, but test it on your route.",
+      "Date grids and price alerts beat booking myths.",
+      "Always compare total cost including bags and transfers."
+    ],
+    "sources": [
+      {
+        "label": "IATA, the airline industry association",
+        "url": "https://www.iata.org/"
+      },
+      {
+        "label": "EU air passenger rights guidance",
+        "url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm"
+      }
+    ],
+    "internalLinks": [
+      {
+        "label": "Travel budget calculator",
+        "href": "/travel-tools/travel-budget-calculator"
+      },
+      {
+        "label": "Trip planner tool",
+        "href": "/travel-tools/trip-planner"
+      },
+      {
+        "label": "Visa and travel requirements",
+        "href": "/visa-travel-requirements"
+      },
+      {
+        "label": "Travel guides hub",
+        "href": "/travel-guides"
+      }
+    ]
+  }
+];

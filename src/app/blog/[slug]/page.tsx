@@ -50,7 +50,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
             <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {articles.map((g) => (
                 <Link key={g.slug} href={articleHref(g.slug)} className="card group io block">
-                  <Photo imageKey={g.category} alt={`${g.title} travel photography`} className="h-40" />
+                  <Photo imageKey={g.imageKey || g.category} alt={`${g.title} travel photography`} className="h-40" />
                   <div className="p-6">
                   <h3 className="font-display text-xl font-bold">{g.title}</h3>
                   <p className="mt-2 text-sm leading-relaxed text-[var(--muted)]">{g.excerpt}</p>

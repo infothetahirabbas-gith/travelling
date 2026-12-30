@@ -117,6 +117,16 @@ export const ARTICLE_PLACEMENT: Record<string, { hub: string; sub: string; serie
   "what-to-book-ahead-and-what-to-leave-open": { hub: "travel-planning-guides", sub: "travel-tips-and-hacks", series: "Travel Mistakes" },
   "eating-well-in-a-new-city-without-a-reservation": { hub: "food-culture-heritage", sub: "world-food-and-cuisine", series: "Worth the Trip?" },
   "how-travel-technology-changed-the-first-day": { hub: "travel-technology-aviation", sub: "travel-technology", series: "Before You Go" },
+  "rome-in-january-city-break-guide": { hub: "destinations-geography", sub: "destination-guides", series: "48 Hours in..." },
+  "january-budget-travel-guide": { hub: "travel-styles-experiences", sub: "budget-travel", series: "Travel on a Budget" },
+  "winter-travel-insurance-guide": { hub: "travel-planning-guides", sub: "travel-insurance", series: "Before You Go" },
+  "uk-eta-explained": { hub: "visa-travel-requirements", sub: "visa-and-immigration-guides", series: "Before You Go" },
+  "how-to-choose-where-to-stay-in-winter": { hub: "accommodation-hospitality", sub: "accommodation-guides", series: "Before You Go" },
+  "bangkok-street-food-guide": { hub: "food-culture-heritage", sub: "street-food-discoveries", series: "Worth the Trip?" },
+  "northern-lights-in-january-guide": { hub: "nature-adventure", sub: "stargazing-and-dark-sky", series: "World's Greatest" },
+  "best-places-to-travel-in-january": { hub: "seasonal-holiday-travel", sub: "seasonal-travel", series: "Before You Go" },
+  "seven-days-in-thailand-itinerary": { hub: "itineraries-travel-routes", sub: "extraordinary-journeys", series: "The Ultimate Guide" },
+  "how-to-find-cheap-flights-in-january": { hub: "travel-technology-aviation", sub: "travel-technology", series: "Travel Mistakes" },
 };
 
 export const COUNTRY_SERIES_INTENTS = [

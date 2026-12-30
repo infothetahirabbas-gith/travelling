@@ -39,6 +39,9 @@ export type Article = {
   slug: string; title: string; category: string; excerpt: string; intro: string;
   sections: { heading: string; body: string[] }[]; published: string; updated: string;
   readingMinutes: number; tags: string[]; relatedDestinations: string[];
+  imageKey?: string; faqs?: Faq[]; keyTakeaways?: string[];
+  sources?: { label: string; url: string }[];
+  internalLinks?: { label: string; href: string }[];
 };
 export type Itinerary = {
   slug: string; title: string; destination: string; destinationHref: string;

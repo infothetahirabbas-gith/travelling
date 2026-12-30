@@ -115,7 +115,7 @@ export function ArticlePage({ article, base, parentLabel, parentHref, related, c
   });
   return (
     <>
-      <PageHero eyebrow={`${parentLabel} | ${titleCase(article.category)}`} title={article.title} copy={article.excerpt} imageKey={article.category} />
+      <PageHero eyebrow={`${parentLabel} | ${titleCase(article.category)}`} title={article.title} copy={article.excerpt} imageKey={article.imageKey || article.category} />
       <Breadcrumbs items={[{ label: parentLabel, href: parentHref }, { label: categoryLabel || titleCase(article.category), href: categoryHref || `${base}/${article.category}` }, { label: article.title }]} />
       <article className="wrap grid gap-12 py-10 lg:grid-cols-[1fr_320px]">
         <div>
@@ -126,15 +126,36 @@ export function ArticlePage({ article, base, parentLabel, parentHref, related, c
             <span>{article.readingMinutes} minute read</span>
           </p>
           <figure className="io mb-8 overflow-hidden rounded-3xl">
-            <Photo imageKey={article.category} alt={`${article.title} travel photography`} className="h-72 md:h-96" credit eager width={1280} />
+            <Photo imageKey={article.imageKey || article.category} alt={`${article.title} travel photography`} className="h-72 md:h-96" credit eager width={1280} />
           </figure>
           <p className="text-xl leading-relaxed">{article.intro}</p>
+          {article.keyTakeaways && article.keyTakeaways.length > 0 && (
+            <div className="mt-6 rounded-3xl bg-white p-6">
+              <h2 className="font-display text-xl font-bold">Key takeaways</h2>
+              <ul className="mt-3 list-disc space-y-2 pl-6 leading-relaxed">
+                {article.keyTakeaways.map((t) => <li key={t.slice(0, 40)}>{t}</li>)}
+              </ul>
+            </div>
+          )}
           {article.sections.map((s) => (
             <section key={s.heading} id={s.heading.toLowerCase().replace(/[^a-z0-9]+/g, "-")} className="mt-10">
               <h2 className="font-display text-3xl font-bold">{s.heading}</h2>
-              <div className="prose-t mt-4">{s.body.map((p) => <p key={p.slice(0, 40)}>{p}</p>)}</div>
+              <div className="prose-t mt-4">{s.body.map((p) => p.startsWith("- ") ? <ul key={p.slice(0, 40)} className="list-disc space-y-1 pl-6">{p.split("\n").map((li) => <li key={li.slice(0, 40)}>{li.replace(/^- /, "")}</li>)}</ul> : <p key={p.slice(0, 40)}>{p}</p>)}</div>
             </section>
           ))}
+          {article.faqs && article.faqs.length > 0 && (
+            <section className="mt-12">
+              <h2 className="font-display text-3xl font-bold">Frequently asked questions</h2>
+              <div className="mt-4 space-y-4">
+                {article.faqs.map((f) => (
+                  <div key={f.q} className="rounded-3xl bg-white p-6">
+                    <h3 className="font-display text-lg font-bold">{f.q}</h3>
+                    <p className="mt-2 leading-relaxed text-[var(--muted)]">{f.a}</p>
+                  </div>
+                ))}
+              </div>
+            </section>
+          )}
           <div className="mt-12 rounded-3xl bg-white p-6">
             <h2 className="font-display text-xl font-bold">Sources and verification</h2>
             <p className="mt-2 leading-relaxed text-[var(--muted)]">
@@ -142,7 +163,14 @@ export function ArticlePage({ article, base, parentLabel, parentHref, related, c
               Rules, hours and prices change, so confirm changing details with official sources before you travel.
               See our <Link className="font-semibold text-[var(--teal-dark)] underline" href="/fact-checking-policy">fact-checking policy</Link>.
             </p>
-            <div className="mt-4"><ChipRow items={destLinks} /></div>
+            {article.sources && article.sources.length > 0 && (
+              <ul className="mt-3 list-disc space-y-1 pl-6">
+                {article.sources.map((src) => (
+                  <li key={src.url}><a className="font-semibold text-[var(--teal-dark)] underline" href={src.url} target="_blank" rel="noopener noreferrer">{src.label}</a></li>
+                ))}
+              </ul>
+            )}
+            <div className="mt-4"><ChipRow items={[...destLinks, ...(article.internalLinks || [])]} /></div>
           </div>
           <div className="mt-8 rounded-3xl bg-[var(--ink)] p-6 text-white">
             <h2 className="font-display text-2xl font-bold">Travel smarter, every week</h2>
@@ -165,7 +193,7 @@ export function ArticlePage({ article, base, parentLabel, parentHref, related, c
               {related.map((r) => (
                 <li key={r.slug}>
                   <Link href={r.slug.startsWith("/") ? r.slug : `${base}/${r.slug}`} className="group flex items-center gap-3">
-                    <Photo imageKey={r.category} alt={`${r.title} travel photography`} className="h-14 w-20 shrink-0 rounded-xl" width={640} />
+                    <Photo imageKey={r.imageKey || r.category} alt={`${r.title} travel photography`} className="h-14 w-20 shrink-0 rounded-xl" width={640} />
                     <span><span className="font-semibold group-hover:text-[var(--teal-dark)]">{r.title}</span>
                     <span className="block text-sm text-[var(--muted)]">{r.readingMinutes} minute read</span></span>
                   </Link>
@@ -183,6 +211,12 @@ export function ArticlePage({ article, base, parentLabel, parentHref, related, c
           </div>
         </aside>
       </article>
+{article.faqs && article.faqs.length > 0 && (
+        <JsonLd data={{
+          "@context": "https://schema.org", "@type": "FAQPage",
+          mainEntity: article.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+        }} />
+      )}
       <JsonLd data={{
         "@context": "https://schema.org", "@type": base === "/blog" ? "BlogPosting" : "Article",
         headline: article.title, description: article.excerpt, datePublished: article.published, dateModified: article.updated,

@@ -3,7 +3,7 @@ export const SITE = {
   tagline: "Discover the world. Plan smarter. Travel better.",
   description:
     "Travelling is a global travel discovery, planning and destination intelligence platform. Explore countries, cities, attractions, travel styles, itineraries, guides and practical planning tools.",
-  url: process.env.NEXT_PUBLIC_SITE_URL || "https://travelling.vercel.app",
+  url: process.env.NEXT_PUBLIC_SITE_URL || "https://travelling-phi-ten.vercel.app",
 };
 export const NAV = [
   { label: "Home", href: "/" },

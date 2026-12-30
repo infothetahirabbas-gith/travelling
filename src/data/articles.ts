@@ -1,4 +1,6 @@
 import type { Article } from "./types";
+import { day1A } from "./day1-a";
+import { day1B } from "./day1-b";
 
 export const guides: Article[] = [
   {
@@ -404,7 +406,7 @@ export const guides: Article[] = [
   }
 ];
 
-export const blogPosts: Article[] = [
+const blogPostsBase: Article[] = [
   {
     "slug": "why-shoulder-season-is-the-smart-travellers-secret",
     "title": "Why Shoulder Season Is the Smart Traveller's Secret",
@@ -706,3 +708,5 @@ export const blogPosts: Article[] = [
     ]
   }
 ];
+
+export const blogPosts: Article[] = [...blogPostsBase, ...day1A, ...day1B];

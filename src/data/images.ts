@@ -1282,7 +1282,87 @@ export const IMAGES: Record<string, TravelImage> = {
   "license": "CC BY-SA 2.0",
   "source": "https://commons.wikimedia.org/wiki/File:Dog_Walk_on_Bandon_Beach,_OR_1976_(14853892382).jpg",
   "title": "Dog Walk on Bandon Beach, OR 1976 (14853892382)"
- }
+ },
+ "day1-rome-january": {
+ "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Foro_Romano_Musei_Capitolini_Roma.jpg/1280px-Foro_Romano_Musei_Capitolini_Roma.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+ "alt": "Roman Forum in Rome under winter light",
+ "credit": "Wolfgang Moroder",
+ "license": "CC BY-SA 3.0",
+ "source": "https://commons.wikimedia.org/wiki/File:Foro_Romano_Musei_Capitolini_Roma.jpg",
+ "title": "Foro Romano Musei Capitolini Roma"
+},
+ "day1-january-budget": {
+ "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/0020-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%AA%E0%B8%B4%E0%B8%87%E0%B8%AB%E0%B9%8C%E0%B8%A7%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3.jpg/1280px-0020-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%AA%E0%B8%B4%E0%B8%87%E0%B8%AB%E0%B9%8C%E0%B8%A7%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+ "alt": "Chiang Mai old town, a budget friendly January base",
+ "credit": "Nawit science",
+ "license": "CC BY-SA 4.0",
+ "source": "https://commons.wikimedia.org/wiki/File:0020-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%AA%E0%B8%B4%E0%B8%87%E0%B8%AB%E0%B9%8C%E0%B8%A7%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3.jpg",
+ "title": "0020-วัดพระสิงห์วรมหาวิหาร"
+},
+ "day1-winter-insurance": {
+ "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/View_of_Val_Thorens_in_the_morning_from_Boismint_1.jpg/1280px-View_of_Val_Thorens_in_the_morning_from_Boismint_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+ "alt": "Val Thorens ski resort in the French Alps on a winter morning",
+ "credit": "DimiTalen",
+ "license": "CC0",
+ "source": "https://commons.wikimedia.org/wiki/File:View_of_Val_Thorens_in_the_morning_from_Boismint_1.jpg",
+ "title": "View of Val Thorens in the morning from Boismint 1"
+},
+ "day1-uk-eta": {
+ "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Passport_stamps_18-19.jpg/1280px-Passport_stamps_18-19.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+ "alt": "Passport pages with entry stamps",
+ "credit": "Jon Rawlinson",
+ "license": "CC BY 2.0",
+ "source": "https://commons.wikimedia.org/wiki/File:Passport_stamps_18-19.jpg",
+ "title": "Passport stamps 18-19"
+},
+ "day1-winter-stay": {
+ "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Tamatsukuri_onsen_yado02s3648.jpg/1280px-Tamatsukuri_onsen_yado02s3648.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+ "alt": "Traditional Japanese ryokan room interior",
+ "credit": "663highland",
+ "license": "CC BY 2.5",
+ "source": "https://commons.wikimedia.org/wiki/File:Tamatsukuri_onsen_yado02s3648.jpg",
+ "title": "Tamatsukuri onsen yado02s3648"
+},
+ "day1-bangkok-food": {
+ "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/%282022%29_%E0%B8%95%E0%B8%B6%E0%B8%81%E0%B9%81%E0%B8%96%E0%B8%A7%E0%B8%A3%E0%B8%B4%E0%B8%A1%E0%B8%96%E0%B8%99%E0%B8%99%E0%B9%80%E0%B8%A2%E0%B8%B2%E0%B8%A7%E0%B8%A3%E0%B8%B2%E0%B8%8A_%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%AA%E0%B8%B1%E0%B8%A1%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%98%E0%B8%A7%E0%B8%87%E0%B8%A8%E0%B9%8C_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_%284%29.jpg/1280px-%282022%29_%E0%B8%95%E0%B8%B6%E0%B8%81%E0%B9%81%E0%B8%96%E0%B8%A7%E0%B8%A3%E0%B8%B4%E0%B8%A1%E0%B8%96%E0%B8%99%E0%B8%99%E0%B9%80%E0%B8%A2%E0%B8%B2%E0%B8%A7%E0%B8%A3%E0%B8%B2%E0%B8%8A_%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%AA%E0%B8%B1%E0%B8%A1%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%98%E0%B8%A7%E0%B8%87%E0%B8%A8%E0%B9%8C_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_%284%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+ "alt": "Yaowarat Road street food scene in Bangkok at night",
+ "credit": "กสิณธร ราชโอรส",
+ "license": "CC BY-SA 4.0",
+ "source": "https://commons.wikimedia.org/wiki/File:(2022)_%E0%B8%95%E0%B8%B6%E0%B8%81%E0%B9%81%E0%B8%96%E0%B8%A7%E0%B8%A3%E0%B8%B4%E0%B8%A1%E0%B8%96%E0%B8%99%E0%B8%99%E0%B9%80%E0%B8%A2%E0%B8%B2%E0%B8%A7%E0%B8%A3%E0%B8%B2%E0%B8%8A_%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%AA%E0%B8%B1%E0%B8%A1%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%98%E0%B8%A7%E0%B8%87%E0%B8%A8%E0%B9%8C_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_(4).jpg",
+ "title": "(2022) ตึกแถวริมถนนเยาวราช เขตสัมพันธวงศ์ กรุงเทพมหานคร (4)"
+},
+ "day1-northern-lights": {
+ "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Troms%C3%B8_sentrum_%285835702754%29.jpg/1280px-Troms%C3%B8_sentrum_%285835702754%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+ "alt": "Tromso in Norway under Arctic winter skies",
+ "credit": "The Municipality of Tromsø from Tromsø, Norway",
+ "license": "CC BY 2.0",
+ "source": "https://commons.wikimedia.org/wiki/File:Troms%C3%B8_sentrum_(5835702754).jpg",
+ "title": "Tromsø sentrum (5835702754)"
+},
+ "day1-january-places": {
+ "src": "https://upload.wikimedia.org/wikipedia/commons/6/67/Aerial_image_of_the_coast_of_Gran_Canaria.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+ "alt": "Aerial view of the Gran Canaria coast in the Canary Islands",
+ "credit": "JUAN RAMON RODRIGUEZ SOSA",
+ "license": "CC BY-SA 2.0",
+ "source": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_coast_of_Gran_Canaria.jpg",
+ "title": "Aerial image of the coast of Gran Canaria"
+},
+ "day1-thailand-itinerary": {
+ "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Railay_Beach_5.jpg/1280px-Railay_Beach_5.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+ "alt": "Railay Beach limestone cliffs and turquoise sea in Thailand",
+ "credit": "kallerna",
+ "license": "CC BY-SA 3.0",
+ "source": "https://commons.wikimedia.org/wiki/File:Railay_Beach_5.jpg",
+ "title": "Railay Beach 5"
+},
+ "day1-cheap-flights": {
+ "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Airbus_A350-941_F-WWCF_MSN002_blended_winglet_ILA_Berlin_2016_08.jpg/1280px-Airbus_A350-941_F-WWCF_MSN002_blended_winglet_ILA_Berlin_2016_08.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+ "alt": "Airplane winglet above the clouds",
+ "credit": "Julian Herzog (Website)",
+ "license": "CC BY 4.0",
+ "source": "https://commons.wikimedia.org/wiki/File:Airbus_A350-941_F-WWCF_MSN002_blended_winglet_ILA_Berlin_2016_08.jpg",
+ "title": "Airbus A350-941 F-WWCF MSN002 blended winglet ILA Berlin 2016 08"
+}
 };
-export const IMAGE_COUNT = 160;
-export const UNIQUE_IMAGE_COUNT = 136;
+export const IMAGE_COUNT = 170;
+export const UNIQUE_IMAGE_COUNT = 146;

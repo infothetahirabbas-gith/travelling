@@ -86,9 +86,9 @@ export default function Page() {
         <section className="pb-8">
           <SectionHead eyebrow="Latest articles" title="Recently published" />
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {blogPosts.map((g) => (
+            {[...blogPosts].reverse().map((g) => (
               <Link key={g.slug} href={articleHref(g.slug)} className="card group io block">
-                <Photo imageKey={g.category} alt={`${g.title} travel photography`} className="h-44" />
+                <Photo imageKey={g.imageKey || g.category} alt={`${g.title} travel photography`} className="h-44" />
                 <div className="p-6">
                   <p className="eyebrow">{g.category.replace(/-/g, " ")}</p>
                   <h3 className="font-display mt-1 text-xl font-bold group-hover:text-[var(--teal-dark)]">{g.title}</h3>

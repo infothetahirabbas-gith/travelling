@@ -299,7 +299,7 @@ export default function Home() {
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {guides.slice(0, 4).map((g) => (
             <Link key={g.slug} href={`/travel-guides/${g.slug}`} className="card group io block">
-              <Photo imageKey={g.category} alt={`${g.title} travel photography`} className="h-36" width={640} />
+              <Photo imageKey={g.imageKey || g.category} alt={`${g.title} travel photography`} className="h-36" width={640} />
               <div className="p-6">
                 <h3 className="font-display text-xl font-bold group-hover:text-[var(--teal-dark)]">{g.title}</h3>
                 <p className="mt-2 line-clamp-3 text-sm leading-relaxed text-[var(--muted)]">{g.excerpt}</p>
@@ -340,9 +340,9 @@ export default function Home() {
         <SectionHead eyebrow="Featured articles" title="From the Travelling blog"
           href="/blog" linkLabel="All articles" />
         <div className="grid gap-5 md:grid-cols-3">
-          {blogPosts.slice(0, 3).map((g, i) => (
+          {[...blogPosts].slice(-3).reverse().map((g, i) => (
             <Link key={g.slug} href={articleHref(g.slug)} className={`card group io block ${i === 0 ? "md:col-span-1" : ""}`}>
-              <Photo imageKey={g.category} alt={`${g.title} travel photography`} className={i === 0 ? "h-60" : "h-44"} credit={i === 0} />
+              <Photo imageKey={g.imageKey || g.category} alt={`${g.title} travel photography`} className={i === 0 ? "h-60" : "h-44"} credit={i === 0} />
               <div className="p-6">
                 <p className="eyebrow">{g.category.replace(/-/g, " ")}</p>
                 <h3 className="font-display mt-2 text-2xl font-bold group-hover:text-[var(--teal-dark)]">{g.title}</h3>

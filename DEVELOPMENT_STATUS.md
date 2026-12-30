@@ -88,3 +88,48 @@ weather, unverified hours, or misleading booking. Em dash count 0.
   production is unaffected.
 - Pending credentials unchanged: DATABASE_URL, auth, email/newsletter, maps,
   weather/flights/hotels APIs, GA4, Search Console, affiliate/advertising.
+
+## Daily 10 articles programme (from 30 December 2026)
+- Governing: docs/ULTIMATE-SEO-ARTICLE-MASTER-PROMPT.md and
+  docs/ARTICLE-RESEARCH-CHECKLIST.md (Tahir, 30 Dec 2026). Topics selected by
+  Muse using Google, Google Trends signals, competitors and PAA; 15-field
+  research sheet per article under docs/research/<date>/; keywords, entities
+  and NLP terms kept separate; no invented volumes, difficulty, stats, prices,
+  reviews or visa rules; honest Phase 13 scoring; em dash 0; unique licensed
+  thumbnail per article with credit, licence, alt, URL verified HTTP 200.
+- Rotation: 10 of 12 editorial hubs per day, 2 resting hubs rotate. Cron
+  travelling-daily-10-articles runs daily from 31 Dec.
+- Day 1, 30 Dec 2026: 10 articles published, total editorial articles 16 of
+  60-article first milestone (was 6), plus 8 practical guides. Resting hubs
+  Day 1: Travel Research and Comparisons, Travel Stories and Inspiration
+  (weakest late-December seasonal fit; both return Day 2 rotation).
+  1. Destinations and Geography: Rome in January: The Complete Winter City
+     Break Guide, /blog/destinations-geography/destination-guides/rome-in-january-city-break-guide
+  2. Travel Styles and Experiences: January Budget Travel: How to Travel for
+     Less After the Holidays, /blog/travel-styles-experiences/budget-travel/january-budget-travel-guide
+  3. Travel Planning and Guides: Winter Travel Insurance: What It Covers and
+     What It Excludes, /blog/travel-planning-guides/travel-insurance/winter-travel-insurance-guide
+  4. Visa and Travel Requirements: UK ETA Explained: Who Needs One and How to
+     Apply, /blog/visa-travel-requirements/visa-and-immigration-guides/uk-eta-explained
+     (official GOV.UK sources, last verified 30 Dec 2026, no guarantee)
+  5. Accommodation and Hospitality: How to Choose Where to Stay in Winter:
+     Hotel, Apartment or Hostel, /blog/accommodation-hospitality/accommodation-guides/how-to-choose-where-to-stay-in-winter
+  6. Food, Culture and Heritage: Bangkok Street Food Guide: What to Eat and
+     How to Order, /blog/food-culture-heritage/street-food-discoveries/bangkok-street-food-guide
+  7. Nature and Adventure: Northern Lights in January: Where to Go and How to
+     Plan, /blog/nature-adventure/stargazing-and-dark-sky/northern-lights-in-january-guide
+  8. Seasonal and Holiday Travel: Best Places to Travel in January: Winter Sun
+     and Snow Picks, /blog/seasonal-holiday-travel/seasonal-travel/best-places-to-travel-in-january
+  9. Itineraries and Travel Routes: 7 Days in Thailand: A First Trip Itinerary
+     That Works, /blog/itineraries-travel-routes/extraordinary-journeys/seven-days-in-thailand-itinerary
+  10. Travel Technology and Aviation: How to Find Cheap Flights in January
+      Without the Myths, /blog/travel-technology-aviation/travel-technology/how-to-find-cheap-flights-in-january
+- Thumbnails Day 1: 10 new unique licensed Wikimedia Commons images added to
+  registry (170 entries, 146 unique), each URL verified HTTP 200, credit and
+  licence recorded, alt text written per article.
+- Article template extended: key takeaways, FAQs with FAQPage schema,
+  sources list, internal link chips, per-article thumbnail imageKey.
+- Sitemap domain fixed to travelling-phi-ten.vercel.app (was the wrong
+  travelling.vercel.app default). Sitemap 328 URLs (was 318).
+- QA local crawl: 328/328 HTTP 200, unique titles 328/328, em dash 0,
+  images missing alt 0, build clean.
