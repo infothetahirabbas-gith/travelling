@@ -133,3 +133,7 @@ weather, unverified hours, or misleading booking. Em dash count 0.
   travelling.vercel.app default). Sitemap 328 URLs (was 318).
 - QA local crawl: 328/328 HTTP 200, unique titles 328/328, em dash 0,
   images missing alt 0, build clean.
+- Day 1 live verified 30 Dec: all 10 article URLs plain HTTP 200 with title,
+  hero thumbnail and FAQs, homepage 200 (88 img), blog 200 (53 img), sitemap
+  328 URLs on travelling-phi-ten.vercel.app. GitHub commit d5717f4, Vercel
+  production deployment dpl_4zNJ8eQc4Psm2cEHC4uT6cDgcfN5 READY.
