@@ -1,6 +1,8 @@
 import type { Article } from "./types";
 import { day1A } from "./day1-a";
 import { day1B } from "./day1-b";
+import { day2A } from "./day2-a";
+import { day2B } from "./day2-b";
 
 export const guides: Article[] = [
   {
@@ -37,10 +39,68 @@ export const guides: Article[] = [
           "Carry a payment card with low foreign fees, a backup card stored separately, and a small amount of local cash. Decide how you will get mobile data, through roaming, an eSIM or a local SIM, before you land.",
           "Plan the journey from the airport to your hotel in detail, download offline maps, and know where you will eat on the first evening. A smooth first day sets the tone for everything after."
         ]
+      },
+      {
+        "heading": "A simple timeline that prevents last-minute panic",
+        "body": [
+          "Work backwards from departure. Eight to twelve weeks out, check passport validity and entry rules for your nationality, because a passport renewal or visa can take longer than the flight booking. Four to six weeks out, book transport and your first base, then arrange travel insurance so cancellation cover starts early. In the final two weeks, reserve timed tickets, download offline maps and confirm airport transfers.",
+          "These windows are planning guidance, not official deadlines. Processing times differ by country and season, so official government pages for your passport and destination are the source that counts. If a step slips, protect documents and insurance first. Sightseeing reservations can usually move. Entry permission cannot be improvised at the airport."
+        ],
+        "table": {
+          "caption": "First trip abroad timeline at a glance",
+          "headers": [
+            "When",
+            "Do this",
+            "Why it matters"
+          ],
+          "rows": [
+            [
+              "8 to 12 weeks before",
+              "Passport validity and entry rules check",
+              "Renewals and visas take longest"
+            ],
+            [
+              "4 to 6 weeks before",
+              "Transport, first base, insurance",
+              "Best choice and cancellation cover"
+            ],
+            [
+              "2 weeks before",
+              "Timed tickets, offline maps, transfers",
+              "Popular sights sell out"
+            ],
+            [
+              "Day before",
+              "Documents, chargers, arrival plan",
+              "Calm departure morning"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Budget honestly, with a worked example",
+        "body": [
+          "A first trip budget has five parts: transport to and from the destination, beds, food, local transport and activities, plus a contingency. Price each part from real listings for your dates instead of copying a daily figure from social media. Costs differ sharply by city and season, and a budget built from your own bookings is the only one that can be trusted.",
+          "Worked example with illustrative numbers only: five nights at 80 currency units a night is 400, food at 40 a day for six days is 240, local transport at 10 a day is 60, and activities at 25 a day is 150. The subtotal is 850, and a 10 percent contingency adds 85, giving 935 before flights. Replace every figure with your own quotes. The method, not the numbers, is the point."
+        ]
+      },
+      {
+        "heading": "Safety and health basics without fear",
+        "body": [
+          "Register with your government travel advice service if one exists, save your embassy or consulate contact for the destination, and keep emergency numbers in your phone and on paper. Check whether your destination recommends vaccinations through an official health source, and carry prescription medicine in hand luggage with its original packaging.",
+          "Share your itinerary with someone at home and agree how often you will check in. Keep valuables split between bags, use hotel safes where provided, and trust your instincts about situations that feel wrong. Most trips are uneventful. These steps exist so a small problem stays small."
+        ]
+      },
+      {
+        "heading": "Common first-trip mistakes and the fixes",
+        "body": [
+          "The classic mistakes are overpacking, moving bases too often, booking non-refundable everything, and arriving late at night in an unfamiliar city. Each one is fixable at the planning stage. Pack for half the trip and wash, sleep in fewer places, keep the first booking flexible where prices allow, and choose a daylight arrival for your first day.",
+          "Another quiet mistake is planning every hour. Leave gaps for the neighbourhood cafe, the museum you had not heard of, and simple rest. A first trip should build confidence for the second one. If you return home wanting to travel again, the plan worked, even if one sight was missed."
+        ]
       }
     ],
     "published": "2026-12-26",
-    "updated": "2026-12-26",
+    "updated": "2026-12-31",
     "readingMinutes": 7,
     "tags": [
       "first trip",
@@ -88,10 +148,68 @@ export const guides: Article[] = [
           "Leave one flexible half day in every few days for weather, rest or a discovery you want to return to. Note an indoor backup for outdoor plans.",
           "Keep bookings that allow changes where uncertainty is highest. The best itinerary bends without breaking."
         ]
+      },
+      {
+        "heading": "The one-anchor rule, with a worked example",
+        "body": [
+          "Give each day one anchor: the castle, the museum, the day trip. Everything else is a bonus that fills the space around it. This single rule prevents the most common itinerary failure, which is three anchors competing for the same daylight. Anchors get booked and timed. Bonuses stay flexible and can be dropped without regret.",
+          "Worked example with illustrative times: a museum anchor from 10:00 to 13:00, lunch nearby until 14:00, a neighbourhood walk until 16:30, then a viewpoint at sunset. That is a full day with one booking. Compare it with three timed entries across a city, where one delayed train breaks the whole chain. Fewer fixed points means a plan that survives contact with reality."
+        ],
+        "table": {
+          "caption": "Anchor day versus overloaded day",
+          "headers": [
+            "Element",
+            "Anchor day",
+            "Overloaded day"
+          ],
+          "rows": [
+            [
+              "Timed bookings",
+              "1",
+              "3 or more"
+            ],
+            [
+              "Cross-city trips",
+              "0 to 1",
+              "3 to 4"
+            ],
+            [
+              "Buffer time",
+              "Built in",
+              "None"
+            ],
+            [
+              "If transport fails",
+              "Day bends",
+              "Day breaks"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Match the plan to daylight and energy",
+        "body": [
+          "Season changes what a day can hold. In winter, put outdoor sights in the middle of the day and museums, markets and long lunches at the edges. In summer, start early, rest in the heat, and use long evenings. Check sunrise and sunset for your dates and city before fixing times, because a viewpoint planned after dark is a wasted trip across town.",
+          "Energy is a real constraint too. Travel days, early flights and jet lag all reduce what you can enjoy. Schedule the lightest day first and the biggest anchor once you have slept. Alternating a demanding day with a gentle one keeps the whole trip enjoyable instead of front-loaded and exhausting."
+        ]
+      },
+      {
+        "heading": "Costs inside the itinerary, not after it",
+        "body": [
+          "An itinerary is also a spending plan. Timed tickets, day trips and intercity transport are usually the largest daily costs, so place them deliberately rather than stacking paid activities on consecutive days. Free anchors such as parks, viewpoints, markets and neighbourhood walks balance the expensive days and often become the memories people talk about.",
+          "Worked example with illustrative numbers only: two paid anchors at 20 currency units each, one day trip at 60, and three free days gives 100 in activity costs across six days. The same sights crammed into three days cost the same money but far more energy. Spreading anchors out protects both budget and mood."
+        ]
+      },
+      {
+        "heading": "Review the plan the night before",
+        "body": [
+          "Spend ten minutes each evening checking tomorrow: opening hours, ticket times, weather, transport and what to carry. Move one thing if the forecast changed. This small habit catches Monday museum closures, strikes and rain before they cost you a morning, and it keeps the plan a living framework instead of a fixed script.",
+          "Keep bookings, tickets and maps available offline, because station wifi and roaming fail at exactly the wrong moments. Note the address of your base in the local language for taxi drivers. Then stop planning and enjoy the evening. The itinerary exists to serve the trip, not the other way round."
+        ]
       }
     ],
     "published": "2026-12-26",
-    "updated": "2026-12-26",
+    "updated": "2026-12-31",
     "readingMinutes": 7,
     "tags": [
       "itinerary",
@@ -709,4 +827,4 @@ const blogPostsBase: Article[] = [
   }
 ];
 
-export const blogPosts: Article[] = [...blogPostsBase, ...day1A, ...day1B];
+export const blogPosts: Article[] = [...blogPostsBase, ...day1A, ...day1B, ...day2A, ...day2B];

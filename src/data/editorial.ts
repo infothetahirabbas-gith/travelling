@@ -127,6 +127,16 @@ export const ARTICLE_PLACEMENT: Record<string, { hub: string; sub: string; serie
   "best-places-to-travel-in-january": { hub: "seasonal-holiday-travel", sub: "seasonal-travel", series: "Before You Go" },
   "seven-days-in-thailand-itinerary": { hub: "itineraries-travel-routes", sub: "extraordinary-journeys", series: "The Ultimate Guide" },
   "how-to-find-cheap-flights-in-january": { hub: "travel-technology-aviation", sub: "travel-technology", series: "Travel Mistakes" },
+  "how-to-pack-layers-for-winter-travel": { hub: "travel-planning-guides", sub: "packing-and-luggage", series: "Before You Go" },
+  "passport-validity-six-month-rule-explained": { hub: "visa-travel-requirements", sub: "visa-and-immigration-guides", series: "Before You Go" },
+  "hotel-vs-airbnb-for-families": { hub: "accommodation-hospitality", sub: "accommodation-guides", series: "Travel vs Travel" },
+  "burns-night-scotland-guide": { hub: "food-culture-heritage", sub: "festivals-and-celebrations", series: "World's Greatest" },
+  "grey-whale-watching-baja-california-guide": { hub: "nature-adventure", sub: "wildlife-and-nature-experiences", series: "World's Greatest" },
+  "best-places-to-travel-in-february": { hub: "seasonal-holiday-travel", sub: "seasonal-travel", series: "Before You Go" },
+  "forty-eight-hours-in-lisbon-itinerary": { hub: "itineraries-travel-routes", sub: "extraordinary-journeys", series: "48 Hours in..." },
+  "esim-vs-roaming-for-travel": { hub: "travel-technology-aviation", sub: "travel-technology", series: "Travel vs Travel" },
+  "lisbon-vs-porto-which-to-visit": { hub: "travel-research-comparisons", sub: "travel-comparisons", series: "Travel vs Travel" },
+  "winter-travel-photography-tips": { hub: "travel-stories-inspiration", sub: "travel-photography", series: "Before You Go" },
 };
 
 export const COUNTRY_SERIES_INTENTS = [
