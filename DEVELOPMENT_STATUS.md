@@ -137,3 +137,36 @@ weather, unverified hours, or misleading booking. Em dash count 0.
   hero thumbnail and FAQs, homepage 200 (88 img), blog 200 (53 img), sitemap
   328 URLs on travelling-phi-ten.vercel.app. GitHub commit d5717f4, Vercel
   production deployment dpl_4zNJ8eQc4Psm2cEHC4uT6cDgcfN5 READY.
+- Day 2, 31 Dec 2026: 10 articles published, total editorial articles 26 of
+  60-article first milestone (was 16), plus 8 practical guides (2 oldest
+  guides expanded with 4 sections and a table each). Resting hubs Day 2:
+  Destinations and Geography, Travel Styles and Experiences. Rotation
+  continues resting the next pair each day: Day 3 rests Travel Planning
+  and Guides plus Visa and Travel Requirements.
+  1. Travel Planning and Guides: How to Pack Layers for Winter Travel in
+     One Bag, /blog/travel-planning-guides/packing-and-luggage/how-to-pack-layers-for-winter-travel
+  2. Visa and Travel Requirements: Passport Validity Rules: The Six-Month
+     Rule Explained, /blog/visa-travel-requirements/visa-and-immigration-guides/passport-validity-six-month-rule-explained
+     (official sources, last verified 31 Dec 2026, no guarantee)
+  3. Accommodation and Hospitality: Hotel vs Airbnb for Families: Which
+     Costs Less?, /blog/accommodation-hospitality/accommodation-guides/hotel-vs-airbnb-for-families
+  4. Food, Culture and Heritage: Burns Night in Scotland: A Visitor Guide
+     to 25 January, /blog/food-culture-heritage/festivals-and-celebrations/burns-night-scotland-guide
+  5. Nature and Adventure: Grey Whale Watching in Baja California: Season
+     Guide, /blog/nature-adventure/wildlife-and-nature-experiences/grey-whale-watching-baja-california-guide
+  6. Seasonal and Holiday Travel: Best Places to Travel in February: Sun,
+     Snow, Cities, /blog/seasonal-holiday-travel/seasonal-travel/best-places-to-travel-in-february
+  7. Itineraries and Travel Routes: 48 Hours in Lisbon: A Two-Day
+     Itinerary That Works, /blog/itineraries-travel-routes/extraordinary-journeys/forty-eight-hours-in-lisbon-itinerary
+  8. Travel Technology and Aviation: eSIM vs Roaming for Travel: Which Is
+     Cheaper?, /blog/travel-technology-aviation/travel-technology/esim-vs-roaming-for-travel
+  9. Travel Research and Comparisons: Lisbon vs Porto: Which City Should
+     You Visit?, /blog/travel-research-comparisons/travel-comparisons/lisbon-vs-porto-which-to-visit
+  10. Travel Stories and Inspiration: Winter Travel Photography Tips for
+      Snow and Low Light, /blog/travel-stories-inspiration/travel-photography/winter-travel-photography-tips
+- Thumbnails Day 2: 10 new unique licensed Wikimedia Commons images added
+  to registry (180 entries, 156 unique), each URL verified HTTP 200,
+  credit and licence recorded, alt text per article.
+- QA local crawl Day 2: sitemap 338 URLs, 338/338 HTTP 200, unique titles
+  338/338, em dash 0, images missing alt 0, build clean, FAQ schema count
+  equals visible FAQ count 6/6 on all 10 new articles.
