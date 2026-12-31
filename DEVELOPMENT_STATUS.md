@@ -170,3 +170,9 @@ weather, unverified hours, or misleading booking. Em dash count 0.
 - QA local crawl Day 2: sitemap 338 URLs, 338/338 HTTP 200, unique titles
   338/338, em dash 0, images missing alt 0, build clean, FAQ schema count
   equals visible FAQ count 6/6 on all 10 new articles.
+- Day 2 deployment BLOCKED 31 Dec 2026: Vercel create_deployment returned
+  402 payment_required, api-deployments-free-per-day (more than 100
+  deployments/day on the free team), retryAfter 86400 seconds. Source is
+  on GitHub main at 825d3d2; production still serves Day 1 (sitemap 328).
+  Next run must deploy production from GitHub main first, plain-verify
+  the 10 Day 2 URLs, then write the new day batch. Do not rewrite Day 2.
