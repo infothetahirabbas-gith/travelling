@@ -1292,13 +1292,13 @@ export const IMAGES: Record<string, TravelImage> = {
  "title": "Foro Romano Musei Capitolini Roma"
 },
  "day1-january-budget": {
- "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/0020-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%AA%E0%B8%B4%E0%B8%87%E0%B8%AB%E0%B9%8C%E0%B8%A7%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3.jpg/1280px-0020-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%AA%E0%B8%B4%E0%B8%87%E0%B8%AB%E0%B9%8C%E0%B8%A7%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
- "alt": "Chiang Mai old town, a budget friendly January base",
- "credit": "Nawit science",
- "license": "CC BY-SA 4.0",
- "source": "https://commons.wikimedia.org/wiki/File:0020-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%AA%E0%B8%B4%E0%B8%87%E0%B8%AB%E0%B9%8C%E0%B8%A7%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3.jpg",
- "title": "0020-วัดพระสิงห์วรมหาวิหาร"
-},
+  "src": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Hostel_Dormitory.jpg",
+  "alt": "Bunk beds in a budget hostel dormitory room",
+  "credit": "Let99",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Hostel_Dormitory.jpg",
+  "title": "Hostel Dormitory"
+ },
  "day1-winter-insurance": {
  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/View_of_Val_Thorens_in_the_morning_from_Boismint_1.jpg/1280px-View_of_Val_Thorens_in_the_morning_from_Boismint_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
  "alt": "Val Thorens ski resort in the French Alps on a winter morning",
@@ -1332,13 +1332,13 @@ export const IMAGES: Record<string, TravelImage> = {
  "title": "(2022) ตึกแถวริมถนนเยาวราช เขตสัมพันธวงศ์ กรุงเทพมหานคร (4)"
 },
  "day1-northern-lights": {
- "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Troms%C3%B8_sentrum_%285835702754%29.jpg/1280px-Troms%C3%B8_sentrum_%285835702754%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
- "alt": "Tromso in Norway under Arctic winter skies",
- "credit": "The Municipality of Tromsø from Tromsø, Norway",
- "license": "CC BY 2.0",
- "source": "https://commons.wikimedia.org/wiki/File:Troms%C3%B8_sentrum_(5835702754).jpg",
- "title": "Tromsø sentrum (5835702754)"
-},
+  "src": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Aurora_borealis.jpg",
+  "alt": "Green aurora borealis ribbons over a dark Arctic landscape in January",
+  "credit": "Malcolm Manners",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Aurora_borealis.jpg",
+  "title": "Aurora borealis"
+ },
  "day1-january-places": {
  "src": "https://upload.wikimedia.org/wikipedia/commons/6/67/Aerial_image_of_the_coast_of_Gran_Canaria.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
  "alt": "Aerial view of the Gran Canaria coast in the Canary Islands",
@@ -1362,7 +1362,87 @@ export const IMAGES: Record<string, TravelImage> = {
  "license": "CC BY 4.0",
  "source": "https://commons.wikimedia.org/wiki/File:Airbus_A350-941_F-WWCF_MSN002_blended_winglet_ILA_Berlin_2016_08.jpg",
  "title": "Airbus A350-941 F-WWCF MSN002 blended winglet ILA Berlin 2016 08"
+},
+ "day2-winter-layers": {
+ "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/A_Neatly_Packed_Suitcase_for_a_Holiday.jpg/1280px-A_Neatly_Packed_Suitcase_for_a_Holiday.jpg",
+ "alt": "Neatly packed suitcase with folded clothes for a trip",
+ "credit": "Familydestinationsguide.com Images",
+ "license": "CC BY 2.0",
+ "source": "https://commons.wikimedia.org/wiki/File%3AA_Neatly_Packed_Suitcase_for_a_Holiday.jpg",
+ "title": "A Neatly Packed Suitcase for a Holiday"
+},
+ "day2-passport-validity": {
+ "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Stamps_in_Canadian_passport_%28pages_8_to_9%29.jpg/1280px-Stamps_in_Canadian_passport_%28pages_8_to_9%29.jpg",
+ "alt": "Passport pages filled with entry and exit stamps",
+ "credit": "Jon Evans",
+ "license": "CC BY 2.0",
+ "source": "https://commons.wikimedia.org/wiki/File%3AStamps_in_Canadian_passport_%28pages_8_to_9%29.jpg",
+ "title": "Stamps in Canadian passport (pages 8 to 9)"
+},
+ "day2-hotel-airbnb": {
+ "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Canopy_bed_of_Amantaka_Suite_in_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg/1280px-Canopy_bed_of_Amantaka_Suite_in_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg",
+ "alt": "Hotel suite bedroom with a canopy bed in Luang Prabang, Laos",
+ "credit": "Basile Morin",
+ "license": "CC BY-SA 4.0",
+ "source": "https://commons.wikimedia.org/wiki/File%3ACanopy_bed_of_Amantaka_Suite_in_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg",
+ "title": "Canopy bed of Amantaka Suite in Amantaka luxury Resort & Hotel in Luang Prabang Laos"
+},
+ "day2-burns-night": {
+ "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Bringing_in_the_haggis.jpg/1280px-Bringing_in_the_haggis.jpg",
+ "alt": "Haggis being brought in at a Burns supper in Scotland",
+ "credit": "Connor Beaton",
+ "license": "CC BY-SA 4.0",
+ "source": "https://commons.wikimedia.org/wiki/File%3ABringing_in_the_haggis.jpg",
+ "title": "Bringing in the haggis"
+},
+ "day2-grey-whales": {
+ "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Big_Spy_Hop%2C_Laguna_San_Ignacio.jpg/1280px-Big_Spy_Hop%2C_Laguna_San_Ignacio.jpg",
+ "alt": "Grey whale spyhopping in Laguna San Ignacio, Baja California, Mexico",
+ "credit": "Joe McKenna from San Diego, California",
+ "license": "CC BY 2.0",
+ "source": "https://commons.wikimedia.org/wiki/File%3ABig_Spy_Hop%2C_Laguna_San_Ignacio.jpg",
+ "title": "Big Spy Hop, Laguna San Ignacio"
+},
+ "day2-february-places": {
+ "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Carnaval_de_Santa_Cruz_de_Tenerife%2C_assembling_participants.jpg/1280px-Carnaval_de_Santa_Cruz_de_Tenerife%2C_assembling_participants.jpg",
+ "alt": "Carnival participants assembling in Santa Cruz de Tenerife, Spain",
+ "credit": "Tamara Kulikova",
+ "license": "CC BY-SA 4.0",
+ "source": "https://commons.wikimedia.org/wiki/File%3ACarnaval_de_Santa_Cruz_de_Tenerife%2C_assembling_participants.jpg",
+ "title": "Carnaval de Santa Cruz de Tenerife, assembling participants"
+},
+ "day2-lisbon-48": {
+ "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Lissabon_-_Alfama_-_Largo_Santa_Luzia_-_Streetcar_-_1.jpg/1280px-Lissabon_-_Alfama_-_Largo_Santa_Luzia_-_Streetcar_-_1.jpg",
+ "alt": "Yellow tram in Alfama, Lisbon, Portugal",
+ "credit": "Ingo Mehling",
+ "license": "CC BY-SA 4.0",
+ "source": "https://commons.wikimedia.org/wiki/File%3ALissabon_-_Alfama_-_Largo_Santa_Luzia_-_Streetcar_-_1.jpg",
+ "title": "Lissabon - Alfama - Largo Santa Luzia - Streetcar - 1"
+},
+ "day2-esim-roaming": {
+ "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Black_smartphone_in_hand_%28Unsplash%29.jpg/1280px-Black_smartphone_in_hand_%28Unsplash%29.jpg",
+ "alt": "Hand holding a smartphone while travelling",
+ "credit": "Dennis Cortés cortes",
+ "license": "CC0",
+ "source": "https://commons.wikimedia.org/wiki/File%3ABlack_smartphone_in_hand_%28Unsplash%29.jpg",
+ "title": "Black smartphone in hand (Unsplash)"
+},
+ "day2-lisbon-porto": {
+ "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Rabelo_boats_and_Ribeira_seen_from_Cais_de_Gaia%2C_20250605_1623_9879.jpg/1280px-Rabelo_boats_and_Ribeira_seen_from_Cais_de_Gaia%2C_20250605_1623_9879.jpg",
+ "alt": "Rabelo boats and the Ribeira waterfront in Porto, Portugal",
+ "credit": "Jakub Hałun",
+ "license": "CC BY 4.0",
+ "source": "https://commons.wikimedia.org/wiki/File%3ARabelo_boats_and_Ribeira_seen_from_Cais_de_Gaia%2C_20250605_1623_9879.jpg",
+ "title": "Rabelo boats and Ribeira seen from Cais de Gaia, 20250605 1623 9879"
+},
+ "day2-winter-photo": {
+ "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Vesturhorn_Mountains_Iceland_Landscape_Photography_%28247309851%29.jpeg/1280px-Vesturhorn_Mountains_Iceland_Landscape_Photography_%28247309851%29.jpeg",
+ "alt": "Vesturhorn mountain and black sand beach in Iceland in winter light",
+ "credit": "Giuseppe Milo",
+ "license": "CC BY 3.0",
+ "source": "https://commons.wikimedia.org/wiki/File%3AVesturhorn_Mountains_Iceland_Landscape_Photography_%28247309851%29.jpeg",
+ "title": "Vesturhorn Mountains Iceland Landscape Photography (247309851)"
 }
 };
-export const IMAGE_COUNT = 170;
-export const UNIQUE_IMAGE_COUNT = 146;
+export const IMAGE_COUNT = 180;
+export const UNIQUE_IMAGE_COUNT = 156;
