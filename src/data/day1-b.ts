@@ -20,7 +20,19 @@ export const day1B: Article[] = [
         "body": [
           "Begin with dishes that show the range of Thai cooking. Pad thai and pad see ew give you wok noodles with very different sauces and textures, while tom yum soup brings hot, sour and herbal flavours in one bowl. Som tam, the green papaya salad pounded to order, is fresh and fiery, and moo ping, grilled pork skewers with sticky rice, is one of the easiest first orders anywhere in the city.",
           "For breakfast or a morning market, look for jok, a savoury rice porridge often topped with egg and ginger, or khao mun gai, poached chicken with seasoned rice and a punchy dipping sauce. Finish with mango sticky rice when mangoes are in season, or bua loy, small rice flour balls in warm coconut milk. If a stall sells one thing and a queue has formed, that one thing is usually worth trying."
-        ]
+        ],
+        "table": {
+          "caption": "First Bangkok street food orders, by appetite and heat comfort",
+          "headers": ["Dish", "What it is", "Heat and ordering note"],
+          "rows": [
+            ["Moo ping with sticky rice", "Grilled pork skewers with sticky rice", "Usually mild and sweet-savoury. An easy first order."],
+            ["Khao mun gai", "Poached chicken with seasoned rice and dipping sauce", "Gentle. Ask for the sauce on the side if you want control."],
+            ["Pad thai", "Wok-fried rice noodles with egg, peanuts and tamarind", "Mild by default. Add chilli flakes yourself, a little at a time."],
+            ["Som tam", "Green papaya salad pounded to order", "Can be very hot. Say mai pet for not spicy, or pet nit noi for a little spicy."],
+            ["Tom yum", "Hot and sour herbal soup", "Heat hides in the broth. Taste a spoonful before drinking deeply."],
+            ["Mango sticky rice", "Coconut sticky rice with ripe mango", "Sweet, no heat. Best when mangoes are in season."]
+          ]
+        }
       },
       {
         "heading": "Where to go: Yaowarat, Or Tor Kor and neighbourhood markets",
@@ -51,10 +63,31 @@ export const day1B: Article[] = [
         ]
       },
       {
+        "heading": "Bangkok locality: timing, areas and money in practice",
+        "body": [
+          "Timing changes what Bangkok street food means. Morning markets serve curry stalls, fried snacks and coffee to people heading to work, and the best items can sell out early. Yaowarat in Chinatown is the opposite rhythm: it builds after dark, when seafood stalls, noodle shops and dessert carts fill the main road and side sois. Plan one of each rather than expecting one area to do both jobs well.",
+          "Money is local and simple. Carry small Thai baht notes and coins, because many stalls are cash based and cannot break a large note early in the day. Confirm the price before you eat if nothing is displayed, especially for seafood sold by weight. Do not haggle over a plate of food. If a stall is famous, expect a queue and treat the wait as part of the plan, or walk the side streets where shorter queues often mean equally good cooking."
+        ]
+      },
+      {
         "heading": "A simple first evening checklist",
         "body": [
           "Use this sequence for a first street food walk, then adapt it to your appetite and the neighbourhood you are in. The goal is variety and pacing, not completing every item.",
           "- Eat a light late lunch so you arrive hungry but not desperate\n- Start with a grilled or fried snack while you walk and look around\n- Choose one noodle or rice dish from a specialist stall with a queue\n- Add one soup or salad for contrast, asking for your spice level clearly\n- Drink water regularly and take a seated break between stops\n- Finish with one dessert, then stop while it is still fun\n- Note the stalls you loved, because returning is half the pleasure"
+        ]
+      },
+      {
+        "heading": "Drinks, desserts and pacing a street food evening",
+        "body": [
+          "Street food evenings go better with pacing. Start with something grilled or a small bowl of noodles, then share a curry or stir-fry, and leave room for dessert stalls selling mango sticky rice, coconut ice cream or Thai-style shaved ice. Fresh fruit shakes and coconut water are everywhere; ask for less sugar if you prefer, since Thai drinks are often sweeter than visitors expect.",
+          "Ice in established stalls is generally produced commercially and widely used, but travellers with sensitive stomachs may still choose bottled drinks while they adjust. Eat at a steady pace, carry small notes, and do not try to conquer every famous dish in one night. Bangkok rewards repeat visits to the same neighbourhood, where stallholders begin to recognise you and ordering gets easier each time.",
+        ]
+      },
+      {
+        "heading": "Respectful behaviour at stalls and markets",
+        "body": [
+          "Street food is working food, not a performance. Order clearly, step aside while waiting so other customers can reach the stall, and avoid photographing vendors or diners at close range without asking. A smile and a thank-you in Thai go a long way, and pointing at what another customer is eating is an accepted way to order when language runs out.",
+          "Temple and market visits often combine with food stops, so dress modestly when a shrine or temple is part of the route and remove shoes where required. Keep bags in front of you in crowds, agree tuk-tuk fares before riding, and use the BTS, MRT or river boats to escape traffic. Respectful, unhurried behaviour is not just polite; it gets you better food and better help.",
         ]
       }
     ],
@@ -150,7 +183,19 @@ export const day1B: Article[] = [
         "body": [
           "Tromso in Norway combines an Arctic city with tours heading inland toward clearer skies, which suits travellers who want restaurants and museums alongside aurora hunting. Abisko in Swedish Lapland is a small village known among aurora watchers for a local pattern of clearer skies near its lake and mountains, though clear is always relative in winter. Finnish Lapland, around Rovaniemi, Levi or Inari, offers glass roof cabins, husky and reindeer experiences, and many dark forest settings.",
           "Fairbanks in Alaska sits under a band where aurora activity is frequently overhead, and it pairs well with hot springs and a proper Interior Alaska winter. Yellowknife in Canada Northwest Territories is famous for flat frozen lakes, dark skies and a strong aurora tourism scene. Iceland is the easiest add-on for many travellers, with the advantage of waterfalls and black beaches by day, but its coastal weather can be cloudy and changeable, so flexibility matters most there."
-        ]
+        ],
+        "table": {
+          "caption": "January northern lights bases compared by locality",
+          "headers": ["Base and country", "Why travellers choose it", "Watch out for"],
+          "rows": [
+            ["Tromso, Norway", "Arctic city base, tours head inland for clearer skies", "Coastal cloud, book tours with rescheduling terms"],
+            ["Abisko, Sweden", "Small Lapland village known for clearer-sky patterns", "Very small place, limited dining and services"],
+            ["Finnish Lapland, Finland", "Dark forests, glass-roof cabins, winter activities", "Popular areas book out in peak season"],
+            ["Fairbanks, Alaska, USA", "Frequently overhead aurora, hot springs nearby", "Deep Interior cold, dress for standing still"],
+            ["Yellowknife, Canada", "Flat frozen lakes and dark skies", "Remote, check flight and road conditions"],
+            ["Iceland", "Easy add-on with waterfalls and black beaches", "Changeable coastal cloud, keep nights flexible"]
+          ]
+        }
       },
       {
         "heading": "How many nights, and how to structure them",
@@ -185,6 +230,20 @@ export const day1B: Article[] = [
         "body": [
           "Use this checklist when comparing bases and booking, and keep expectations honest: you are buying chances, not a guaranteed performance.",
           "- Choose one base and stay at least three or four nights\n- Check both cloud cover and aurora activity each evening\n- Book any guided tour early in the stay for rescheduling flexibility\n- Pack full Arctic layers, insulated boots and mittens\n- Carry a tripod, spare batteries kept warm, and a red light torch\n- Plan enjoyable daytime activities for cloudy nights\n- Keep one spare night unplanned and rest during the day"
+        ]
+      },
+      {
+        "heading": "Aurora science in plain language",
+        "body": [
+          "The northern lights appear when charged particles from the Sun, carried by the solar wind, are funnelled by Earth magnetic field toward the polar regions and collide with gases high in the atmosphere. Oxygen produces the familiar green and, at greater heights, red; nitrogen can add purple and blue edges. Displays come in waves as geomagnetic activity rises and falls, which is why a quiet sky can erupt twenty minutes after you nearly gave up.",
+          "Forecasts combine solar wind measurements with geomagnetic indices, but they predict probability, not a performance time. Cloud cover usually decides what you actually see, so local weather forecasts matter as much as aurora alerts. Experienced guides watch both, and moving even a short distance to escape cloud is often the difference between a story and a photograph. Treat any guaranteed-sighting promise as marketing, not science.",
+        ]
+      },
+      {
+        "heading": "Staying safe and warm on aurora nights",
+        "body": [
+          "Aurora hunting involves cold, darkness and rural roads. Dress for standing still, not for walking, because body heat drops quickly once you stop moving. Insulated boots, layered clothing, hat, gloves and hand warmers matter more than a fashionable coat, and a head torch with a red mode helps you move safely without ruining night vision for everyone nearby.",
+          "If you drive yourself, check road conditions, carry a charged phone and tell your accommodation where you are heading. Guided tours remove navigation stress and often include warm clothing and hot drinks, which is worth weighing against cost. Alcohol and icy ground are a poor combination, and frozen lakes should never be crossed on assumption. The best aurora night is the one everyone returns from warm and unhurt.",
         ]
       }
     ],
@@ -316,6 +375,20 @@ export const day1B: Article[] = [
         "body": [
           "Check passport validity, entry requirements and travel insurance for your exact nationality and destination using official sources, because rules change and general guides cannot cover every case. January weather disruptions, from snow at departure airports to storms at sea, make flexible bookings and buffer time before important commitments worthwhile. Keep the first day light if you cross many time zones.",
           "Finally, be honest about daylight. Northern destinations in January have short days, which suits cosy city breaks and aurora hunting but frustrates travellers who want long sightseeing days. Southern and tropical destinations give you light and warmth when home is darkest, which is precisely their appeal. Choose the version of January you will actually enjoy, then plan the details around it."
+        ]
+      },
+      {
+        "heading": "January events worth planning around",
+        "body": [
+          "January has its own calendar. Epiphany celebrations mark the end of Christmas in much of Europe, Orthodox Christmas falls in early January in several countries, and winter festivals, ski races and food events fill mountain towns. In Asia, the approach of Lunar New Year, which falls in January or February depending on the year, raises demand for transport and hotels in some cities while making them especially lively.",
+          "Planning around an event can enrich a trip or quietly inflate it. Check whether your dates collide with school holidays, major trade fairs or sporting fixtures at your destination, because those drive prices more than the month itself. If an event is the reason for going, book accommodation early and accept the premium knowingly. If it is not, shifting by a few days can restore January value.",
+        ]
+      },
+      {
+        "heading": "Health, entry rules and January practicalities",
+        "body": [
+          "January travel spans flu season in the northern hemisphere and peak summer in parts of the southern hemisphere, so health preparation differs by destination. Check official entry requirements, passport validity rules and any vaccination recommendations well before departure, using government and health authority sources rather than social media summaries. Rules change, and the traveller carries the consequences of outdated information.",
+          "Pack for the journey as well as the destination. A warm layer for a cold departure airport, medication in hand luggage, and a change of clothes in your cabin bag protect against winter disruption. Travel insurance bought at booking, with medical and cancellation cover that matches your activities, is part of January planning, not an optional extra. The cheapest month to travel still deserves the same diligence as the most expensive.",
         ]
       }
     ],
@@ -455,6 +528,20 @@ export const day1B: Article[] = [
           "Here is the week at a glance, with the southern option shown. Swap days 5 to 7 for Chiang Mai if you prefer the north, keeping the same pacing.",
           "- Day 1: Arrive Bangkok, settle in, street food dinner, early night\n- Day 2: Grand Palace, Wat Pho, Wat Arun, Yaowarat evening\n- Day 3: Flexible Bangkok day, markets, canals or museums\n- Day 4: Ayutthaya day trip, sleep Bangkok\n- Day 5: Fly to Krabi, boat to Railay or Ao Nang, sunset swim\n- Day 6: Island boat trip or kayaking, weather permitting\n- Day 7: Slow beach morning, travel onward or home\n- Mistakes to avoid: three bases in a week, tight boat to flight connections, no buffer day, temple visits without modest clothing"
         ]
+      },
+      {
+        "heading": "Money, connectivity and getting around Thailand",
+        "body": [
+          "Thailand is straightforward once the basics are sorted. Cash is still useful for markets, small restaurants and local transport, while cards are widely accepted in hotels and malls. Use bank ATMs, decline conversion offers that set a poor exchange rate, and carry small notes for taxis and stalls. A local SIM or eSIM bought on arrival or in advance makes maps, translation and ride-hailing far easier.",
+          "Within Bangkok, the BTS Skytrain, MRT and Chao Phraya river boats beat road traffic for many journeys. Metered taxis should use the meter, and ride-hailing apps remove fare arguments. For intercity travel, domestic flights save hours, trains offer scenery and sleeper options on some routes, and reputable bus companies serve major corridors. Book the long legs first, then fit sightseeing around them, not the other way round.",
+        ]
+      },
+      {
+        "heading": "Respect, safety and common first-trip mistakes",
+        "body": [
+          "Thailand is welcoming, and a few courtesies matter. Dress modestly in temples, remove shoes where required, never touch a monk or point your feet at Buddha images, and treat images of the King with respect. A polite wai greeting and a smile resolve most misunderstandings. Learning a few Thai phrases for hello, thank you and how much is appreciated everywhere.",
+          "Common mistakes are usually about pace and assumptions: too many destinations, no buffer before an international flight, renting a motorbike without the right licence and insurance, or assuming beach weather is guaranteed. Swim where flags and lifeguards indicate, watch for rip currents, and keep valuables secure in crowds. A week in Thailand should feel generous, not like a checklist completed at speed.",
+        ]
       }
     ],
     "published": "2026-12-30",
@@ -584,6 +671,20 @@ export const day1B: Article[] = [
         "body": [
           "Run through this sequence for each January trip, and stop when you find a fare that fits your budget and schedule. Perfection is not required.",
           "- Price your exact dates, then a flexible date grid for the whole month\n- Test midweek departures against weekend dates, like for like\n- Compare nearby airports and open jaw routings where sensible\n- Set price alerts early and define a book-it budget\n- Add bags, seats, transfers and extra nights to every fare\n- Check change, refund and connection protection terms\n- Book when a good total fare appears, then stop searching"
+        ]
+      },
+      {
+        "heading": "Airports, alliances and the value of a second search",
+        "body": [
+          "Search more than one airport at both ends where geography allows. A nearby alternative can undercut the main hub, but only after adding train, bus or parking costs and the value of your time. The same logic applies to alliances and codeshares: the same seat may be sold by partner airlines at different prices, with different baggage and change rules attached.",
+          "Run a second search a day later and in a different order, cheapest first and then by total journey time. Fares move as inventory sells, and the first results page is not a promise. When a price fits your budget and rules, book it rather than gambling on a further drop, especially for fixed dates. The skill is not finding the theoretical lowest fare; it is recognising a good fare and stopping.",
+        ]
+      },
+      {
+        "heading": "Refunds, changes and protecting a bargain fare",
+        "body": [
+          "The cheapest ticket is often the least flexible, so read change and refund rules before paying, not after plans move. If there is any real chance of rescheduling, a slightly higher flexible fare can be the cheaper decision. Screenshot the fare rules and baggage allowance at booking, because what was included can be hard to prove later.",
+          "Protect the trip around the fare. Book insurance when you book travel, keep connections on one ticket where possible so the airline owns misconnection problems, and avoid tight self-transfers in winter when delays cascade. If an airline cancels, know your rights under the rules that apply to your route and keep receipts for reasonable expenses. A bargain that collapses at the first disruption was never really a bargain.",
         ]
       }
     ],

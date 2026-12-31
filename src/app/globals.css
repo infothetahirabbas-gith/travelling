@@ -83,3 +83,12 @@ section[id],div[id]{scroll-margin-top:96px}
 .toc-dropdown .toc-arrow{display:inline-block;transition:transform .2s ease;font-size:1.1rem;line-height:1}
 .toc-dropdown[open] .toc-arrow{transform:rotate(180deg)}
 .toc-dropdown a:focus-visible,.toc-dropdown summary:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:6px}
+
+details.faq summary{display:flex;align-items:center;justify-content:space-between;gap:1rem;list-style:none;min-height:44px}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:6px}
+.faq-icon{flex:0 0 auto;font-size:1.35rem;line-height:1;color:var(--teal-dark)}
+.faq-icon::before{content:"+"}
+details.faq[open] .faq-icon::before{content:"\2212"}
+
+.table-wrap{overflow-x:auto;margin:1.25rem 0}.table-wrap table{border-collapse:collapse;width:100%;min-width:560px;background:#fff}.table-wrap caption{text-align:left;font-weight:700;padding:.5rem 0}.table-wrap th,.table-wrap td{border:1px solid #d8e2e0;padding:.65rem .8rem;text-align:left;vertical-align:top}.table-wrap thead th{background:#eef6f5}

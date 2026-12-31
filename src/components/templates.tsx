@@ -5,6 +5,7 @@ import { itineraries } from "@/data/itineraries";
 import { Breadcrumbs, PageHero, DestCard, FaqBlock, ListBlock, ChipRow, SectionHead, JsonLd, Photo } from "./ui";
 import { NewsletterForm } from "./client";
 import { SITE, titleCase } from "@/lib/site";
+import { imageFor } from "@/lib/images";
 
 export function HubIndex({ eyebrow, title, copy, base, hubs, extra }: {
   eyebrow: string; title: string; copy: string; base: string; hubs: Hub[]; extra?: React.ReactNode;
@@ -130,7 +131,7 @@ export function ArticlePage({ article, base, parentLabel, parentHref, related, c
             <span>{article.readingMinutes} minute read</span>
           </p>
           <figure className="io mb-8 overflow-hidden rounded-3xl">
-            <Photo imageKey={article.imageKey || article.category} alt={`${article.title} travel photography`} className="h-72 md:h-96" credit eager width={1280} />
+            <Photo imageKey={article.imageKey || article.category} alt={imageFor(article.imageKey || article.category).alt} className="h-72 md:h-96" credit eager width={1280} />
           </figure>
           <p className="text-xl leading-relaxed">{article.intro}</p>
           {article.keyTakeaways && article.keyTakeaways.length > 0 && (
@@ -167,7 +168,7 @@ export function ArticlePage({ article, base, parentLabel, parentHref, related, c
           {article.sections.map((s) => (
             <section key={s.heading} id={headingId(s.heading)} className="mt-10">
               <h2 className="font-display text-3xl font-bold">{s.heading}</h2>
-              <div className="prose-t mt-4">{s.body.map((p) => p.startsWith("- ") ? <ul key={p.slice(0, 40)} className="list-disc space-y-1 pl-6">{p.split("\n").map((li) => <li key={li.slice(0, 40)}>{li.replace(/^- /, "")}</li>)}</ul> : <p key={p.slice(0, 40)}>{p}</p>)}</div>
+              <div className="prose-t mt-4">{s.body.map((p) => p.startsWith("- ") ? <ul key={p.slice(0, 40)} className="list-disc space-y-1 pl-6">{p.split("\n").map((li) => <li key={li.slice(0, 40)}>{li.replace(/^- /, "")}</li>)}</ul> : <p key={p.slice(0, 40)}>{p}</p>)}{s.table && (<div className="table-wrap"><table><caption>{s.table.caption}</caption><thead><tr>{s.table.headers.map((h) => <th key={h} scope="col">{h}</th>)}</tr></thead><tbody>{s.table.rows.map((r) => <tr key={r[0]}>{r.map((c, j) => j === 0 ? <th key={c} scope="row">{c}</th> : <td key={c}>{c}</td>)}</tr>)}</tbody></table></div>)}</div>
             </section>
           ))}
           {article.faqs && article.faqs.length > 0 && (
@@ -175,10 +176,10 @@ export function ArticlePage({ article, base, parentLabel, parentHref, related, c
               <h2 className="font-display text-3xl font-bold">Frequently asked questions</h2>
               <div className="mt-4 space-y-4">
                 {article.faqs.map((f) => (
-                  <div key={f.q} id={headingId(f.q)} className="rounded-3xl bg-white p-6">
-                    <h3 className="font-display text-lg font-bold">{f.q}</h3>
+                  <details key={f.q} id={headingId(f.q)} className="faq rounded-3xl bg-white p-6">
+                    <summary className="font-display text-lg font-bold"><span>{f.q}</span><span className="faq-icon" aria-hidden="true"></span></summary>
                     <p className="mt-2 leading-relaxed text-[var(--muted)]">{f.a}</p>
-                  </div>
+                  </details>
                 ))}
               </div>
             </section>
@@ -236,6 +237,15 @@ export function ArticlePage({ article, base, parentLabel, parentHref, related, c
           mainEntity: article.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
         }} />
       )}
+      <JsonLd data={{
+        "@context": "https://schema.org", "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: SITE.url + "/" },
+          { "@type": "ListItem", position: 2, name: parentLabel, item: SITE.url + parentHref },
+          { "@type": "ListItem", position: 3, name: categoryLabel || titleCase(article.category), item: SITE.url + (categoryHref || `${base}/${article.category}`) },
+          { "@type": "ListItem", position: 4, name: article.title, item: `${SITE.url}${base}/${article.slug}` },
+        ],
+      }} />
       <JsonLd data={{
         "@context": "https://schema.org", "@type": base === "/blog" ? "BlogPosting" : "Article",
         headline: article.title, description: article.excerpt, datePublished: article.published, dateModified: article.updated,

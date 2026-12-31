@@ -37,7 +37,7 @@ export type Hub = {
 };
 export type Article = {
   slug: string; title: string; category: string; excerpt: string; intro: string;
-  sections: { heading: string; body: string[] }[]; published: string; updated: string;
+  sections: { heading: string; body: string[]; table?: { caption: string; headers: string[]; rows: string[][] } }[]; published: string; updated: string;
   readingMinutes: number; tags: string[]; relatedDestinations: string[];
   imageKey?: string; faqs?: Faq[]; keyTakeaways?: string[];
   sources?: { label: string; url: string }[];
