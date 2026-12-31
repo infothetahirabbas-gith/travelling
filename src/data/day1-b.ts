@@ -6,20 +6,20 @@ export const day1B: Article[] = [
     "title": "Bangkok Street Food Guide: What to Eat and How to Order",
     "category": "street-food",
     "excerpt": "Bangkok street food guide: what to eat in Yaowarat and local markets, how to order, judge hygiene, handle spice and pay with real confidence.",
-    "intro": "Bangkok street food is best approached one small plate at a time: choose a busy stall that specialises in a single dish, order what most people around you are eating, and keep cash handy. Start in Yaowarat in the evening or a morning market, taste widely rather than filling up at the first stop, and let queues, turnover and cleanliness guide you more than any fixed list.",
+    "intro": "Bangkok street food works best one small plate at a time. Choose a busy stall that specialises in a single dish. Order what most people around you are eating, and keep cash handy. Start in Yaowarat in the evening, or at a morning market. Taste widely rather than filling up at the first stop. Let queues, turnover and cleanliness guide you more than any fixed list.",
     "sections": [
       {
         "heading": "How Bangkok street food actually works",
         "body": [
-          "Most good stalls are specialists. One cart may do only boat noodles, another only grilled pork skewers, another only mango sticky rice, and that focus is usually a sign of practice and fast turnover. Menus can be short, handwritten, or entirely in Thai, so pointing at a dish you can see, holding up fingers for quantity, and smiling will carry you a long way.",
-          "Eating is often standing, perched on a plastic stool, or at a shared metal table. You order, eat fairly quickly, pay, and free the seat for the next person. That rhythm is part of the pleasure: a street food evening works best as a slow walk with several small stops rather than one large sit-down meal."
+          "Most good stalls are specialists. One cart may do only boat noodles. Another does only grilled pork skewers. A third sells only mango sticky rice. That focus is usually a sign of practice and fast turnover. Menus can be short, handwritten, or entirely in Thai. Point at a dish you can see. Hold up fingers for quantity. A smile will carry you a long way.",
+          "Eating is often standing, perched on a plastic stool, or at a shared metal table. You order, eat fairly quickly, pay, and free the seat for the next person. That rhythm is part of the pleasure. A street food evening works best as a slow walk. Make several small stops rather than one large sit-down meal."
         ]
       },
       {
         "heading": "What to eat first: the essential dishes",
         "body": [
-          "Begin with dishes that show the range of Thai cooking. Pad thai and pad see ew give you wok noodles with very different sauces and textures, while tom yum soup brings hot, sour and herbal flavours in one bowl. Som tam, the green papaya salad pounded to order, is fresh and fiery, and moo ping, grilled pork skewers with sticky rice, is one of the easiest first orders anywhere in the city.",
-          "For breakfast or a morning market, look for jok, a savoury rice porridge often topped with egg and ginger, or khao mun gai, poached chicken with seasoned rice and a punchy dipping sauce. Finish with mango sticky rice when mangoes are in season, or bua loy, small rice flour balls in warm coconut milk. If a stall sells one thing and a queue has formed, that one thing is usually worth trying."
+          "Begin with dishes that show the range of Thai cooking. Pad thai and pad see ew are both wok noodles. Their sauces and textures are very different. Tom yum soup brings hot, sour and herbal flavours in one bowl. Som tam is green papaya salad, pounded to order. It is fresh and fiery. Moo ping is grilled pork skewers with sticky rice. It is one of the easiest first orders in the city.",
+          "For breakfast, look for jok. It is a savoury rice porridge, often topped with egg and ginger. Or try khao mun gai. That is poached chicken with seasoned rice and a punchy dipping sauce. Finish with mango sticky rice when mangoes are in season, or bua loy, small rice flour balls in warm coconut milk. If a stall sells one thing and a queue has formed, that one thing is usually worth trying."
         ],
         "table": {
           "caption": "First Bangkok street food orders, by appetite and heat comfort",
@@ -38,27 +38,27 @@ export const day1B: Article[] = [
         "heading": "Where to go: Yaowarat, Or Tor Kor and neighbourhood markets",
         "body": [
           "Yaowarat, Bangkok Chinatown, comes alive after dark, when neon signs, seafood stalls, noodle shops and dessert carts crowd the main road and its side sois. It is busy, noisy and atmospheric, so go hungry, walk the full stretch before committing, and expect some famous stalls to involve a wait. Side streets often reward you with shorter queues and equally good cooking.",
-          "Or Tor Kor Market, near Chatuchak, is a calmer, more curated introduction, known for high quality produce, prepared curries, grilled seafood and fruit. Neighbourhood fresh markets in the early morning show another side of the city, with curry stalls, fried snacks and coffee stands serving people on their way to work. Each setting teaches something different, so try at least one night market and one morning market."
+          "Or Tor Kor Market, near Chatuchak, is a calmer, more curated introduction, known for high quality produce, prepared curries, grilled seafood and fruit. Neighbourhood fresh markets show another side of the city. Go early in the morning. Curry stalls, fried snacks and coffee stands serve people on their way to work. Each setting teaches something different, so try at least one night market and one morning market."
         ]
       },
       {
         "heading": "Judging hygiene without being fearful",
         "body": [
-          "No guide can guarantee any individual stall is safe, and official travel advice for Thailand is worth reading before you go. In practice, favour stalls with high turnover, food cooked to order at high heat, raw ingredients kept covered and separated, and a cook who handles money and food with some separation, whether through gloves, tongs or a second person taking payment.",
-          "Be more cautious with food that has sat lukewarm for a long time, pre-cut fruit exposed to flies, or ice and water where you cannot judge the source. Busy places are not automatically perfect, but food that moves quickly spends less time sitting around. Wash or sanitise your hands before eating, and if something smells or tastes off, stop. Common sense beats both fear and bravado."
+          "No guide can guarantee any individual stall is safe, and official travel advice for Thailand is worth reading before you go. In practice, favour stalls with high turnover. Food should be cooked to order at high heat. Raw ingredients should be covered and separated. Money and food should be handled separately. That may mean gloves, tongs, or a second person taking payment.",
+          "Be more cautious with food that has sat lukewarm for a long time. Avoid pre-cut fruit exposed to flies. Be careful with ice and water if you cannot judge the source. Busy places are not automatically perfect, but food that moves quickly spends less time sitting around. Wash or sanitise your hands before eating, and if something smells or tastes off, stop. Common sense beats both fear and bravado."
         ]
       },
       {
         "heading": "Spice, ordering phrases and dietary needs",
         "body": [
-          "Thai food can be genuinely hot, and asking for less spicy is normal and respected. The phrase mai pet means not spicy, and pet nit noi means a little spicy, while aroi means delicious and will usually earn a smile. Chilli heat also hides in salads and dipping sauces, so taste a small amount first before mixing everything together, and keep a sweet drink or plain rice nearby to reset your palate.",
+          "Thai food can be genuinely hot, and asking for less spicy is normal and respected. The phrase mai pet means not spicy, and pet nit noi means a little spicy, while aroi means delicious and will usually earn a smile. Chilli heat also hides in salads and dipping sauces. Taste a small amount first. Do not mix everything together at once. Keep a sweet drink or plain rice nearby to reset your palate.",
           "Vegetarian eating is possible but needs care, because fish sauce, shrimp paste and meat stocks appear in many dishes that look vegetable based. The word jay signals strict vegetarian food in the Thai-Chinese tradition, and yellow jay flags help you spot suitable stalls, especially during the vegetarian festival. If you have an allergy, carry a clear written card in Thai, because a busy stall is a hard place for a complex conversation."
         ]
       },
       {
         "heading": "Payment, prices and etiquette",
         "body": [
-          "Carry small denomination Thai baht notes and coins, because many stalls are cash based and may not be able to break large notes early in the day. Prices are usually displayed or stated when you order, and this guide deliberately does not list amounts, since they change and vary by neighbourhood. Confirm the price before eating if nothing is shown, pay promptly, and do not haggle over a plate of food: the margins are small and the price is the price.",
+          "Carry small Thai baht notes and coins. Many stalls are cash based. They may not be able to break large notes early in the day. Prices are usually displayed or stated when you order, and this guide deliberately does not list amounts, since they change and vary by neighbourhood. Confirm the price before eating if nothing is shown. Pay promptly. Do not haggle over a plate of food. The margins are small, and the price is the price.",
           "Tipping is not expected at street stalls, though leaving small change is a kind gesture where service has been warm. Share tables gracefully, keep bags off seats when others are waiting, and avoid blocking the cooking area while you decide. If you take photos, a quick gesture asking permission is polite, especially for close portraits of vendors at work."
         ]
       },
@@ -66,7 +66,7 @@ export const day1B: Article[] = [
         "heading": "Bangkok locality: timing, areas and money in practice",
         "body": [
           "Timing changes what Bangkok street food means. Morning markets serve curry stalls, fried snacks and coffee to people heading to work, and the best items can sell out early. Yaowarat in Chinatown is the opposite rhythm: it builds after dark, when seafood stalls, noodle shops and dessert carts fill the main road and side sois. Plan one of each rather than expecting one area to do both jobs well.",
-          "Money is local and simple. Carry small Thai baht notes and coins, because many stalls are cash based and cannot break a large note early in the day. Confirm the price before you eat if nothing is displayed, especially for seafood sold by weight. Do not haggle over a plate of food. If a stall is famous, expect a queue and treat the wait as part of the plan, or walk the side streets where shorter queues often mean equally good cooking."
+          "Money is local and simple. Carry small Thai baht notes and coins, because many stalls are cash based and cannot break a large note early in the day. Confirm the price before you eat if nothing is displayed, especially for seafood sold by weight. Do not haggle over a plate of food. If a stall is famous, expect a queue. Treat the wait as part of the plan. Or walk the side streets. Shorter queues often mean equally good cooking."
         ]
       },
       {
@@ -79,21 +79,209 @@ export const day1B: Article[] = [
       {
         "heading": "Drinks, desserts and pacing a street food evening",
         "body": [
-          "Street food evenings go better with pacing. Start with something grilled or a small bowl of noodles, then share a curry or stir-fry, and leave room for dessert stalls selling mango sticky rice, coconut ice cream or Thai-style shaved ice. Fresh fruit shakes and coconut water are everywhere; ask for less sugar if you prefer, since Thai drinks are often sweeter than visitors expect.",
+          "Street food evenings go better with pacing. Start with something grilled, or a small bowl of noodles. Then share a curry or stir-fry. Leave room for dessert. Stalls sell mango sticky rice, coconut ice cream and Thai-style shaved ice. Fresh fruit shakes and coconut water are everywhere; ask for less sugar if you prefer, since Thai drinks are often sweeter than visitors expect.",
           "Ice in established stalls is generally produced commercially and widely used, but travellers with sensitive stomachs may still choose bottled drinks while they adjust. Eat at a steady pace, carry small notes, and do not try to conquer every famous dish in one night. Bangkok rewards repeat visits to the same neighbourhood, where stallholders begin to recognise you and ordering gets easier each time.",
         ]
       },
       {
         "heading": "Respectful behaviour at stalls and markets",
         "body": [
-          "Street food is working food, not a performance. Order clearly, step aside while waiting so other customers can reach the stall, and avoid photographing vendors or diners at close range without asking. A smile and a thank-you in Thai go a long way, and pointing at what another customer is eating is an accepted way to order when language runs out.",
-          "Temple and market visits often combine with food stops, so dress modestly when a shrine or temple is part of the route and remove shoes where required. Keep bags in front of you in crowds, agree tuk-tuk fares before riding, and use the BTS, MRT or river boats to escape traffic. Respectful, unhurried behaviour is not just polite; it gets you better food and better help.",
+          "Street food is working food, not a performance. Order clearly, step aside while waiting so other customers can reach the stall, and avoid photographing vendors or diners at close range without asking. A smile and a thank-you in Thai go a long way. Pointing at what another customer is eating is also accepted. Use it when language runs out.",
+          "Temple and market visits often combine with food stops. Dress modestly if a shrine or temple is on your route. Remove shoes where required. Keep bags in front of you in crowds, agree tuk-tuk fares before riding, and use the BTS, MRT or river boats to escape traffic. Respectful, unhurried behaviour is not just polite; it gets you better food and better help.",
         ]
+      },
+{
+      "heading": "Bangkok areas compared: where each food walk fits",
+      "body": [
+            "Bangkok does not have one street food centre. It has many, and each suits a different hour and mood. Yaowarat is the famous night walk. Or Tor Kor is a calm, covered morning market. Neighbourhood markets serve local breakfasts and curries. Choosing the area first makes the evening far easier.",
+            "Yaowarat Road in Chinatown fills from about 5 or 6 in the evening. Stalls stay busy until around midnight. Some stalls rest on Mondays, so Monday nights can feel quieter. The nearest MRT station is Wat Mangkon, a short walk from the main road. Expect crowds, neon, seafood, noodle soups and dessert carts.",
+            "Or Tor Kor Market sits opposite Chatuchak, near MRT Kamphaeng Phet station. It opens daily from early morning into the early evening. It is known for high quality fruit, prepared curries and grilled seafood. Prices are higher than at ordinary markets. In return, it is clean, covered and easy for a first visit.",
+            "For a local morning, try a neighbourhood fresh market instead. Curry stalls, fried snacks and coffee stands serve people heading to work. The best items can sell out early. Arrive hungry, walk one full loop first, and then order. That loop stops you filling up at the first good smell."
+      ],
+      "table": {
+            "caption": "Bangkok street food areas at a glance",
+            "headers": [
+                  "Area",
+                  "Best time",
+                  "Getting there",
+                  "Known for"
+            ],
+            "rows": [
+                  [
+                        "Yaowarat, Chinatown",
+                        "Evening to around midnight",
+                        "MRT Wat Mangkon",
+                        "Seafood, noodle soups, desserts, neon crowds"
+                  ],
+                  [
+                        "Or Tor Kor Market",
+                        "Morning to early evening",
+                        "MRT Kamphaeng Phet",
+                        "Premium fruit, curries, prepared dishes"
+                  ],
+                  [
+                        "Neighbourhood fresh markets",
+                        "Early morning",
+                        "Varies by market",
+                        "Breakfast curries, fried snacks, coffee"
+                  ],
+                  [
+                        "Chatuchak area",
+                        "Weekend daytime",
+                        "MRT Kamphaeng Phet or Chatuchak Park",
+                        "Market snacks between shopping"
+                  ]
+            ]
       }
+},
+{
+      "heading": "Dishes in depth: what to order after the first plate",
+      "body": [
+            "Once the first plate is done, order by contrast. Follow something grilled with something sour. Follow a rich curry with fresh fruit. Bangkok cooking balances sweet, sour, salty, hot and bitter. A good food walk tastes that balance across several small stops.",
+            "Boat noodles are a strong second stop. The broth is dark, rich and served in small bowls. Small bowls are the point. You can try two or three without ending the evening. Khao soi, the northern curry noodle soup, is richer and creamier. It suits a sit-down stop rather than a walking snack.",
+            "For salads, som tam is pounded to order in a mortar. You control the heat when you order. Larb is a minced meat salad with lime, herbs and toasted rice. It is sharp and fresh, but often hot. Ask for less chilli before it is mixed, not after.",
+            "Grilled dishes reset the palate. Moo ping skewers are sweet and smoky. Grilled seafood in Yaowarat suits sharing. A whole fish or prawns with a spicy dipping sauce feeds two or three people. Confirm the price before grilling starts, because seafood is often priced by weight.",
+            "Dessert is not an afterthought in Bangkok. Mango sticky rice is best in mango season. Coconut ice cream cools a hot palate fast. Thai-style shaved ice with syrups and toppings is made to share. Sweet stalls also make a natural final stop before the MRT home."
+      ],
+      "table": {
+            "caption": "Second-round Bangkok dishes, by flavour",
+            "headers": [
+                  "Dish",
+                  "Flavour profile",
+                  "Ordering note"
+            ],
+            "rows": [
+                  [
+                        "Boat noodles",
+                        "Rich, dark, savoury broth",
+                        "Small bowls. Order one, then decide on a second."
+                  ],
+                  [
+                        "Khao soi",
+                        "Creamy northern curry noodles",
+                        "Rich. Better as a main than a snack."
+                  ],
+                  [
+                        "Larb",
+                        "Sour, herbal, often hot",
+                        "State your spice level before mixing."
+                  ],
+                  [
+                        "Grilled seafood",
+                        "Smoky, with spicy dipping sauce",
+                        "Confirm price and weight before grilling."
+                  ],
+                  [
+                        "Coconut ice cream",
+                        "Sweet and cooling",
+                        "A good reset after chilli heat."
+                  ]
+            ]
+      }
+},
+{
+      "heading": "Thai phrases that actually help at a stall",
+      "body": [
+            "You do not need fluent Thai. Five short phrases cover most stall situations. Say them with a smile and point at the dish. Vendors hear these phrases from visitors every day. Clear, polite attempts are welcomed.",
+            "Spice phrases matter most. Mai pet means not spicy. Pet nit noi means a little spicy. Say them before cooking starts. Once chilli is pounded into a salad, it cannot be taken out. If you love heat, pet mak means very spicy. Use it carefully. Bangkok heat can be serious.",
+            "For dietary needs, jay signals strict vegetarian food. Yellow jay flags mark vegetarian stalls. Jay food avoids meat and also strong aromatics such as garlic. It is stricter than most Western vegetarian food. For allergies, carry a written card in Thai. A card is clearer than spoken words in a noisy market.",
+            "Money phrases are simple. Tao rai means how much. Khop khun means thank you. Aroi means delicious, and it usually earns a smile. Learn the numbers one to five for quantities. Or hold up fingers. Both work."
+      ],
+      "table": {
+            "caption": "Useful Thai phrases at Bangkok food stalls",
+            "headers": [
+                  "Phrase",
+                  "Meaning",
+                  "When to use it"
+            ],
+            "rows": [
+                  [
+                        "Mai pet",
+                        "Not spicy",
+                        "Before cooking starts"
+                  ],
+                  [
+                        "Pet nit noi",
+                        "A little spicy",
+                        "When you want gentle heat"
+                  ],
+                  [
+                        "Pet mak",
+                        "Very spicy",
+                        "Only if you mean it"
+                  ],
+                  [
+                        "Jay",
+                        "Strict vegetarian",
+                        "At stalls with yellow jay flags"
+                  ],
+                  [
+                        "Tao rai",
+                        "How much",
+                        "Before eating, if no price is shown"
+                  ],
+                  [
+                        "Aroi",
+                        "Delicious",
+                        "After eating, to thank the cook"
+                  ],
+                  [
+                        "Khop khun",
+                        "Thank you",
+                        "Always"
+                  ]
+            ]
+      }
+},
+{
+      "heading": "Seasons and timing: when Bangkok eating is easiest",
+      "body": [
+            "Bangkok is hot all year. The Thai Meteorological Department divides the year into three seasons. The cool season runs from about mid-October to mid-February. The hot season follows until about mid-May. The rainy season runs from about mid-May to mid-October.",
+            "November to February is the easiest time for food walks. Rain is rare. Nights are cooler, though days still reach about 32 to 34 degrees Celsius. It is also peak season, so famous stalls queue longer. Haze can affect the city in this period. Check air quality if you are sensitive.",
+            "March to May is the hottest stretch. April has the highest average temperatures. Food walks work best after sunset. Start later, drink water often, and choose shaded or covered markets at midday. Songkran, the Thai New Year water festival, falls in mid-April. Expect closures and very wet streets.",
+            "In the rainy season, rain often falls in short, heavy bursts. September is usually the wettest month. Street food does not stop. Covered markets such as Or Tor Kor become more valuable. Carry a small umbrella. Watch for flooded pavements after storms, and give yourself extra travel time."
+      ]
+},
+{
+      "heading": "A worked evening budget, with honest limits",
+      "body": [
+            "Street food budgets depend on appetite and area. The example below is illustrative only. It is not a price list, and it is not a promise. Stall prices change, seafood varies by weight, and famous stalls charge more. Use the shape of the budget, not the exact numbers.",
+            "Imagine a Yaowarat evening for one person. Start with grilled skewers and sticky rice. Add a small noodle bowl. Share a grilled seafood dish with a friend, so count half. Finish with mango sticky rice and a sweet drink. That is four stops and a full evening of eating.",
+            "At ordinary stall prices, that shape of evening often lands in the low hundreds of baht. A seafood-heavy evening costs more. A market breakfast costs far less. Carry small notes for each stop. Paying stall by stall keeps the budget visible. It also avoids one large note problem at a small cart.",
+            "Transport is part of the budget too. The MRT to Wat Mangkon or Kamphaeng Phet is simple and predictable. Taxis can sit in traffic for a long time. Agree taxi fares or insist on the meter. A cheap meal followed by an overpriced ride is a common first-night mistake."
+      ]
+},
+{
+      "heading": "Beyond the famous strips: neighbourhood food walks",
+      "body": [
+            "Famous strips are only the start. Bangkok neighbourhoods each have their own food rhythm. Bang Rak, near the river, is known for old shophouses and long-running eateries. It suits a slow evening walk. Combine it with a river ferry ride and eat as you go.",
+            "Ari is a leafy, local-feeling area near the BTS line. Small restaurants and cafes mix with street stalls. It is calmer than Yaowarat. Prices and crowds are usually gentler too. Ari suits travellers who want a neighbourhood evening, not a spectacle.",
+            "Wang Lang Market, across the river near Siriraj Hospital, is a daytime local market. Ferries cross the Chao Phraya River to reach it. Expect snacks, curries, fruit and everyday shopping. It feels like working Bangkok, because it is. Go in the morning or early afternoon.",
+            "Wherever you walk, use the same rules. Look for specialists with fast turnover. Walk one loop before ordering. Eat small and often. Carry small notes. The neighbourhood changes. The method does not. That method is the real skill this guide is teaching."
+      ]
+},
+{
+      "heading": "Allergies, halal food and eating with restrictions",
+      "body": [
+            "Dietary restrictions need planning in Bangkok. Peanuts, shellfish, fish sauce and shrimp paste are common. They appear in sauces and pastes, not only in obvious dishes. A salad can carry shrimp paste. A curry paste can carry shrimp. Ask before ordering, every time.",
+            "For serious allergies, carry a written card in Thai. Show it before cooking starts. Point at the dish and then at the card. If the cook looks unsure, choose another stall. No single dish is worth an allergic reaction. Keep medication with you, as you would anywhere.",
+            "Halal food is available in Bangkok, especially in Muslim neighbourhoods and at marked stalls. Look for halal signs and ask if unsure. Vegetarian travellers should look for yellow jay flags. Jay food is strict vegetarian. It also avoids garlic and other strong aromatics.",
+            "Gluten is harder. Soy sauce and many marinades contain wheat. Rice dishes are often safer than noodle dishes. Plain grilled items and fresh fruit are simple options. When in doubt, choose food you can see being cooked. Visibility is information."
+      ]
+},
+{
+      "heading": "Common mistakes, and how to avoid them",
+      "body": [
+            "The first mistake is filling up at stop one. Bangkok rewards pacing. Order small, share where you can, and keep walking. The second mistake is chasing only famous stalls. Queues can mean quality. They can also mean social media. Busy local stalls with fast turnover are often just as good.",
+            "The third mistake is ignoring spice control. State your heat level before cooking. Taste sauces before mixing them in. Keep plain rice or a sweet drink nearby. Heat builds across an evening. A dish that felt mild at stop one can feel fierce by stop four.",
+            "The fourth mistake is money handling. Large notes, no small change, and no price check cause most awkward moments. Carry small baht notes and coins. Confirm seafood prices by weight before grilling. Pay promptly and free the seat. That courtesy keeps the whole system moving.",
+            "The final mistake is treating street food as a performance. These stalls are workplaces. Ask before close-up photos. Do not block the cart while deciding. Step aside, choose, then order clearly. Respect earns better food, better prices and better evenings."
+      ]
+}
     ],
     "published": "2026-12-30",
-    "updated": "2026-12-30",
-    "readingMinutes": 8,
+    "updated": "2026-12-31",
+    "readingMinutes": 14,
     "tags": [
       "Bangkok",
       "street food",
@@ -127,7 +315,23 @@ export const day1B: Article[] = [
       {
         "q": "Can vegetarians eat well at Bangkok stalls?",
         "a": "Yes, especially at stalls marked with yellow jay flags, which signal strict vegetarian food. Elsewhere, ask carefully, because fish sauce and shrimp paste appear in many dishes."
-      }
+      },
+{
+      "q": "What is the nearest station for Yaowarat street food?",
+      "a": "MRT Wat Mangkon is the nearest station for Yaowarat in Chinatown. Stalls fill the road from about 5 or 6 in the evening and stay busy until around midnight."
+},
+{
+      "q": "When is the best season for a Bangkok street food walk?",
+      "a": "November to February is easiest, with rare rain and cooler nights. Days still reach about 32 to 34 degrees Celsius, so evening walks remain the comfortable choice."
+},
+{
+      "q": "How much cash should I carry for a street food evening?",
+      "a": "Carry small Thai baht notes and coins for several small stops. Exact costs vary by area and dish, and seafood is often priced by weight, so confirm prices before eating."
+},
+{
+      "q": "What Thai phrases help most at a food stall?",
+      "a": "Mai pet means not spicy and pet nit noi means a little spicy. Tao rai asks the price, aroi means delicious, and khop khun means thank you."
+}
     ],
     "keyTakeaways": [
       "Choose busy specialist stalls and order what locals are ordering.",
@@ -368,7 +572,8 @@ export const day1B: Article[] = [
         "body": [
           "Use the comparison below as a starting point, then check current entry rules, flight times and your own tolerance for cold, heat and long journeys. The right answer is the trip that fits your energy in January, not the one that looks best in someone else photos.",
           "- Winter sun in Thailand or Sri Lanka: longest flights, warmest seas, book islands and key stays early\n- Winter sun in the Canary Islands or Dubai: shorter journeys for many travellers, mild to warm days, easy logistics\n- Snow in the Swiss Alps or Tyrol: classic Alpine winter, strong trains, higher costs, pack for real cold\n- Snow in Hokkaido: powder snow and Japanese winter culture, long haul for most visitors\n- Quiet cities in Rome or Lisbon: fewer crowds, cool weather, best for culture and food focused breaks"
-        ]
+        ],
+        "table": {"caption": "January trip types compared", "headers": ["Trip type", "January examples", "Best for"], "rows": [["Winter sun", "Thailand, Canary Islands, Dubai", "Warmth and outdoor days"], ["Snow", "Swiss Alps, Hokkaido, Tyrol", "Skiing and winter scenery"], ["Quiet city", "Rome and Lisbon", "Fewer crowds, lower prices, culture"]]}
       },
       {
         "heading": "Practical January planning notes",
@@ -527,7 +732,8 @@ export const day1B: Article[] = [
         "body": [
           "Here is the week at a glance, with the southern option shown. Swap days 5 to 7 for Chiang Mai if you prefer the north, keeping the same pacing.",
           "- Day 1: Arrive Bangkok, settle in, street food dinner, early night\n- Day 2: Grand Palace, Wat Pho, Wat Arun, Yaowarat evening\n- Day 3: Flexible Bangkok day, markets, canals or museums\n- Day 4: Ayutthaya day trip, sleep Bangkok\n- Day 5: Fly to Krabi, boat to Railay or Ao Nang, sunset swim\n- Day 6: Island boat trip or kayaking, weather permitting\n- Day 7: Slow beach morning, travel onward or home\n- Mistakes to avoid: three bases in a week, tight boat to flight connections, no buffer day, temple visits without modest clothing"
-        ]
+        ],
+        "table": {"caption": "Seven days in Thailand at a glance", "headers": ["Days", "Base", "Focus"], "rows": [["Days 1 to 3", "Bangkok", "Temples, markets and food walks without rushing"], ["Day 4", "Ayutthaya day trip", "Historic temples, back to Bangkok by evening"], ["Days 5 to 7, option A", "Krabi and Railay", "Beach and limestone scenery"], ["Days 5 to 7, option B", "Chiang Mai", "Northern city, temples and food"]]}
       },
       {
         "heading": "Money, connectivity and getting around Thailand",
@@ -671,7 +877,8 @@ export const day1B: Article[] = [
         "body": [
           "Run through this sequence for each January trip, and stop when you find a fare that fits your budget and schedule. Perfection is not required.",
           "- Price your exact dates, then a flexible date grid for the whole month\n- Test midweek departures against weekend dates, like for like\n- Compare nearby airports and open jaw routings where sensible\n- Set price alerts early and define a book-it budget\n- Add bags, seats, transfers and extra nights to every fare\n- Check change, refund and connection protection terms\n- Book when a good total fare appears, then stop searching"
-        ]
+        ],
+        "table": {"caption": "Flight search steps, in order", "headers": ["Step", "Action"], "rows": [["1", "Search midweek dates first"], ["2", "Use date grids and flexible search"], ["3", "Compare total cost, not headline fare"], ["4", "Track prices without obsessing"], ["5", "Check refunds and changes before booking"]]}
       },
       {
         "heading": "Airports, alliances and the value of a second search",

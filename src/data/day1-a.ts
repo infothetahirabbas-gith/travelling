@@ -56,6 +56,20 @@ export const day1A: Article[] = [
           "The first mistake is planning a summer itinerary in winter daylight: too many outdoor sights, no indoor backup, and dinner booked so late that the day feels rushed. The second is underdressing for standing still. Walking keeps you warm, but queues, viewpoints and guided tours expose you to wind, so the extra layer earns its place. Build one flexible half day into a three or four day trip.",
           "Other traps are assuming every sight is open every day, skipping advance tickets for the Vatican Museums or Colosseum on a busy weekend, and choosing a distant hotel to save a little while spending more on transport and time. Check official opening information, keep one rainy-day plan ready, and confirm how you will reach the airport for an early flight. January rewards travellers who plan lightly but check the details."
         ]
+      },
+      {
+        "heading": "January events and the rhythm of the month",
+        "body": [
+          "January in Rome has two distinct halves. The first days still carry the Christmas season, with nativity scenes in churches and the Epiphany holiday on 6 January, when many Italians are off work and popular sights feel busier. After that, the city settles into its quietest stretch of the year. If your dates are flexible, arriving after the Epiphany period usually means easier restaurant bookings and shorter queues at the Vatican Museums and the Colosseum, although timed tickets are still worth reserving.",
+          "Winter is also a good season for Rome indoors. The Capitoline Museums, Palazzo Barberini and the Baths of Diocletian reward slow visits and are far calmer than in summer. Churches that are overwhelming in peak season become peaceful places to see major art for free, provided you dress respectfully and avoid service times. Build one indoor anchor into each day so that a wet afternoon improves the plan instead of cancelling it.",
+        ]
+      },
+      {
+        "heading": "Getting around Rome in winter",
+        "body": [
+          "Rome is walkable in the centre, but January rain and early darkness change the calculation. The metro lines A, B and C cover many visitor areas, and buses and trams fill the gaps, although surface traffic can make buses slow. A multi-day transport pass can suit a city break if you expect several rides a day, but do the arithmetic against single tickets first, and always validate paper tickets where required to avoid fines.",
+          "Taxis are metered and should be taken from official ranks or booked through licensed services; agree nothing in advance and check the meter is running. For the airports, Fiumicino has direct trains to Roma Termini and Trastevere, while Ciampino relies on buses and taxis. In winter, leave extra margin for the return journey, because a cancelled train or a traffic jam matters more when daylight and flight options are limited.",
+        ]
       }
     ],
     "published": "2026-12-30",
@@ -191,6 +205,20 @@ export const day1A: Article[] = [
           "Before paying for anything, run the whole trip through one list. January savings leak away through baggage fees, transfers, non-refundable bookings and daily spending that nobody estimated. A ten minute check now is worth more than any last minute deal hunting later.",
           "Use this checklist:\n- Total budget set, including transport, stay, food, activities and a contingency\n- Dates compared midweek and either side of weekends\n- Full fare checked with baggage and seat or booking fees\n- Airport or station transfer priced both ways\n- Accommodation compared on location, heating and cancellation, not rate alone\n- One paid anchor per day, free sights filling the rest\n- Travel insurance arranged for medical care and disruption\n- Passport, visa or authorisation requirements checked on official sources"
         ]
+      },
+      {
+        "heading": "The hidden costs that break January budgets",
+        "body": [
+          "Cheap January fares can hide expensive details. Budget airlines may charge separately for cabin bags, seat selection and airport check-in, and the cheapest flight times can force a paid airport hotel or a private transfer. City tourist taxes, resort fees in some destinations and card foreign-transaction charges also add up quietly. Compare trips on total cost for the whole party, including baggage and transfers, rather than on the headline fare that search results rank first.",
+          "Insurance belongs in the budget too, especially in winter. A policy that covers medical care, cancellation and weather disruption protects the savings you made elsewhere, and buying it when you book usually matters because cancellation cover starts then. Check excess amounts and activity exclusions before paying. Saving money by skipping cover is not a saving; it is an unpriced risk that one cancelled connection can turn into the most expensive part of the trip.",
+        ]
+      },
+      {
+        "heading": "Using loyalty points and flexibility without traps",
+        "body": [
+          "January is a realistic month to use airline miles or hotel points, because award availability is often better outside peak dates. The value test is simple: compare the cash price you would genuinely pay with the points plus taxes and fees required. If a redemption forces awkward dates, extra nights or a hotel you would not choose for cash, it is not free travel, it is a discount on a compromise.",
+          "Flexibility is the other quiet currency. Shifting departure by a day, choosing a nearby airport or accepting a longer layover can cut costs, but only when the saved money survives the extra food, transfers and lost holiday time. Keep a simple spreadsheet of the real totals for two or three options. Travellers who write the numbers down make calmer decisions than travellers who chase the lowest number on a results page.",
+        ]
       }
     ],
     "published": "2026-12-30",
@@ -283,7 +311,8 @@ export const day1A: Article[] = [
         "body": [
           "A standard travel policy usually bundles emergency medical treatment and repatriation, cancellation or curtailment for insured reasons, travel delay, and loss or theft of baggage and personal money. Limits, excesses and definitions vary widely between insurers, so compare the schedule of benefits rather than the marketing headline. Medical cover is the core: treatment abroad can cost far more than the holiday itself.",
           "Winter adds specific risks: storms closing airports, missed connections, icy roads, and injuries on snow or ice. Some policies cover extra accommodation and transport after disruption, within limits and only for insured causes. Keep receipts and written confirmation from airlines or hotels for any delay or cancellation, because insurers decide claims on evidence, not on how reasonable the story sounds."
-        ]
+        ],
+        "table": {"caption": "Winter travel insurance cover at a glance", "headers": ["Cover", "What it is for"], "rows": [["Medical cover", "Treatment abroad and medical repatriation"], ["Cancellation and curtailment", "Prepaid costs if the trip is cut short or cancelled"], ["Weather disruption", "Delays and missed connections from winter weather"], ["Winter sports add-on", "Skiing and snowboarding activities and equipment"]]}
       },
       {
         "heading": "Medical cover and pre-existing conditions",
@@ -325,6 +354,20 @@ export const day1A: Article[] = [
         "body": [
           "Use this checklist before departure, whether the trip is a city break, a ski holiday or a long winter escape. Tick each item against the actual policy wording, not a comparison site summary, and query anything unclear with the insurer directly.",
           "Checklist:\n- Policy bought as soon as non-refundable bookings were made\n- All pre-existing conditions declared and acceptance confirmed\n- Medical and repatriation limits checked for the destination\n- Winter sports add-on included if skiing or snowboarding\n- Activity list checked for off-piste, racing or other restrictions\n- Cancellation limit covers total prepaid, non-refundable costs\n- Excesses understood per person and per section\n- Emergency assistance number saved offline and shared with a companion"
+        ]
+      },
+      {
+        "heading": "Documents and evidence: making a claim that succeeds",
+        "body": [
+          "Most claim disputes are really evidence disputes. Keep booking confirmations, receipts, medical notes and any written statement from an airline or hotel about delays or cancellations. Photograph damaged or stolen items and report theft to local police where the policy requires it, within the time limit stated. Insurers assess claims against policy wording, so a clear timeline with documents attached is worth more than a long emotional explanation.",
+          "Declare the trip accurately from the start. Dates, destinations, activities and medical history all affect whether cover exists at all, and an undeclared condition or activity can void the relevant part of a policy even when premiums were paid. If plans change, tell the insurer and update the policy rather than assuming the original cover stretches. A short call before departure is cheaper than discovering a gap from a hospital bed or a closed ski lift.",
+        ]
+      },
+      {
+        "heading": "Annual policies, packaged accounts and double cover",
+        "body": [
+          "Frequent travellers often save with an annual multi-trip policy, but only if its trip-length limit, winter-sports terms and medical declarations match how they actually travel. Packaged bank-account cover deserves the same scrutiny: it can be excellent value, yet age limits, excesses and activity exclusions vary, and cover may depend on keeping the account open. Read the policy document, not the marketing summary, before relying on either.",
+          "Avoid paying twice for the same risk. Airline refunds, card chargeback rights and hotel cancellation terms already cover some losses, while travel insurance fills the gaps those do not, such as medical costs and repatriation. Mapping which protection covers which loss stops both double-buying and dangerous assumptions. The goal is not the most insurance; it is the right cover, understood before you need it.",
         ]
       }
     ],
@@ -461,6 +504,20 @@ export const day1A: Article[] = [
           "Use this checklist in order, and re-check GOV.UK close to departure because fees, nationality lists and exemptions can change. Official information always overrides any guide, including this one.",
           "Checklist:\n- Nationality and purpose checked on the GOV.UK visa checker\n- Correct route confirmed: ETA, visitor visa or exempt status\n- Application made only via the official UK ETA app or GOV.UK\n- Passport details entered exactly as printed, same passport for travel\n- Fee confirmed on GOV.UK at application, listed as GBP 20 in December 2026\n- Decision received before relying on non-refundable bookings\n- Confirmation email kept, with accommodation and onward travel details\n- New passport means a new ETA application"
         ]
+      },
+      {
+        "heading": "Common ETA mistakes that cause boarding problems",
+        "body": [
+          "The most common problems are administrative, not dramatic. Applying through unofficial websites that charge extra fees, entering a passport number incorrectly, or assuming an approval linked to an old passport still works after renewal can all stop a trip at check-in. Airlines verify travel documents before boarding, so an error that seems minor at home becomes decisive at the airport. Apply early enough to fix mistakes without panic.",
+          "Another frequent misunderstanding is treating an ETA as a guarantee of entry. It is permission to travel to the border, where an officer still decides admission, and it does not permit work, long-term residence or access to public funds. Travellers whose plans involve employment, study or repeated long stays should check whether a visa is the correct route instead, using official GOV.UK guidance for their nationality and purpose.",
+        ]
+      },
+      {
+        "heading": "Families, groups and transit passengers",
+        "body": [
+          "Each traveller, including children, needs their own ETA linked to their own passport, so families should apply for everyone and keep the confirmation emails together. Group organisers should not collect passport copies casually; applicants can apply individually and share only confirmation status. Where a parent or guardian applies for a child, the details entered must still be the child details exactly as printed in the passport.",
+          "Transit rules depend on whether you pass through UK border control and on your nationality, and they have changed as the ETA scheme expanded. Do not rely on old forum posts or an airline agent memory. Check the current official transit guidance for your exact route, especially if your connection involves changing airports, collecting baggage or an overnight stay, because those details can turn airside transit into entry.",
+        ]
       }
     ],
     "published": "2026-12-30",
@@ -554,7 +611,8 @@ export const day1A: Article[] = [
         "body": [
           "Hotels offer staffed reception, daily housekeeping, luggage storage and someone to call if heating fails, which matters in winter. Larger hotels may add a gym, spa or restaurant that turns a stormy evening into part of the trip. The trade-offs are smaller rooms, pricier breakfasts and less flexibility to cook, plus city taxes and fees that need checking in the total price.",
           "Read recent winter reviews specifically for heating, hot water, window draughts, noise and how staff handled problems. Check check-in times against your arrival, especially late flights, and whether reception is staffed overnight. For early departures, ask about breakfast timing or a packed option. A hotel near a metro or tram stop can be worth more in January than a prettier room a long walk from transport."
-        ]
+        ],
+        "table": {"caption": "Where to stay in winter, compared", "headers": ["Option", "Strength in winter", "Watch out for"], "rows": [["Hotel", "Service, heating and predictability", "Higher cost for space"], ["Apartment", "Space, kitchen and self-reliance", "Heating and check-in vary"], ["Hostel", "Budget and social atmosphere", "Less privacy and quiet"]]}
       },
       {
         "heading": "Apartments in winter: space, kitchen and self-reliance",
@@ -589,6 +647,20 @@ export const day1A: Article[] = [
         "body": [
           "Compare your shortlist on one list before paying. The cheapest nightly rate rarely wins once transport, food, fees and comfort are counted honestly across the whole stay.",
           "Checklist:\n- Heating and hot water confirmed, with recent winter reviews to back it up\n- Location tested for the walk or ride home after dark\n- Total price checked with taxes, cleaning, service and resort fees\n- Cancellation deadline and refund terms read in full\n- Kitchen, laundry, workspace and wifi confirmed if you need them\n- Check-in process clear for your arrival time, contact saved offline\n- Locks, safe or lockers, and fire exit information checked\n- Reviews read for patterns on warmth, cleanliness, noise and staff or host response"
+        ]
+      },
+      {
+        "heading": "Heating, hot water and the questions to ask before booking",
+        "body": [
+          "Winter comfort is mostly invisible in listing photos, so ask direct questions before you pay. Is heating included and controlled by the guest, or timed by the building? Is there enough hot water for back-to-back showers after a cold day out? Are windows double glazed, and is there a drying rack or heated rail for wet coats and boots? Hosts who answer clearly usually run the property carefully.",
+          "Check the small print for winter-specific charges. Some apartments meter heating separately, rural properties may rely on a stove you must light yourself, and ski-area parking or shuttle services can cost extra. None of these are deal-breakers when known in advance. They become problems only when discovered at midnight in a cold room, so put the answers in writing through the booking platform messages.",
+        ]
+      },
+      {
+        "heading": "Accessibility and health needs in winter conditions",
+        "body": [
+          "Winter adds friction for travellers with mobility, sensory or health needs. Icy pavements, steep old-town streets and stations without lifts can turn a short walk into the hardest part of the day. Ask about step-free access, lift size, bathroom grab rails and distance to the nearest pharmacy or hospital, and verify claims against photos and recent reviews rather than icons alone.",
+          "Medication and equipment need planning too. Check fridge access for temperature-sensitive medicine, reliable power for medical devices, and whether a property can accept a delivery of supplies. Travel insurance should reflect the trip and any conditions, and carrying prescriptions in hand luggage protects against delays. A slightly less central property with dependable access beats a charming one that exhausts you before sightseeing begins.",
         ]
       }
     ],
