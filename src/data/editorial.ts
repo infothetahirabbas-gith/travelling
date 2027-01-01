@@ -137,6 +137,16 @@ export const ARTICLE_PLACEMENT: Record<string, { hub: string; sub: string; serie
   "esim-vs-roaming-for-travel": { hub: "travel-technology-aviation", sub: "travel-technology", series: "Travel vs Travel" },
   "lisbon-vs-porto-which-to-visit": { hub: "travel-research-comparisons", sub: "travel-comparisons", series: "Travel vs Travel" },
   "winter-travel-photography-tips": { hub: "travel-stories-inspiration", sub: "travel-photography", series: "Before You Go" },
+  "kyoto-in-january-winter-guide": { hub: "destinations-geography", sub: "destination-guides", series: "48 Hours in..." },
+  "solo-travel-in-january-guide": { hub: "travel-styles-experiences", sub: "solo-travel", series: "Before You Go" },
+  "ryokan-vs-hotel-in-japan": { hub: "accommodation-hospitality", sub: "accommodation-guides", series: "Travel vs Travel" },
+  "lunar-new-year-food-guide-2027": { hub: "food-culture-heritage", sub: "festivals-and-celebrations", series: "World's Greatest" },
+  "monarch-butterfly-mexico-january-guide": { hub: "nature-adventure", sub: "wildlife-and-nature-experiences", series: "World's Greatest" },
+  "best-places-to-travel-in-march": { hub: "seasonal-holiday-travel", sub: "seasonal-travel", series: "Before You Go" },
+  "forty-eight-hours-in-edinburgh-itinerary": { hub: "itineraries-travel-routes", sub: "extraordinary-journeys", series: "48 Hours in..." },
+  "airport-liquids-rules-uk-ct-scanners": { hub: "travel-technology-aviation", sub: "airport-and-aviation", series: "Before You Go" },
+  "barcelona-vs-madrid-which-to-visit": { hub: "travel-research-comparisons", sub: "travel-comparisons", series: "Travel vs Travel" },
+  "sustainable-tourism-travel-lighter-2027": { hub: "travel-stories-inspiration", sub: "sustainable-tourism", series: "Before You Go" },
 };
 
 export const COUNTRY_SERIES_INTENTS = [

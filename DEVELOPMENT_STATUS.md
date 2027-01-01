@@ -176,3 +176,36 @@ weather, unverified hours, or misleading booking. Em dash count 0.
   on GitHub main at 825d3d2; production still serves Day 1 (sitemap 328).
   Next run must deploy production from GitHub main first, plain-verify
   the 10 Day 2 URLs, then write the new day batch. Do not rewrite Day 2.
+- Day 2 deployment completed late 31 Dec 2026 (sitemap 338 live, verified
+  1 Jan 2027 dedupe). Day 2 articles count for 31 Dec, not 1 Jan.
+- Day 3, 1 Jan 2027: dedupe first, 0 of 10 for 1 Jan live (sitemap 338 =
+  Day 1 plus Day 2). 10 articles published, total editorial articles 36.
+  Resting hubs Day 3: Travel Planning and Guides, Visa and Travel
+  Requirements. Day 4 rests Accommodation and Hospitality plus Food,
+  Culture and Heritage.
+  1. Destinations and Geography: Kyoto in January: Quiet Temples and Winter
+     Light, /blog/destinations-geography/destination-guides/kyoto-in-january-winter-guide
+  2. Travel Styles and Experiences: Solo Travel in January: Safe, Social and
+     Budget Smart, /blog/travel-styles-experiences/solo-travel/solo-travel-in-january-guide
+  3. Accommodation and Hospitality: Ryokan vs Hotel in Japan: Which Stay
+     Suits You?, /blog/accommodation-hospitality/accommodation-guides/ryokan-vs-hotel-in-japan
+  4. Food, Culture and Heritage: Lunar New Year Food Guide 2027: What to Eat
+     and Why, /blog/food-culture-heritage/festivals-and-celebrations/lunar-new-year-food-guide-2027
+  5. Nature and Adventure: Monarch Butterflies in Mexico: January Viewing
+     Guide, /blog/nature-adventure/wildlife-and-nature-experiences/monarch-butterfly-mexico-january-guide
+  6. Seasonal and Holiday Travel: Best Places to Travel in March: Sun,
+     Blossom, Shoulder Season, /blog/seasonal-holiday-travel/seasonal-travel/best-places-to-travel-in-march
+  7. Itineraries and Travel Routes: 48 Hours in Edinburgh: A Two-Day
+     Itinerary That Works, /blog/itineraries-travel-routes/extraordinary-journeys/forty-eight-hours-in-edinburgh-itinerary
+  8. Travel Technology and Aviation: Airport Liquids Rules in the UK: 100ml
+     or 2 Litres?, /blog/travel-technology-aviation/airport-and-aviation/airport-liquids-rules-uk-ct-scanners
+  9. Travel Research and Comparisons: Barcelona vs Madrid: Which City Should
+     You Visit?, /blog/travel-research-comparisons/travel-comparisons/barcelona-vs-madrid-which-to-visit
+  10. Travel Stories and Inspiration: Sustainable Tourism in 2027: How to
+      Travel Lighter, /blog/travel-stories-inspiration/sustainable-tourism/sustainable-tourism-travel-lighter-2027
+- Thumbnails Day 3: 10 new unique licensed Wikimedia Commons images added to
+  registry (190 entries, 166 unique), each URL verified HTTP 200, credit and
+  licence recorded, alt text per article.
+- Research sheets Day 3: docs/research/2027-01-01, 10 sheets, 15 fields each.
+  Honest quality 88/100, deductions for unmeasured competitor length and no
+  live SERP volume data. Em dash 0.

@@ -1442,7 +1442,87 @@ export const IMAGES: Record<string, TravelImage> = {
  "license": "CC BY 3.0",
  "source": "https://commons.wikimedia.org/wiki/File%3AVesturhorn_Mountains_Iceland_Landscape_Photography_%28247309851%29.jpeg",
  "title": "Vesturhorn Mountains Iceland Landscape Photography (247309851)"
+},
+ "day3-kyoto-january": {
+ "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Golden_Pavilion_Kinkaku-ji_2024.jpg/1280px-Golden_Pavilion_Kinkaku-ji_2024.jpg",
+ "alt": "Kinkaku-ji Golden Pavilion reflected in its pond in Kyoto, Japan",
+ "credit": "Nacaru",
+ "license": "CC BY-SA 4.0",
+ "source": "https://commons.wikimedia.org/wiki/File%3AGolden_Pavilion_Kinkaku-ji_2024.jpg",
+ "title": "Golden Pavilion Kinkaku-ji 2024"
+},
+ "day3-solo-january": {
+ "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Train_window_view_Norway.jpg/1280px-Train_window_view_Norway.jpg",
+ "alt": "Winter landscape seen through a train window in Norway",
+ "credit": "Ciara N\u00ed Riain",
+ "license": "CC BY-SA 4.0",
+ "source": "https://commons.wikimedia.org/wiki/File%3ATrain_window_view_Norway.jpg",
+ "title": "Train window view Norway"
+},
+ "day3-ryokan-hotel": {
+ "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Futons_in_a_Ryokan_-_2.jpg/1280px-Futons_in_a_Ryokan_-_2.jpg",
+ "alt": "Futon bedding laid out on tatami mats in a Japanese ryokan room",
+ "credit": "Christian Kadluba from Vienna, Austria",
+ "license": "CC BY-SA 2.0",
+ "source": "https://commons.wikimedia.org/wiki/File%3AFutons_in_a_Ryokan_-_2.jpg",
+ "title": "Futons in a Ryokan - 2"
+},
+ "day3-lunar-new-year-food": {
+ "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Tang_Yuen_Soup_on_Chinese_New_Year_day.jpg/1280px-Tang_Yuen_Soup_on_Chinese_New_Year_day.jpg",
+ "alt": "Tang yuan sweet rice balls in soup served for Lunar New Year",
+ "credit": "Peachyeung316",
+ "license": "CC BY-SA 4.0",
+ "source": "https://commons.wikimedia.org/wiki/File%3ATang_Yuen_Soup_on_Chinese_New_Year_day.jpg",
+ "title": "Tang Yuen Soup on Chinese New Year day"
+},
+ "day3-monarch-mexico": {
+ "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Monarch_butterflies_%28Danaus_plexippus_plexippus%29_on_Oyamel_fir_%28Abies_religiosa%29_Piedra_Herrada.jpg/1280px-Monarch_butterflies_%28Danaus_plexippus_plexippus%29_on_Oyamel_fir_%28Abies_religiosa%29_Piedra_Herrada.jpg",
+ "alt": "Monarch butterflies clustered on oyamel fir at Piedra Herrada, Mexico",
+ "credit": "Charles J. Sharp",
+ "license": "CC BY-SA 4.0",
+ "source": "https://commons.wikimedia.org/wiki/File%3AMonarch_butterflies_%28Danaus_plexippus_plexippus%29_on_Oyamel_fir_%28Abies_religiosa%29_Piedra_Herrada.jpg",
+ "title": "Monarch butterflies on Oyamel fir Piedra Herrada"
+},
+ "day3-march-places": {
+ "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Mt_Hiei_with_Cherry_Blossom.JPG/1280px-Mt_Hiei_with_Cherry_Blossom.JPG",
+ "alt": "Cherry blossom with Mount Hiei near Kyoto, Japan in spring",
+ "credit": "Hahifuheho",
+ "license": "CC0",
+ "source": "https://commons.wikimedia.org/wiki/File%3AMt_Hiei_with_Cherry_Blossom.JPG",
+ "title": "Mt Hiei with Cherry Blossom"
+},
+ "day3-edinburgh-48": {
+ "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Edinburgh%2C_The_Royal_Mile_%2837729375075%29.jpg/1280px-Edinburgh%2C_The_Royal_Mile_%2837729375075%29.jpg",
+ "alt": "The Royal Mile in Edinburgh Old Town, Scotland",
+ "credit": "Herbert Frank from Wien (Vienna), AT",
+ "license": "CC BY 2.0",
+ "source": "https://commons.wikimedia.org/wiki/File%3AEdinburgh%2C_The_Royal_Mile_%2837729375075%29.jpg",
+ "title": "Edinburgh, The Royal Mile"
+},
+ "day3-airport-liquids": {
+ "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Transportation_Security_Administration_Checkpoint_at_John_Glenn_Columbus_International_Airport.jpg/1280px-Transportation_Security_Administration_Checkpoint_at_John_Glenn_Columbus_International_Airport.jpg",
+ "alt": "Airport security screening checkpoint with trays and scanners",
+ "credit": "Michael Ball",
+ "license": "CC0",
+ "source": "https://commons.wikimedia.org/wiki/File%3ATransportation_Security_Administration_Checkpoint_at_John_Glenn_Columbus_International_Airport.jpg",
+ "title": "TSA Checkpoint at John Glenn Columbus International Airport"
+},
+ "day3-barcelona-madrid": {
+ "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Sagrada_Familia%2C_Barcelona_%28P1170702-RR%29.jpg/1280px-Sagrada_Familia%2C_Barcelona_%28P1170702-RR%29.jpg",
+ "alt": "Sagrada Familia basilica in Barcelona, Spain",
+ "credit": "Matti Blume",
+ "license": "CC BY-SA 4.0",
+ "source": "https://commons.wikimedia.org/wiki/File%3ASagrada_Familia%2C_Barcelona_%28P1170702-RR%29.jpg",
+ "title": "Sagrada Familia, Barcelona"
+},
+ "day3-sustainable-2027": {
+ "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Semmering_Railway_-_Train_Emerging_from_tunnel.jpg/1280px-Semmering_Railway_-_Train_Emerging_from_tunnel.jpg",
+ "alt": "Train emerging from a tunnel on the Semmering Railway in the Alps",
+ "credit": "peakfocus.agency",
+ "license": "CC BY 4.0",
+ "source": "https://commons.wikimedia.org/wiki/File%3ASemmering_Railway_-_Train_Emerging_from_tunnel.jpg",
+ "title": "Semmering Railway train emerging from tunnel"
 }
 };
-export const IMAGE_COUNT = 180;
-export const UNIQUE_IMAGE_COUNT = 156;
+export const IMAGE_COUNT = 190;
+export const UNIQUE_IMAGE_COUNT = 166;

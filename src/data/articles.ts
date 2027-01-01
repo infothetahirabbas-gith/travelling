@@ -3,6 +3,8 @@ import { day1A } from "./day1-a";
 import { day1B } from "./day1-b";
 import { day2A } from "./day2-a";
 import { day2B } from "./day2-b";
+import { day3A } from "./day3-a";
+import { day3B } from "./day3-b";
 
 export const guides: Article[] = [
   {
@@ -827,4 +829,4 @@ const blogPostsBase: Article[] = [
   }
 ];
 
-export const blogPosts: Article[] = [...blogPostsBase, ...day1A, ...day1B, ...day2A, ...day2B];
+export const blogPosts: Article[] = [...blogPostsBase, ...day1A, ...day1B, ...day2A, ...day2B, ...day3A, ...day3B];
