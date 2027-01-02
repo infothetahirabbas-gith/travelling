@@ -1522,7 +1522,87 @@ export const IMAGES: Record<string, TravelImage> = {
  "license": "CC BY 4.0",
  "source": "https://commons.wikimedia.org/wiki/File%3ASemmering_Railway_-_Train_Emerging_from_tunnel.jpg",
  "title": "Semmering Railway train emerging from tunnel"
+},
+ "day4-cape-town-january": {
+ "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Table_Mountain_DanieVDM.jpg/1280px-Table_Mountain_DanieVDM.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+ "alt": "Table Mountain above Cape Town, South Africa",
+ "credit": "Danie van der Merwe from Cape Town, South Africa",
+ "license": "CC BY 2.0",
+ "source": "https://commons.wikimedia.org/wiki/File:Table_Mountain_DanieVDM.jpg",
+ "title": "Table Mountain DanieVDM"
+},
+ "day4-family-january": {
+ "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Tenerife%2C_Canary_Islands_ESA23970088.jpeg/1280px-Tenerife%2C_Canary_Islands_ESA23970088.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+ "alt": "Tenerife, Canary Islands, warm January family destination",
+ "credit": "European Space Agency",
+ "license": "CC BY-SA 3.0 igo",
+ "source": "https://commons.wikimedia.org/wiki/File:Tenerife,_Canary_Islands_ESA23970088.jpeg",
+ "title": "Tenerife, Canary Islands ESA23970088"
+},
+ "day4-travel-scams": {
+ "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/%22Ein_lebendiger_Ort%2C_der_von_Touristen_und_Einheimischen_gleicherma%C3%9Fen_gesch%C3%A4tzt_wird%22._08.jpg/1280px-%22Ein_lebendiger_Ort%2C_der_von_Touristen_und_Einheimischen_gleicherma%C3%9Fen_gesch%C3%A4tzt_wird%22._08.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+ "alt": "Busy market street in Marrakech, Morocco",
+ "credit": "Holger Uwe Schmitt",
+ "license": "CC BY-SA 4.0",
+ "source": "https://commons.wikimedia.org/wiki/File:%22Ein_lebendiger_Ort,_der_von_Touristen_und_Einheimischen_gleicherma%C3%9Fen_gesch%C3%A4tzt_wird%22._08.jpg",
+ "title": "\"Ein lebendiger Ort, der von Touristen und Einheimischen gleicherma\u00dfen gesch\u00e4tzt wird\". 08"
+},
+ "day4-us-esta": {
+ "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Aerial_view_of_Ellis_Island%2C_Jersey_City%2C_New_Jersey_LCCN2011635626_-_cropped_balance.jpg/1280px-Aerial_view_of_Ellis_Island%2C_Jersey_City%2C_New_Jersey_LCCN2011635626_-_cropped_balance.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+ "alt": "Ellis Island and Statue of Liberty area, New York, United States",
+ "credit": "Carol M. Highsmith",
+ "license": "CC BY-SA 4.0",
+ "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Ellis_Island,_Jersey_City,_New_Jersey_LCCN2011635626_-_cropped_balance.jpg",
+ "title": "Aerial view of Ellis Island, Jersey City, New Jersey LCCN2011635626 - cropped balance"
+},
+ "day4-tromso-polar-night": {
+ "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Troms%C3%B8_sentrum_%285835702754%29.jpg/1280px-Troms%C3%B8_sentrum_%285835702754%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+ "alt": "Tromso city centre in winter twilight, Norway",
+ "credit": "The Municipality of Troms\u00f8 from Troms\u00f8, Norway",
+ "license": "CC BY 2.0",
+ "source": "https://commons.wikimedia.org/wiki/File:Troms%C3%B8_sentrum_(5835702754).jpg",
+ "title": "Troms\u00f8 sentrum (5835702754)"
+},
+ "day4-april-places": {
+ "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/26Y_1599_2.jpg/1280px-26Y_1599_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+ "alt": "Tulips at Keukenhof gardens, Netherlands in spring",
+ "credit": "Urdulife",
+ "license": "CC BY-SA 4.0",
+ "source": "https://commons.wikimedia.org/wiki/File:26Y_1599_2.jpg",
+ "title": "26Y 1599 2"
+},
+ "day4-prague-48": {
+ "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Prague_07-2016_view_from_Lesser_Town_Tower_of_Charles_Bridge_img3.jpg/1280px-Prague_07-2016_view_from_Lesser_Town_Tower_of_Charles_Bridge_img3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+ "alt": "Charles Bridge and Prague Castle, Czech Republic",
+ "credit": "A.Savin",
+ "license": "FAL",
+ "source": "https://commons.wikimedia.org/wiki/File:Prague_07-2016_view_from_Lesser_Town_Tower_of_Charles_Bridge_img3.jpg",
+ "title": "Prague 07-2016 view from Lesser Town Tower of Charles Bridge img3"
+},
+ "day4-uk261": {
+ "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Gatwick_Airport_%2850850159593%29.jpg/1280px-Gatwick_Airport_%2850850159593%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+ "alt": "Gatwick Airport terminal, United Kingdom",
+ "credit": "Mike McBey",
+ "license": "CC BY 2.0",
+ "source": "https://commons.wikimedia.org/wiki/File:Gatwick_Airport_(50850159593).jpg",
+ "title": "Gatwick Airport (50850159593)"
+},
+ "day4-vienna-prague": {
+ "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Wien_-_Stephansdom_%281%29.JPG/1280px-Wien_-_Stephansdom_%281%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+ "alt": "St Stephen Cathedral in Vienna, Austria",
+ "credit": "C.Stadler/Bwag",
+ "license": "CC BY-SA 4.0",
+ "source": "https://commons.wikimedia.org/wiki/File:Wien_-_Stephansdom_(1).JPG",
+ "title": "Wien - Stephansdom (1)"
+},
+ "day4-nz-movie": {
+ "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Waterhouse_Lake_Front.jpg/1280px-Waterhouse_Lake_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+ "alt": "Hobbiton Movie Set lake and hobbit holes, New Zealand",
+ "credit": "Harsh.gavhane",
+ "license": "CC BY-SA 4.0",
+ "source": "https://commons.wikimedia.org/wiki/File:Waterhouse_Lake_Front.jpg",
+ "title": "Waterhouse Lake Front"
 }
 };
-export const IMAGE_COUNT = 190;
-export const UNIQUE_IMAGE_COUNT = 166;
+export const IMAGE_COUNT = 200;
+export const UNIQUE_IMAGE_COUNT = 176;

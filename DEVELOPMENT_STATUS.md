@@ -209,3 +209,16 @@ weather, unverified hours, or misleading booking. Em dash count 0.
 - Research sheets Day 3: docs/research/2027-01-01, 10 sheets, 15 fields each.
   Honest quality 88/100, deductions for unmeasured competitor length and no
   live SERP volume data. Em dash 0.
+- Day 4, 2 Jan 2027: dedupe first, 0 of 10 for 2 Jan live (sitemap 348, Day 3 last). 10 articles published, total editorial articles 46. Resting hubs Day 4: Accommodation and Hospitality, Food Culture and Heritage. Day 5 rests Nature and Adventure plus Seasonal and Holiday Travel.
+  1. Destinations: Cape Town in January, /blog/destinations-geography/destination-guides/cape-town-in-january-guide
+  2. Travel Styles: Family Travel in January, /blog/travel-styles-experiences/family-travel/family-travel-in-january-guide
+  3. Travel Planning: How to Avoid Travel Scams, /blog/travel-planning-guides/travel-safety/how-to-avoid-travel-scams
+  4. Visa: US ESTA Explained, /blog/visa-travel-requirements/visa-and-immigration-guides/us-esta-explained (official CBP, checked 2 Jan 2027)
+  5. Nature: Tromso Polar Night, /blog/nature-adventure/stargazing-and-dark-sky/tromso-polar-night-guide
+  6. Seasonal: Best Places to Travel in April, /blog/seasonal-holiday-travel/seasonal-travel/best-places-to-travel-in-april
+  7. Itineraries: 48 Hours in Prague, /blog/itineraries-travel-routes/extraordinary-journeys/forty-eight-hours-in-prague-itinerary
+  8. Travel Technology and Aviation: UK Flight Delay Compensation UK261, /blog/travel-technology-aviation/airport-and-aviation/uk-flight-delay-compensation-uk261 (CAA checked 2 Jan 2027)
+  9. Travel Research: Vienna vs Prague, /blog/travel-research-comparisons/travel-comparisons/vienna-vs-prague-which-to-visit
+  10. Travel Stories: New Zealand Movie Locations, /blog/travel-stories-inspiration/movie-and-tv-filming-locations/new-zealand-movie-locations-guide
+- Thumbnails Day 4: 10 new unique licensed Wikimedia Commons images (200 entries, 176 unique), URL HEAD verified 200, credit licence alt recorded.
+- Research sheets Day 4: docs/research/2027-01-02, 10 sheets, 15 fields, keyword primary secondary long-tail separate, entity matrix, NLP separate, PAA, competitor gaps with length limitation honest, EEAT no invented authorship. Quality 89/100. Em dash 0. Sentence average about 13.7 words in Day 4 data check.

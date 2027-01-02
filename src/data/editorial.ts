@@ -147,6 +147,16 @@ export const ARTICLE_PLACEMENT: Record<string, { hub: string; sub: string; serie
   "airport-liquids-rules-uk-ct-scanners": { hub: "travel-technology-aviation", sub: "airport-and-aviation", series: "Before You Go" },
   "barcelona-vs-madrid-which-to-visit": { hub: "travel-research-comparisons", sub: "travel-comparisons", series: "Travel vs Travel" },
   "sustainable-tourism-travel-lighter-2027": { hub: "travel-stories-inspiration", sub: "sustainable-tourism", series: "Before You Go" },
+  "cape-town-in-january-guide": { hub: "destinations-geography", sub: "destination-guides", series: "48 Hours in..." },
+  "family-travel-in-january-guide": { hub: "travel-styles-experiences", sub: "family-travel", series: "Before You Go" },
+  "how-to-avoid-travel-scams": { hub: "travel-planning-guides", sub: "travel-safety", series: "Travel Mistakes" },
+  "us-esta-explained": { hub: "visa-travel-requirements", sub: "visa-and-immigration-guides", series: "Before You Go" },
+  "tromso-polar-night-guide": { hub: "nature-adventure", sub: "stargazing-and-dark-sky", series: "World's Greatest" },
+  "best-places-to-travel-in-april": { hub: "seasonal-holiday-travel", sub: "seasonal-travel", series: "Before You Go" },
+  "forty-eight-hours-in-prague-itinerary": { hub: "itineraries-travel-routes", sub: "extraordinary-journeys", series: "48 Hours in..." },
+  "uk-flight-delay-compensation-uk261": { hub: "travel-technology-aviation", sub: "airport-and-aviation", series: "Before You Go" },
+  "vienna-vs-prague-which-to-visit": { hub: "travel-research-comparisons", sub: "travel-comparisons", series: "Travel vs Travel" },
+  "new-zealand-movie-locations-guide": { hub: "travel-stories-inspiration", sub: "movie-and-tv-filming-locations", series: "World's Greatest" },
 };
 
 export const COUNTRY_SERIES_INTENTS = [
